@@ -87,7 +87,7 @@ dependencyResolutionManagement {
             val xerces = version("xerces", "2.12.2")
 
             library("assertj-core", "org.assertj", "assertj-core").versionRef(assertj)
-            library("awaitility", "org.awaitility", "awaitility").version("4.3.0")
+            library("awaitility", "org.awaitility", "awaitility").version("4.4.0")
             library("junit-jupiter", "org.junit.jupiter", "junit-jupiter").versionRef(junit)
             library("mockito-core", "org.mockito", "mockito-core").versionRef(mockito)
             library("mockk", "io.mockk", "mockk").versionRef(mockk)
@@ -100,7 +100,7 @@ dependencyResolutionManagement {
                 .version(sonarPluginApi)
             library("sonar-ws", "org.sonarsource.sonarqube", "sonar-ws").versionRef(sonarqube)
             library("sonarlint-core-test-utils", "org.sonarsource.sonarlint.core", "sonarlint-core-test-utils").versionRef(sonarlint)
-            library("logback-classic", "ch.qos.logback", "logback-classic").version("1.6.5")
+            library("logback-classic", "ch.qos.logback", "logback-classic").version("1.6.8")
             library("sit", "com.sonarsource.scanner.integrationtester", "sonar-scanner-integration-tester").versionRef(sit)
             // Without it, ScannerMain.<clinit> throws FactoryConfigurationError: Provider for class
             // javax.xml.parsers.SAXParserFactory cannot be created.
