@@ -21,6 +21,7 @@ jobs:
         with:
           secrets: |
             development/github/token/{REPO_OWNER_NAME_DASH}-dogfood-merge token | dogfood_token;
+            development/kv/data/slack token | slack_api_token;
       - name: git octopus step
         env:
           GITHUB_TOKEN: ${{ fromJSON(steps.secrets.outputs.vault).dogfood_token }}
@@ -34,9 +35,10 @@ jobs:
       # Notify on Slack
       - name: Notify failures on Slack
         if: failure()
-        uses: slackapi/slack-github-action@fcfb566f8b0aab22203f066d80ca1d7e4b5d05b3 # v1.27.1
-        env:
-          SLACK_BOT_TOKEN: ${{ fromJSON(steps.secrets.outputs.vault).SLACK_BOT_TOKEN }}
+        uses: slackapi/slack-github-action@0bc3581177d9a0f8d555e07689384b376528e8fa # v4.1.0
         with:
-          channel-id: squad-security-cloud-notifs
-          slack-message: "Dogfood build for `${{ steps.dogfood.outputs.sha1 }}`: *failed*, see the logs at https://github.com/SonarSource/sonar-kotlin/actions/workflows/dogfood.yml"
+          method: chat.postMessage
+          token: ${{ fromJSON(steps.secrets.outputs.vault).slack_api_token }}
+          payload: |
+            channel: squad-security-cloud-notifs
+            text: "Dogfood build for `${{ steps.dogfood.outputs.sha1 }}`: *failed*, see the logs at https://github.com/SonarSource/sonar-kotlin/actions/workflows/dogfood.yml"
