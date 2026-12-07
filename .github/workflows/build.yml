@@ -154,7 +154,7 @@ jobs:
       - id: ruling
         run: |
           ./gradlew \
-              :its:ruling:integrationTest --info
+              :its:ruling:integrationTest --info -DreportAll=true
         env:
           KOTLIN_COMPILER_IT_ENABLED: true
           DEVELOCITY_ACCESS_KEY: develocity-public.sonar.build=${{ fromJSON(steps.secrets.outputs.vault).DEVELOCITY_TOKEN }}
