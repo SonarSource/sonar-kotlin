@@ -205,11 +205,10 @@ class KotlinRulingTest {
     try (Stream<Path> expectedFiles = Files.list(expectedDir)) {
       for (Path expectedFile : expectedFiles.filter(Files::isRegularFile).toList()) {
         String name = expectedFile.getFileName().toString();
-        if (!name.endsWith(".sarif") && !name.endsWith(".json")) {
+        if (!name.endsWith(".sarif")) {
           continue;
         }
-        String sarifName = name.substring(0, name.lastIndexOf('.')) + ".sarif";
-        Path actualFile = actualDir.resolve(sarifName);
+        Path actualFile = actualDir.resolve(name);
         if (!Files.exists(actualFile)) {
           Files.writeString(actualFile, """
             {

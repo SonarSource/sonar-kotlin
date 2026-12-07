@@ -154,7 +154,7 @@ jobs:
       - id: ruling
         run: |
           ./gradlew \
-              :its:ruling:integrationTest --info -DreportAll=true
+              :its:ruling:integrationTest --info
         env:
           KOTLIN_COMPILER_IT_ENABLED: true
           DEVELOCITY_ACCESS_KEY: develocity-public.sonar.build=${{ fromJSON(steps.secrets.outputs.vault).DEVELOCITY_TOKEN }}
@@ -168,7 +168,7 @@ jobs:
   ruling_update_notify:
     name: Ruling Update and Notify
     needs: [qa_ruling, qa_sq_integration, prepare_sq_ruling_artifact]
-    # Commit JSON and SARIF expectations together when either ruling suite fails.
+    # Commit SARIF expectations together when either ruling suite fails.
     # Fork PRs have a read-only token.
     if: >-
       always() && !cancelled() &&

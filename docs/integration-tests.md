@@ -7,7 +7,7 @@ First initialize `git submodule update --init its/sources`.
 
 | Suite | Command | Assertions |
 | --- | --- | --- |
-| Ruling (SIT) | `./gradlew :its:ruling:integrationTest --info --console=plain --no-daemon` | Scanner issues compared to per-project golden JSON; no server required. |
+| Ruling (SIT) | `./gradlew :its:ruling:integrationTest --info --console=plain --no-daemon` | LITS compares scanner issues to per-project golden SARIF; no server required. |
 | Plugin (SIT) | `./gradlew :its:plugin:integrationTest --info --console=plain --no-daemon` | Scanner/plugin behavior. |
 | SQ integration | `./gradlew :its:sq-integration:integrationTest` | Server-backed and language-server corpus behavior. |
 
@@ -15,17 +15,17 @@ Run a single ruling corpus with `--tests "org.sonarsource.kotlin.its.KotlinRulin
 
 ## Updating ruling expectations
 
-After changing a rule, inspect its actual JSON (written even when a test fails) and update each corpus it affects. For a standard corpus, copy the relevant rule file after reviewing the changed issues:
+After changing a rule, inspect its actual SARIF (written even when a test fails) and update each corpus it affects. For a standard corpus, copy the relevant rule file after reviewing the changed issues:
 
 ```shell
-cp its/ruling/build/actual/<projectKey>/kotlin-S<NNNN>.json \
-  its/ruling/src/test/resources/expected/<projectKey>/kotlin-S<NNNN>.json
+cp its/ruling/build/actual/<projectKey>/kotlin-S<NNNN>.sarif \
+  its/ruling/src/test/resources/expected/<projectKey>/kotlin-S<NNNN>.sarif
 ```
 
 When the `qa_ruling` CI job fails on a same-repository pull request, the actual results are uploaded
-and `ruling_update_notify` commits the JSON expectations to the tested branch.
+and `ruling_update_notify` commits the SARIF expectations to the tested branch.
 
-The Kotlin compiler corpus (`test_kotlin_compiler`) is skipped by default. Run it with `KOTLIN_COMPILER_IT_ENABLED=true ./gradlew :its:ruling:integrationTest --info --console=plain --no-daemon`; its actual and expected rule JSON use the same ruling paths above (project key `kotlin-kotlin-project`).
+The Kotlin compiler corpus (`test_kotlin_compiler`) is skipped by default. Run it with `KOTLIN_COMPILER_IT_ENABLED=true ./gradlew :its:ruling:integrationTest --info --console=plain --no-daemon`; its actual and expected rule SARIF use the same ruling paths above (project key `kotlin-kotlin-project`).
 
 The language-server corpus (`test_kotlin_language_server`) runs with `:its:sq-integration:integrationTest`.
 It reads SARIF expectations from the ruling expectation tree. Review the actual file before
@@ -38,7 +38,7 @@ cp its/sq-integration/build/tmp/actual/kotlin/kotlin-language-server/kotlin-S<NN
 
 When `qa_sq_integration` fails on a same-repository pull request, its SARIF results are uploaded
 and `ruling_update_notify` commits them to the ruling expectation tree on the tested branch.
-If both ruling suites fail, that job commits the JSON and SARIF results together.
+If both ruling suites fail, that job commits their SARIF results together.
 It posts a diff comment when SARIF expectations change.
 It does not run on push, scheduled or manual runs, or on pull requests from forks.
 

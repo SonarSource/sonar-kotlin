@@ -91,7 +91,7 @@ To run a single ruling test method, e.g.:
 
 ### Updating ruling golden files
 
-See [docs/integration-tests.md](docs/integration-tests.md) for the golden-file procedure, including the `test_kotlin_compiler` and `test_kotlin_language_server` corpora and `-DreportAll=true`.
+See [docs/integration-tests.md](docs/integration-tests.md) for the SARIF golden-file procedure, including the `test_kotlin_compiler` and `test_kotlin_language_server` corpora and `-DreportAll=true`.
 
 ### Additional sq-integration parameters
 
