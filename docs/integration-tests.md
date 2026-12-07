@@ -23,9 +23,7 @@ cp its/ruling/build/actual/<projectKey>/kotlin-S<NNNN>.json \
 ```
 
 When the `qa_ruling` CI job fails on a same-repository pull request, the actual results are uploaded
-and a PR updating the golden files is opened automatically against the tested branch (see the
-`ruling_update_notify` job in `.github/workflows/build.yml`). A comment summarizing the ruling
-changes and linking to that PR is also posted.
+and `ruling_update_notify` commits the JSON expectations to the tested branch.
 
 The Kotlin compiler corpus (`test_kotlin_compiler`) is skipped by default. Run it with `KOTLIN_COMPILER_IT_ENABLED=true ./gradlew :its:ruling:integrationTest --info --console=plain --no-daemon`; its actual and expected rule JSON use the same ruling paths above (project key `kotlin-kotlin-project`).
 
@@ -39,8 +37,9 @@ cp its/sq-integration/build/tmp/actual/kotlin/kotlin-language-server/kotlin-S<NN
 ```
 
 When `qa_sq_integration` fails on a same-repository pull request, its SARIF results are uploaded
-and `sq_ruling_update_notify` commits them to the ruling expectation tree on the tested branch.
-The existing `ruling_update_notify` job independently handles JSON results from `qa_ruling`.
-Neither update job runs on push, scheduled or manual runs, or on pull requests from forks.
+and `ruling_update_notify` commits them to the ruling expectation tree on the tested branch.
+If both ruling suites fail, that job commits the JSON and SARIF results together.
+It posts a diff comment when SARIF expectations change.
+It does not run on push, scheduled or manual runs, or on pull requests from forks.
 
 Use `-DreportAll=true` to inspect all actual issues. See [README.md](../README.md) for additional server settings. Do not update expected files without inspecting the changed issues.

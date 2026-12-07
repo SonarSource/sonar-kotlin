@@ -161,19 +161,20 @@ jobs:
           ARTIFACTORY_PRIVATE_USERNAME: ${{ fromJSON(steps.secrets.outputs.vault).ARTIFACTORY_USERNAME }}
           ARTIFACTORY_PRIVATE_PASSWORD: ${{ fromJSON(steps.secrets.outputs.vault).ARTIFACTORY_ACCESS_TOKEN }}
           ARTIFACTORY_ACCESS_TOKEN: ${{ fromJSON(steps.secrets.outputs.vault).ARTIFACTORY_ACCESS_TOKEN }}
-      # Upload the actual results written to its/ruling/build/actual, consumed by ruling_update_notify
-      # to open a PR updating the expected files.
+      # Upload the actual results written to its/ruling/build/actual for ruling_update_notify.
       - name: Prepare ruling artifact
         if: ${{ always() && steps.ruling.outcome == 'failure' }}
-        uses: SonarSource/core-languages-tooling-public/prepare-ruling-artifact@c77c0e833bf27beb762f2f0cebd85cf9d5cfd3c6 # master as of 2026-10-26
+        uses: SonarSource/core-languages-tooling-public/prepare-ruling-artifact@v1
   ruling_update_notify:
     name: Ruling Update and Notify
-    needs: [qa_ruling]
-    # When qa_ruling fails, update its JSON expectations. When it passes, close a stale fix PR.
+    needs: [qa_ruling, qa_sq_integration, prepare_sq_ruling_artifact]
+    # Commit JSON and SARIF expectations together when either ruling suite fails.
     # Fork PRs have a read-only token.
     if: >-
       always() && !cancelled() &&
-      contains(fromJSON('["success", "failure"]'), needs.qa_ruling.outputs.ruling-outcome) &&
+      (needs.qa_ruling.outputs.ruling-outcome == 'failure' ||
+       (needs.qa_sq_integration.outputs.ruling-outcome == 'failure' &&
+        needs.prepare_sq_ruling_artifact.result == 'success')) &&
       github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
     runs-on: github-ubuntu-latest-s
     timeout-minutes: 15
@@ -183,11 +184,12 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
       - name: Update ruling and notify
-        uses: SonarSource/core-languages-tooling-public/ruling-update-and-notify@c77c0e833bf27beb762f2f0cebd85cf9d5cfd3c6 # master as of 2026-10-26
+        uses: SonarSource/core-languages-tooling-public/ruling-update-and-notify@v1
         with:
-          ruling-failed: ${{ needs.qa_ruling.outputs.ruling-outcome == 'failure' }}
+          ruling-failed: 'true'
   qa_sq_integration:
     runs-on: github-ubuntu-latest-m
     timeout-minutes: 30
@@ -240,32 +242,10 @@ jobs:
           name: sq_ruling_results
           path: ${{ runner.temp }}/sq-ruling-results
       - name: Prepare SARIF artifact
-        uses: SonarSource/core-languages-tooling-public/prepare-ruling-artifact@2e24072fae25c572060041de3b3496a5ffe7c833 # v1 as of 2026-11-26
+        uses: SonarSource/core-languages-tooling-public/prepare-ruling-artifact@v1
         with:
           artifact-name: actual_sq_integration
           actual-path: ${{ runner.temp }}/sq-ruling-results
-  sq_ruling_update_notify:
-    name: SQ Ruling Update and Notify
-    needs: [qa_sq_integration, prepare_sq_ruling_artifact]
-    if: >-
-      always() && !cancelled() &&
-      needs.qa_sq_integration.outputs.ruling-outcome == 'failure' &&
-      needs.prepare_sq_ruling_artifact.result == 'success' &&
-      github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
-    runs-on: github-ubuntu-latest-s
-    timeout-minutes: 15
-    permissions:
-      contents: write
-      pull-requests: write
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          fetch-depth: 0
-      - name: Update language-server ruling and notify
-        uses: SonarSource/core-languages-tooling-public/ruling-update-and-notify@2e24072fae25c572060041de3b3496a5ffe7c833 # v1 as of 2026-11-26
-        with:
-          ruling-failed: 'true'
   # Public repos cannot call private reusable workflows (GitHub limitation).
   # On every push to master, trigger PVF in private sonar-kotlin-pvf via repository_dispatch,
   # benchmarking the pushed plugin against the previous master commit's one; results are reported
