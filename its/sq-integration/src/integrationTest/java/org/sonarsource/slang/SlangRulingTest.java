@@ -183,17 +183,41 @@ class SlangRulingTest {
       properties.put("org.gradle.debug.port", debugPort);
     }
     executeBuildAndAssertDifferences(project, gradleBuild(project, properties)
-      .setTasks("build").addArguments("sonar", "-x", "test"));
+      .setTasks("build").addArguments("sonar", "-x", "test"), properties);
   }
 
-  private void executeBuildAndAssertDifferences(String project, Build<?> build) throws IOException {
+  private void executeBuildAndAssertDifferences(String project, Build<?> build, Map<String, String> properties) throws IOException {
     build.setProperty("sonar.scanner.skipJreProvisioning", "true");
     String projectKey = projectKey(project);
     orchestrator.getServer().provisionProject(projectKey, projectKey);
     orchestrator.getServer().associateProjectToQualityProfile(projectKey, "kotlin", "rules");
     orchestrator.executeBuild(build);
     String litsDifference = new String(Files.readAllBytes(litsDifferencesFilePath(project)));
+    if (!litsDifference.isEmpty()) {
+      writeEmptyReportsForMissingRules(Path.of(properties.get("sonar.lits.dump.old")), Path.of(properties.get("sonar.lits.dump.new")));
+    }
     assertThat(litsDifference).isEmpty();
+  }
+
+  private static void writeEmptyReportsForMissingRules(Path expectedDir, Path actualDir) throws IOException {
+    try (var expectedFiles = Files.list(expectedDir)) {
+      for (Path expectedFile : expectedFiles.filter(Files::isRegularFile).toList()) {
+        String name = expectedFile.getFileName().toString();
+        if (!name.endsWith(".sarif")) {
+          continue;
+        }
+        Path actualFile = actualDir.resolve(name);
+        if (!Files.exists(actualFile)) {
+          Files.writeString(actualFile, """
+            {
+              "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+              "version": "2.1.0",
+              "runs": [{"tool": {"driver": {"name": "LITS"}}, "results": []}]
+            }
+            """);
+        }
+      }
+    }
   }
 
   @AfterAll
