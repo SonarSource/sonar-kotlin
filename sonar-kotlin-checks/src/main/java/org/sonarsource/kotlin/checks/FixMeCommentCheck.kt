@@ -25,7 +25,7 @@ import org.sonarsource.kotlin.api.checks.AbstractCheck
 import org.sonarsource.kotlin.api.reporting.KotlinTextRanges.textPointerAtOffset
 import org.sonarsource.kotlin.api.frontend.KotlinFileContext
 
-val fixMePattern = Regex("(?i)(^|[[^\\p{L}]&&\\D])(fixme)($|[[^\\p{L}]&&\\D])")
+val fixMePattern = Regex("(?i)fixme")
 
 @Rule(key = "S1134")
 class FixMeCommentCheck : AbstractCheck() {
@@ -38,8 +38,8 @@ class FixMeCommentCheck : AbstractCheck() {
                 if (element !is PsiComment) {
                     return
                 }
-                fixMePattern.find(element.text)?.let { matchResult ->
-                    val fixmeOffset = element.textOffset + matchResult.groups[2]!!.range.first
+                for (matchResult in fixMePattern.findAll(element.text)) {
+                    val fixmeOffset = element.textOffset + matchResult.range.first
                     val document = kotlinFileContext.ktFile.viewProvider.document!!
                     val inputFile = kotlinFileContext.inputFileContext.inputFile
                     val fixmeRange = inputFile.newRange(
@@ -48,7 +48,7 @@ class FixMeCommentCheck : AbstractCheck() {
                     )
                     kotlinFileContext.reportIssue(
                         fixmeRange,
-                        """Take the required action to fix the issue indicated by this "FIXME" comment."""
+                        """Complete this FIXME marker in the comment."""
                     )
                 }
             }
