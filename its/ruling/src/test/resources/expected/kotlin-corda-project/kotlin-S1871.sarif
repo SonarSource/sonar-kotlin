@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/node/src/main/kotlin/net/corda/node/services/statemachine/transitions/StartedFlowTransition.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/services/statemachine/transitions/StartedFlowTransition.kt",
             "index" : -1
           },
           "region" : {

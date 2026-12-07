@@ -54,7 +54,7 @@ class KotlinRulingTest {
 
   private static final String REPO_KEY = "kotlin";
 
-  /** Analyses run against {@code its/}: golden component keys are {@code <projectKey>:sources/kotlin/<corpus>/...}. */
+  /** Analyses run against {@code its/}: golden component keys are {@code <projectKey>:sources/source-projects/kotlin/<corpus>/...}. */
   private static final Path BASE_DIRECTORY = new File("..").toPath().toAbsolutePath().normalize();
 
   private static final Path EXPECTED_ROOT = new File("src/test/resources/expected").toPath();
@@ -101,15 +101,15 @@ class KotlinRulingTest {
   void test_kotlin_compiler() throws IOException {
     List<String> exclusions = List.of(
       "**/testData/**/*",
-      "sources/kotlin/kotlin/compiler/daemon/src/org/jetbrains/kotlin/daemon/CompileServiceImpl.kt",
-      "sources/kotlin/kotlin/compiler/psi/src/org/jetbrains/kotlin/psi/psiUtil/ktPsiUtil.kt",
-      "sources/kotlin/kotlin/compiler/psi/src/org/jetbrains/kotlin/psi/psiUtil/psiUtils.kt",
-      "sources/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/ast/Statements.kt",
-      "sources/kotlin/kotlin/libraries/stdlib/js/src/org.w3c/org.w3c.dom.kt",
-      "sources/kotlin/kotlin/libraries/stdlib/js/src/org.w3c/org.khronos.webgl.kt"
+      "sources/source-projects/kotlin/kotlin/compiler/daemon/src/org/jetbrains/kotlin/daemon/CompileServiceImpl.kt",
+      "sources/source-projects/kotlin/kotlin/compiler/psi/src/org/jetbrains/kotlin/psi/psiUtil/ktPsiUtil.kt",
+      "sources/source-projects/kotlin/kotlin/compiler/psi/src/org/jetbrains/kotlin/psi/psiUtil/psiUtils.kt",
+      "sources/source-projects/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/ast/Statements.kt",
+      "sources/source-projects/kotlin/kotlin/libraries/stdlib/js/src/org.w3c/org.w3c.dom.kt",
+      "sources/source-projects/kotlin/kotlin/libraries/stdlib/js/src/org.w3c/org.khronos.webgl.kt"
     );
     analyzeAndAssertDifferences("kotlin", Map.of(
-      "sonar.inclusions", "sources/kotlin/kotlin/**/*.kt",
+      "sonar.inclusions", "sources/source-projects/kotlin/kotlin/**/*.kt",
       "sonar.exclusions", String.join(",", exclusions)));
   }
 
@@ -124,7 +124,7 @@ class KotlinRulingTest {
   @Test
   void test_kotlin_android() throws IOException {
     analyzeAndAssertDifferences("android-architecture-components", Map.of(
-      "sonar.inclusions", "sources/kotlin/android-architecture-components/**/*.kt",
+      "sonar.inclusions", "sources/source-projects/kotlin/android-architecture-components/**/*.kt",
       "sonar.exclusions", "**/testData/**/*"
     ));
   }
@@ -132,7 +132,7 @@ class KotlinRulingTest {
   @Test
   void test_kotlin_corda() throws IOException {
     analyzeAndAssertDifferences("corda", Map.of(
-      "sonar.inclusions", "sources/kotlin/corda/**/*.kt",
+      "sonar.inclusions", "sources/source-projects/kotlin/corda/**/*.kt",
       "sonar.exclusions", "**/testData/**/*"
     ));
   }
@@ -140,7 +140,7 @@ class KotlinRulingTest {
   @Test
   void test_kotlin_intellij_rust() throws IOException {
     analyzeAndAssertDifferences("intellij-rust", Map.of(
-      "sonar.inclusions", "sources/kotlin/intellij-rust/**/*.kt",
+      "sonar.inclusions", "sources/source-projects/kotlin/intellij-rust/**/*.kt",
       "sonar.exclusions", "**/testData/**/*"
     ));
   }
@@ -148,7 +148,7 @@ class KotlinRulingTest {
   @Test
   void test_kotlin_okio() throws IOException {
     analyzeAndAssertDifferences("okio", Map.of(
-      "sonar.inclusions", "sources/kotlin/okio/**/*.kt",
+      "sonar.inclusions", "sources/source-projects/kotlin/okio/**/*.kt",
       "sonar.exclusions", "**/testData/**/*"));
   }
 

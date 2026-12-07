@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/libraries/stdlib/js/src/kotlin/numbers.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/libraries/stdlib/js/src/kotlin/numbers.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/libraries/stdlib/js/src/kotlin/numbers.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/libraries/stdlib/js/src/kotlin/numbers.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/libraries/stdlib/test/ranges/RangeTest.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/libraries/stdlib/test/ranges/RangeTest.kt",
             "index" : -1
           },
           "region" : {
@@ -95,7 +95,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/libraries/tools/kotlin-gradle-plugin/src/test/kotlin/org/jetbrains/kotlin/gradle/utils/GradleVersionTest.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/libraries/tools/kotlin-gradle-plugin/src/test/kotlin/org/jetbrains/kotlin/gradle/utils/GradleVersionTest.kt",
             "index" : -1
           },
           "region" : {

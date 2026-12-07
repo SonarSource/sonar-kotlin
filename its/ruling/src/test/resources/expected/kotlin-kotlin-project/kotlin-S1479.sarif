@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/eval4j/src/org/jetbrains/eval4j/interpreter.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/eval4j/src/org/jetbrains/eval4j/interpreter.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/eval4j/src/org/jetbrains/eval4j/interpreter.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/eval4j/src/org/jetbrains/eval4j/interpreter.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/findUsages/KotlinUsageTypeProvider.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/findUsages/KotlinUsageTypeProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -95,7 +95,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/ast/Expressions.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/ast/Expressions.kt",
             "index" : -1
           },
           "region" : {
@@ -119,7 +119,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/js/js.serializer/src/org/jetbrains/kotlin/serialization/js/ast/JsAstDeserializer.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/js/js.serializer/src/org/jetbrains/kotlin/serialization/js/ast/JsAstDeserializer.kt",
             "index" : -1
           },
           "region" : {
@@ -143,7 +143,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/js/js.serializer/src/org/jetbrains/kotlin/serialization/js/ast/JsAstSerializer.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/js/js.serializer/src/org/jetbrains/kotlin/serialization/js/ast/JsAstSerializer.kt",
             "index" : -1
           },
           "region" : {
@@ -167,7 +167,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/plugins/uast-kotlin/src/org/jetbrains/uast/kotlin/KotlinUastLanguagePlugin.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/plugins/uast-kotlin/src/org/jetbrains/uast/kotlin/KotlinUastLanguagePlugin.kt",
             "index" : -1
           },
           "region" : {

@@ -3,7 +3,7 @@
 Scanner integration and ruling corpora check packaged behavior beyond individual rule samples.
 Covers: `its/plugin/`, `its/ruling/`, `its/sq-integration/`, `its/sources/`.
 
-First initialize `git submodule update --init its/sources`.
+First initialize `git submodule update --init its/sources/source-projects`. The ruling suites scan the physical source files there. Links under `its/sources/` align ruling project names with the source paths used in SARIF diff comments; `its/sources/kotlin` also preserves existing source checkout commands.
 
 | Suite | Command | Assertions |
 | --- | --- | --- |
@@ -32,8 +32,8 @@ It reads SARIF expectations from the ruling expectation tree. Review the actual 
 updating an expectation:
 
 ```shell
-cp its/sq-integration/build/tmp/actual/kotlin/kotlin-language-server/kotlin-S<NNNN>.sarif \
-  its/ruling/src/test/resources/expected/kotlin/kotlin-language-server/kotlin-S<NNNN>.sarif
+cp its/sq-integration/build/tmp/actual/kotlin-kotlin-language-server-project/kotlin-S<NNNN>.sarif \
+  its/ruling/src/test/resources/expected/kotlin-kotlin-language-server-project/kotlin-S<NNNN>.sarif
 ```
 
 When `qa_sq_integration` fails on a same-repository pull request, its SARIF results are uploaded

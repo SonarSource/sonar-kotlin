@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/ReferenceSearcher.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/ReferenceSearcher.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/libraries/stdlib/jvm/src/kotlin/ranges/RangesJVM.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/libraries/stdlib/jvm/src/kotlin/ranges/RangesJVM.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/kotlin/kotlin/libraries/stdlib/src/kotlin/ranges/Ranges.kt",
+            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/libraries/stdlib/src/kotlin/ranges/Ranges.kt",
             "index" : -1
           },
           "region" : {

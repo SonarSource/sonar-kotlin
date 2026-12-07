@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/docs/source/example-code/src/main/kotlin/net/corda/docs/tutorial/tearoffs/TutorialTearOffs.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/docs/source/example-code/src/main/kotlin/net/corda/docs/tutorial/tearoffs/TutorialTearOffs.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/experimental/behave/src/test/kotlin/net/corda/behave/process/CommandTests.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/experimental/behave/src/test/kotlin/net/corda/behave/process/CommandTests.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/node-api/src/main/kotlin/net/corda/nodeapi/internal/config/ConfigUtilities.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node-api/src/main/kotlin/net/corda/nodeapi/internal/config/ConfigUtilities.kt",
             "index" : -1
           },
           "region" : {
@@ -95,7 +95,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/node/src/main/kotlin/net/corda/node/services/keys/KMSUtils.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/services/keys/KMSUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -119,7 +119,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/node/src/main/kotlin/net/corda/node/services/statemachine/SingleThreadedStateMachineManager.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/services/statemachine/SingleThreadedStateMachineManager.kt",
             "index" : -1
           },
           "region" : {
@@ -143,7 +143,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/node/src/main/kotlin/net/corda/node/utilities/AppendOnlyPersistentMap.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/utilities/AppendOnlyPersistentMap.kt",
             "index" : -1
           },
           "region" : {
@@ -167,7 +167,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/node/src/main/kotlin/net/corda/node/utilities/AppendOnlyPersistentMap.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/utilities/AppendOnlyPersistentMap.kt",
             "index" : -1
           },
           "region" : {
@@ -191,7 +191,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/node/src/test/kotlin/net/corda/node/internal/NodeTest.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/test/kotlin/net/corda/node/internal/NodeTest.kt",
             "index" : -1
           },
           "region" : {
@@ -215,7 +215,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/node/src/test/kotlin/net/corda/node/internal/serialization/RoundTripObservableSerializerTests.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/test/kotlin/net/corda/node/internal/serialization/RoundTripObservableSerializerTests.kt",
             "index" : -1
           },
           "region" : {
@@ -239,7 +239,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/samples/attachment-demo/src/main/kotlin/net/corda/attachmentdemo/Main.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/attachment-demo/src/main/kotlin/net/corda/attachmentdemo/Main.kt",
             "index" : -1
           },
           "region" : {
@@ -263,7 +263,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/samples/irs-demo/cordapp/src/test/kotlin/net/corda/irs/Main.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/irs-demo/cordapp/src/test/kotlin/net/corda/irs/Main.kt",
             "index" : -1
           },
           "region" : {
@@ -287,7 +287,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/samples/notary-demo/src/main/kotlin/net/corda/notarydemo/BFTNotaryCordform.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/notary-demo/src/main/kotlin/net/corda/notarydemo/BFTNotaryCordform.kt",
             "index" : -1
           },
           "region" : {
@@ -311,7 +311,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/samples/notary-demo/src/main/kotlin/net/corda/notarydemo/Clean.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/notary-demo/src/main/kotlin/net/corda/notarydemo/Clean.kt",
             "index" : -1
           },
           "region" : {
@@ -335,7 +335,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/samples/notary-demo/src/main/kotlin/net/corda/notarydemo/CustomNotaryCordform.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/notary-demo/src/main/kotlin/net/corda/notarydemo/CustomNotaryCordform.kt",
             "index" : -1
           },
           "region" : {
@@ -359,7 +359,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/samples/notary-demo/src/main/kotlin/net/corda/notarydemo/Notarise.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/notary-demo/src/main/kotlin/net/corda/notarydemo/Notarise.kt",
             "index" : -1
           },
           "region" : {
@@ -383,7 +383,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/samples/notary-demo/src/main/kotlin/net/corda/notarydemo/RaftNotaryCordform.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/notary-demo/src/main/kotlin/net/corda/notarydemo/RaftNotaryCordform.kt",
             "index" : -1
           },
           "region" : {
@@ -407,7 +407,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/samples/notary-demo/src/main/kotlin/net/corda/notarydemo/SingleNotaryCordform.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/notary-demo/src/main/kotlin/net/corda/notarydemo/SingleNotaryCordform.kt",
             "index" : -1
           },
           "region" : {
@@ -431,7 +431,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/samples/simm-valuation-demo/flows/src/main/kotlin/net/corda/vega/analytics/example/OGSwapPricingExample.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/simm-valuation-demo/flows/src/main/kotlin/net/corda/vega/analytics/example/OGSwapPricingExample.kt",
             "index" : -1
           },
           "region" : {
@@ -455,7 +455,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/samples/simm-valuation-demo/src/test/kotlin/net/corda/vega/Main.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/simm-valuation-demo/src/test/kotlin/net/corda/vega/Main.kt",
             "index" : -1
           },
           "region" : {
@@ -479,7 +479,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/samples/trader-demo/src/test/kotlin/net/corda/traderdemo/Main.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/trader-demo/src/test/kotlin/net/corda/traderdemo/Main.kt",
             "index" : -1
           },
           "region" : {
@@ -503,7 +503,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/tools/explorer/src/main/kotlin/net/corda/explorer/model/SettingsModel.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/tools/explorer/src/main/kotlin/net/corda/explorer/model/SettingsModel.kt",
             "index" : -1
           },
           "region" : {
@@ -527,7 +527,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/kotlin/corda/tools/explorer/src/main/kotlin/net/corda/explorer/model/SettingsModel.kt",
+            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/tools/explorer/src/main/kotlin/net/corda/explorer/model/SettingsModel.kt",
             "index" : -1
           },
           "region" : {

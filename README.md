@@ -68,7 +68,7 @@ For more information see [README.md](https://github.com/SonarSource/cloud-native
 Integration and ruling tests require the source projects submodule:
 
 ```shell
-git submodule update --init its/sources
+git submodule update --init its/sources/source-projects
 ```
 
 Run ruling tests (uses SIT — no SonarQube server needed):

@@ -3,7 +3,7 @@
 SonarQube analyzer plugin for Kotlin: 140+ rules for Kotlin and Kotlin Gradle DSL (`.kts`), metrics, and import of Detekt, ktLint and AndroidLint reports. Public repository on the K2 Analysis API.
 
 ## Start here
-- Setup: `git submodule update --init -- build-logic/common`; add `its/sources` before integration tests. Java 21 and all build setup are in [README.md](README.md).
+- Setup: `git submodule update --init -- build-logic/common`; add `its/sources/source-projects` before integration tests. Java 21 and all build setup are in [README.md](README.md).
 - Pick the narrowest check: one rule `./gradlew :sonar-kotlin-checks:test --tests 'org.sonarsource.kotlin.checks.CollectionShouldBeImmutableCheckTest'`; full build `./gradlew build dist`; formatting `./gradlew spotlessCheck`. More commands in [testing](docs/testing.md).
 - New rule: `./gradlew setupRuleStubs -Prule=S42 -PclassName=AnswersEverythingCheck` (`setupGradleRuleStubs` for `.kts`). The stubs write the check, test, sample, metadata resources and the registry entry (`KotlinCheckList.kt` / `KotlinGradleCheckList.kt`); review the diff.
 - Metadata refresh: `./gradlew :sonar-kotlin-plugin:ruleApiUpdateKotlin`; generated resources are not hand-edited.

@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-intellij-rust-project:sources/kotlin/intellij-rust/src/test/kotlin/org/rust/lang/core/macros/RsErrorChainMacroExpansionTest.kt",
+            "uri" : "kotlin-intellij-rust-project:sources/source-projects/kotlin/intellij-rust/src/test/kotlin/org/rust/lang/core/macros/RsErrorChainMacroExpansionTest.kt",
             "index" : -1
           },
           "region" : {

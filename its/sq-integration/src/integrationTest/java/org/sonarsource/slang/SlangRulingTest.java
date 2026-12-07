@@ -122,9 +122,9 @@ class SlangRulingTest {
       expectedDirectory = moduleDirectory.resolve(Path.of("build", "tmp", "empty"));
       Files.createDirectories(expectedDirectory);
     } else {
-      expectedDirectory = moduleDirectory.getParent().resolve(Path.of("ruling", "src", "test", "resources", "expected")).resolve(projectRelativePath(project));
+      expectedDirectory = moduleDirectory.getParent().resolve(Path.of("ruling", "src", "test", "resources", "expected")).resolve(projectKey);
     }
-    Path actualDirectory = moduleDirectory.resolve(Path.of("build", "tmp", "actual", project));
+    Path actualDirectory = moduleDirectory.resolve(Path.of("build", "tmp", "actual", projectKey));
     Files.createDirectories(actualDirectory);
 
     properties.put("sonar.lits.dump.old", expectedDirectory.toString());
@@ -142,7 +142,7 @@ class SlangRulingTest {
   }
 
   private static Path projectDirectory(String project) throws IOException {
-    Path directory = Path.of("..", "sources").resolve(projectRelativePath(project));
+    Path directory = Path.of("..", "sources", "source-projects").resolve(projectRelativePath(project));
     if (!Files.exists(directory)) {
       throw new IOException("Project directory not found: " + directory);
     }
