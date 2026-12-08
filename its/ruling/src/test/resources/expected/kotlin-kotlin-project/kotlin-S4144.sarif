@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/backend/src/org/jetbrains/kotlin/codegen/optimization/boxing/RedundantBoxingInterpreter.kt",
+            "uri" : "kotlin-kotlin-project:compiler/backend/src/org/jetbrains/kotlin/codegen/optimization/boxing/RedundantBoxingInterpreter.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/backend/src/org/jetbrains/kotlin/codegen/optimization/common/ControlFlowGraph.kt",
+            "uri" : "kotlin-kotlin-project:compiler/backend/src/org/jetbrains/kotlin/codegen/optimization/common/ControlFlowGraph.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/tests/org/jetbrains/kotlin/jvm/compiler/Java9ModulesIntegrationTest.kt",
+            "uri" : "kotlin-kotlin-project:compiler/tests/org/jetbrains/kotlin/jvm/compiler/Java9ModulesIntegrationTest.kt",
             "index" : -1
           },
           "region" : {
@@ -95,7 +95,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-live-templates/tests/org/jetbrains/kotlin/idea/liveTemplates/LiveTemplatesTest.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-live-templates/tests/org/jetbrains/kotlin/idea/liveTemplates/LiveTemplatesTest.kt",
             "index" : -1
           },
           "region" : {
@@ -119,7 +119,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/tests/org/jetbrains/kotlin/idea/caches/resolve/Java9MultiModuleHighlightingTest.kt",
+            "uri" : "kotlin-kotlin-project:idea/tests/org/jetbrains/kotlin/idea/caches/resolve/Java9MultiModuleHighlightingTest.kt",
             "index" : -1
           },
           "region" : {
@@ -143,7 +143,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/tests/org/jetbrains/kotlin/idea/caches/resolve/Java9MultiModuleHighlightingTest.kt",
+            "uri" : "kotlin-kotlin-project:idea/tests/org/jetbrains/kotlin/idea/caches/resolve/Java9MultiModuleHighlightingTest.kt",
             "index" : -1
           },
           "region" : {
@@ -167,7 +167,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/tests/org/jetbrains/kotlin/idea/caches/resolve/Java9MultiModuleHighlightingTest.kt",
+            "uri" : "kotlin-kotlin-project:idea/tests/org/jetbrains/kotlin/idea/caches/resolve/Java9MultiModuleHighlightingTest.kt",
             "index" : -1
           },
           "region" : {
@@ -191,7 +191,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/tests/org/jetbrains/kotlin/idea/caches/resolve/Java9MultiModuleHighlightingTest.kt",
+            "uri" : "kotlin-kotlin-project:idea/tests/org/jetbrains/kotlin/idea/caches/resolve/Java9MultiModuleHighlightingTest.kt",
             "index" : -1
           },
           "region" : {
@@ -215,7 +215,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/tests/org/jetbrains/kotlin/idea/caches/resolve/Java9MultiModuleHighlightingTest.kt",
+            "uri" : "kotlin-kotlin-project:idea/tests/org/jetbrains/kotlin/idea/caches/resolve/Java9MultiModuleHighlightingTest.kt",
             "index" : -1
           },
           "region" : {
@@ -239,7 +239,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/tests/org/jetbrains/kotlin/idea/configuration/ConfigureKotlinInTempDirTest.kt",
+            "uri" : "kotlin-kotlin-project:idea/tests/org/jetbrains/kotlin/idea/configuration/ConfigureKotlinInTempDirTest.kt",
             "index" : -1
           },
           "region" : {
@@ -263,7 +263,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/tests/org/jetbrains/kotlin/idea/kdoc/KDocFinderTest.kt",
+            "uri" : "kotlin-kotlin-project:idea/tests/org/jetbrains/kotlin/idea/kdoc/KDocFinderTest.kt",
             "index" : -1
           },
           "region" : {
@@ -287,7 +287,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
+            "uri" : "kotlin-kotlin-project:jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
             "index" : -1
           },
           "region" : {
@@ -311,7 +311,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
+            "uri" : "kotlin-kotlin-project:jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
             "index" : -1
           },
           "region" : {
@@ -335,7 +335,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
+            "uri" : "kotlin-kotlin-project:jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
             "index" : -1
           },
           "region" : {
@@ -359,7 +359,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
+            "uri" : "kotlin-kotlin-project:jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
             "index" : -1
           },
           "region" : {
@@ -383,7 +383,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
+            "uri" : "kotlin-kotlin-project:jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
             "index" : -1
           },
           "region" : {
@@ -407,7 +407,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
+            "uri" : "kotlin-kotlin-project:jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
             "index" : -1
           },
           "region" : {
@@ -431,7 +431,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
+            "uri" : "kotlin-kotlin-project:jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
             "index" : -1
           },
           "region" : {
@@ -455,7 +455,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
+            "uri" : "kotlin-kotlin-project:jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
             "index" : -1
           },
           "region" : {
@@ -479,7 +479,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
+            "uri" : "kotlin-kotlin-project:jps-plugin/jps-tests/test/org/jetbrains/kotlin/jps/build/KotlinJpsBuildTest.kt",
             "index" : -1
           },
           "region" : {
@@ -503,7 +503,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/libraries/stdlib/test/collections/MapTest.kt",
+            "uri" : "kotlin-kotlin-project:libraries/stdlib/test/collections/MapTest.kt",
             "index" : -1
           },
           "region" : {

@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/ui/ViewModelFactory.kt",
+            "uri" : "kotlin-android-architecture-components-project:BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/ui/ViewModelFactory.kt",
             "index" : -1
           },
           "region" : {

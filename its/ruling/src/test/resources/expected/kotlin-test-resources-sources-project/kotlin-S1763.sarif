@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-test-resources-sources-project:ruling/src/integrationTest/resources/sources/kotlin/S1763.kt",
+            "uri" : "kotlin-test-resources-sources-project:S1763.kt",
             "index" : -1
           },
           "region" : {

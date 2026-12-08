@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/core/src/main/kotlin/net/corda/core/utilities/NonEmptySet.kt",
+            "uri" : "kotlin-corda-project:core/src/main/kotlin/net/corda/core/utilities/NonEmptySet.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/core/src/main/kotlin/net/corda/core/utilities/ProgressTracker.kt",
+            "uri" : "kotlin-corda-project:core/src/main/kotlin/net/corda/core/utilities/ProgressTracker.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/core/src/main/kotlin/net/corda/core/utilities/ProgressTracker.kt",
+            "uri" : "kotlin-corda-project:core/src/main/kotlin/net/corda/core/utilities/ProgressTracker.kt",
             "index" : -1
           },
           "region" : {

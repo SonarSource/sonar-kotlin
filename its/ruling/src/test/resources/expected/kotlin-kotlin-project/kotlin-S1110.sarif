@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/eval4j/src/org/jetbrains/eval4j/interpreter.kt",
+            "uri" : "kotlin-kotlin-project:eval4j/src/org/jetbrains/eval4j/interpreter.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/facet/facetUtils.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/facet/facetUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/versions/KotlinUpdatePluginComponent.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/versions/KotlinUpdatePluginComponent.kt",
             "index" : -1
           },
           "region" : {
@@ -95,7 +95,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/ultimate/src/org/jetbrains/kotlin/idea/spring/generate/generateDependenciesUtils.kt",
+            "uri" : "kotlin-kotlin-project:ultimate/src/org/jetbrains/kotlin/idea/spring/generate/generateDependenciesUtils.kt",
             "index" : -1
           },
           "region" : {

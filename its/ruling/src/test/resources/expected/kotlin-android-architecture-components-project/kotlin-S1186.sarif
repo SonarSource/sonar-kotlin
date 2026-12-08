@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
             "index" : -1
           },
           "region" : {
@@ -95,7 +95,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
             "index" : -1
           },
           "region" : {
@@ -119,7 +119,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
             "index" : -1
           },
           "region" : {
@@ -143,7 +143,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
             "index" : -1
           },
           "region" : {
@@ -167,7 +167,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/repository/NetworkBoundResource.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/repository/NetworkBoundResource.kt",
             "index" : -1
           },
           "region" : {

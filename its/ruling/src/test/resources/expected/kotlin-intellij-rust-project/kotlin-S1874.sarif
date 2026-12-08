@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-intellij-rust-project:sources/source-projects/kotlin/intellij-rust/src/main/kotlin/org/rust/toml/RsTomlCompletionProvider.kt",
+            "uri" : "kotlin-intellij-rust-project:src/main/kotlin/org/rust/toml/RsTomlCompletionProvider.kt",
             "index" : -1
           },
           "region" : {

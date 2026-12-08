@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/buildSrc/src/main/kotlin/pill/kotlinPluginArtifact.kt",
+            "uri" : "kotlin-kotlin-project:buildSrc/src/main/kotlin/pill/kotlinPluginArtifact.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/backend/src/org/jetbrains/kotlin/codegen/inline/MethodInliner.kt",
+            "uri" : "kotlin-kotlin-project:compiler/backend/src/org/jetbrains/kotlin/codegen/inline/MethodInliner.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/backend/src/org/jetbrains/kotlin/codegen/inline/MethodInliner.kt",
+            "uri" : "kotlin-kotlin-project:compiler/backend/src/org/jetbrains/kotlin/codegen/inline/MethodInliner.kt",
             "index" : -1
           },
           "region" : {
@@ -95,7 +95,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/backend/src/org/jetbrains/kotlin/codegen/inline/MethodInliner.kt",
+            "uri" : "kotlin-kotlin-project:compiler/backend/src/org/jetbrains/kotlin/codegen/inline/MethodInliner.kt",
             "index" : -1
           },
           "region" : {
@@ -119,7 +119,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/backend/src/org/jetbrains/kotlin/codegen/inline/defaultMethodUtil.kt",
+            "uri" : "kotlin-kotlin-project:compiler/backend/src/org/jetbrains/kotlin/codegen/inline/defaultMethodUtil.kt",
             "index" : -1
           },
           "region" : {
@@ -143,7 +143,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/backend/src/org/jetbrains/kotlin/codegen/inline/inlineCodegenUtils.kt",
+            "uri" : "kotlin-kotlin-project:compiler/backend/src/org/jetbrains/kotlin/codegen/inline/inlineCodegenUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -167,7 +167,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/backend/src/org/jetbrains/kotlin/codegen/optimization/boxing/StackPeepholeOptimizationsTransformer.kt",
+            "uri" : "kotlin-kotlin-project:compiler/backend/src/org/jetbrains/kotlin/codegen/optimization/boxing/StackPeepholeOptimizationsTransformer.kt",
             "index" : -1
           },
           "region" : {
@@ -191,7 +191,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/backend/src/org/jetbrains/kotlin/codegen/optimization/nullCheck/RedundantNullCheckMethodTransformer.kt",
+            "uri" : "kotlin-kotlin-project:compiler/backend/src/org/jetbrains/kotlin/codegen/optimization/nullCheck/RedundantNullCheckMethodTransformer.kt",
             "index" : -1
           },
           "region" : {
@@ -215,7 +215,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/cli/cli-common/src/org/jetbrains/kotlin/cli/common/repl/GenericReplCompilingEvaluator.kt",
+            "uri" : "kotlin-kotlin-project:compiler/cli/cli-common/src/org/jetbrains/kotlin/cli/common/repl/GenericReplCompilingEvaluator.kt",
             "index" : -1
           },
           "region" : {
@@ -239,7 +239,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/cli/src/org/jetbrains/kotlin/cli/js/dce/K2JSDce.kt",
+            "uri" : "kotlin-kotlin-project:compiler/cli/src/org/jetbrains/kotlin/cli/js/dce/K2JSDce.kt",
             "index" : -1
           },
           "region" : {
@@ -263,7 +263,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/daemon/daemon-client/src/org/jetbrains/kotlin/daemon/client/KotlinCompilerClient.kt",
+            "uri" : "kotlin-kotlin-project:compiler/daemon/daemon-client/src/org/jetbrains/kotlin/daemon/client/KotlinCompilerClient.kt",
             "index" : -1
           },
           "region" : {
@@ -287,7 +287,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/daemon/daemon-common/src/org/jetbrains/kotlin/daemon/common/DaemonParams.kt",
+            "uri" : "kotlin-kotlin-project:compiler/daemon/daemon-common/src/org/jetbrains/kotlin/daemon/common/DaemonParams.kt",
             "index" : -1
           },
           "region" : {
@@ -311,7 +311,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend.java/src/org/jetbrains/kotlin/resolve/jvm/checkers/JavaNullabilityChecker.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend.java/src/org/jetbrains/kotlin/resolve/jvm/checkers/JavaNullabilityChecker.kt",
             "index" : -1
           },
           "region" : {
@@ -335,7 +335,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend.java/src/org/jetbrains/kotlin/resolve/jvm/checkers/JavaNullabilityChecker.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend.java/src/org/jetbrains/kotlin/resolve/jvm/checkers/JavaNullabilityChecker.kt",
             "index" : -1
           },
           "region" : {
@@ -359,7 +359,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend.script/src/org/jetbrains/kotlin/script/reflectionUtil.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend.script/src/org/jetbrains/kotlin/script/reflectionUtil.kt",
             "index" : -1
           },
           "region" : {
@@ -383,7 +383,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/cfg/ControlFlowInformationProvider.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/cfg/ControlFlowInformationProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -407,7 +407,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/cfg/pseudocode/pseudocodeUtils.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/cfg/pseudocode/pseudocodeUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -431,7 +431,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/cfg/pseudocode/pseudocodeUtils.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/cfg/pseudocode/pseudocodeUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -455,7 +455,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/cfg/pseudocode/pseudocodeUtils.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/cfg/pseudocode/pseudocodeUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -479,7 +479,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/resolve/TypeAliasExpander.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/resolve/TypeAliasExpander.kt",
             "index" : -1
           },
           "region" : {
@@ -503,7 +503,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/resolve/calls/DiagnosticReporterByTrackingStrategy.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/resolve/calls/DiagnosticReporterByTrackingStrategy.kt",
             "index" : -1
           },
           "region" : {
@@ -527,7 +527,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/resolve/calls/checkers/coroutineCallChecker.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/resolve/calls/checkers/coroutineCallChecker.kt",
             "index" : -1
           },
           "region" : {
@@ -551,7 +551,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/resolve/calls/smartcasts/IdentifierInfo.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/resolve/calls/smartcasts/IdentifierInfo.kt",
             "index" : -1
           },
           "region" : {
@@ -575,7 +575,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/resolve/calls/tower/KotlinToResolvedCallTransformer.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/resolve/calls/tower/KotlinToResolvedCallTransformer.kt",
             "index" : -1
           },
           "region" : {
@@ -599,7 +599,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/resolve/calls/tower/PSICallResolver.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/resolve/calls/tower/PSICallResolver.kt",
             "index" : -1
           },
           "region" : {
@@ -623,7 +623,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/resolve/lazy/LazyDeclarationResolver.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/resolve/lazy/LazyDeclarationResolver.kt",
             "index" : -1
           },
           "region" : {
@@ -647,7 +647,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/types/expressions/DoubleColonExpressionResolver.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/types/expressions/DoubleColonExpressionResolver.kt",
             "index" : -1
           },
           "region" : {
@@ -671,7 +671,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/types/expressions/DoubleColonExpressionResolver.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/types/expressions/DoubleColonExpressionResolver.kt",
             "index" : -1
           },
           "region" : {
@@ -695,7 +695,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/frontend/src/org/jetbrains/kotlin/types/expressions/LabelResolver.kt",
+            "uri" : "kotlin-kotlin-project:compiler/frontend/src/org/jetbrains/kotlin/types/expressions/LabelResolver.kt",
             "index" : -1
           },
           "region" : {
@@ -719,7 +719,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/ir/ir.psi2ir/src/org/jetbrains/kotlin/psi2ir/generators/ArgumentsGenerationUtils.kt",
+            "uri" : "kotlin-kotlin-project:compiler/ir/ir.psi2ir/src/org/jetbrains/kotlin/psi2ir/generators/ArgumentsGenerationUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -743,7 +743,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/ir/ir.psi2ir/src/org/jetbrains/kotlin/psi2ir/generators/ArgumentsGenerationUtils.kt",
+            "uri" : "kotlin-kotlin-project:compiler/ir/ir.psi2ir/src/org/jetbrains/kotlin/psi2ir/generators/ArgumentsGenerationUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -767,7 +767,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/ir/ir.psi2ir/src/org/jetbrains/kotlin/psi2ir/generators/AssignmentGenerator.kt",
+            "uri" : "kotlin-kotlin-project:compiler/ir/ir.psi2ir/src/org/jetbrains/kotlin/psi2ir/generators/AssignmentGenerator.kt",
             "index" : -1
           },
           "region" : {
@@ -791,7 +791,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/ir/ir.psi2ir/src/org/jetbrains/kotlin/psi2ir/generators/BodyGenerator.kt",
+            "uri" : "kotlin-kotlin-project:compiler/ir/ir.psi2ir/src/org/jetbrains/kotlin/psi2ir/generators/BodyGenerator.kt",
             "index" : -1
           },
           "region" : {
@@ -815,7 +815,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/javac-wrapper/src/org/jetbrains/kotlin/javac/resolve/ConstantEvaluator.kt",
+            "uri" : "kotlin-kotlin-project:compiler/javac-wrapper/src/org/jetbrains/kotlin/javac/resolve/ConstantEvaluator.kt",
             "index" : -1
           },
           "region" : {
@@ -839,7 +839,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/javac-wrapper/src/org/jetbrains/kotlin/javac/resolve/ConstantEvaluator.kt",
+            "uri" : "kotlin-kotlin-project:compiler/javac-wrapper/src/org/jetbrains/kotlin/javac/resolve/ConstantEvaluator.kt",
             "index" : -1
           },
           "region" : {
@@ -863,7 +863,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/javac-wrapper/src/org/jetbrains/kotlin/javac/resolve/ConstantEvaluator.kt",
+            "uri" : "kotlin-kotlin-project:compiler/javac-wrapper/src/org/jetbrains/kotlin/javac/resolve/ConstantEvaluator.kt",
             "index" : -1
           },
           "region" : {
@@ -887,7 +887,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/javac-wrapper/src/org/jetbrains/kotlin/javac/resolve/ConstantEvaluator.kt",
+            "uri" : "kotlin-kotlin-project:compiler/javac-wrapper/src/org/jetbrains/kotlin/javac/resolve/ConstantEvaluator.kt",
             "index" : -1
           },
           "region" : {
@@ -911,7 +911,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/javac-wrapper/src/org/jetbrains/kotlin/javac/resolve/ConstantEvaluator.kt",
+            "uri" : "kotlin-kotlin-project:compiler/javac-wrapper/src/org/jetbrains/kotlin/javac/resolve/ConstantEvaluator.kt",
             "index" : -1
           },
           "region" : {
@@ -935,7 +935,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/light-classes/src/org/jetbrains/kotlin/asJava/elements/lightAnnotations.kt",
+            "uri" : "kotlin-kotlin-project:compiler/light-classes/src/org/jetbrains/kotlin/asJava/elements/lightAnnotations.kt",
             "index" : -1
           },
           "region" : {
@@ -959,7 +959,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/resolution/src/org/jetbrains/kotlin/resolve/calls/components/CallableReferenceResolution.kt",
+            "uri" : "kotlin-kotlin-project:compiler/resolution/src/org/jetbrains/kotlin/resolve/calls/components/CallableReferenceResolution.kt",
             "index" : -1
           },
           "region" : {
@@ -983,7 +983,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/resolution/src/org/jetbrains/kotlin/resolve/multiplatform/ExpectedActualResolver.kt",
+            "uri" : "kotlin-kotlin-project:compiler/resolution/src/org/jetbrains/kotlin/resolve/multiplatform/ExpectedActualResolver.kt",
             "index" : -1
           },
           "region" : {
@@ -1007,7 +1007,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/resolution/src/org/jetbrains/kotlin/types/TypeApproximator.kt",
+            "uri" : "kotlin-kotlin-project:compiler/resolution/src/org/jetbrains/kotlin/types/TypeApproximator.kt",
             "index" : -1
           },
           "region" : {
@@ -1031,7 +1031,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/resolution/src/org/jetbrains/kotlin/types/TypeApproximator.kt",
+            "uri" : "kotlin-kotlin-project:compiler/resolution/src/org/jetbrains/kotlin/types/TypeApproximator.kt",
             "index" : -1
           },
           "region" : {
@@ -1055,7 +1055,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/resolution/src/org/jetbrains/kotlin/types/TypeApproximator.kt",
+            "uri" : "kotlin-kotlin-project:compiler/resolution/src/org/jetbrains/kotlin/types/TypeApproximator.kt",
             "index" : -1
           },
           "region" : {
@@ -1079,7 +1079,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/core/descriptors.jvm/src/org/jetbrains/kotlin/load/java/lazy/descriptors/LazyJavaPackageScope.kt",
+            "uri" : "kotlin-kotlin-project:core/descriptors.jvm/src/org/jetbrains/kotlin/load/java/lazy/descriptors/LazyJavaPackageScope.kt",
             "index" : -1
           },
           "region" : {
@@ -1103,7 +1103,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/core/descriptors.jvm/src/org/jetbrains/kotlin/load/java/typeEnhancement/typeEnhancement.kt",
+            "uri" : "kotlin-kotlin-project:core/descriptors.jvm/src/org/jetbrains/kotlin/load/java/typeEnhancement/typeEnhancement.kt",
             "index" : -1
           },
           "region" : {
@@ -1127,7 +1127,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/core/descriptors.jvm/src/org/jetbrains/kotlin/load/kotlin/typeSignatureMapping.kt",
+            "uri" : "kotlin-kotlin-project:core/descriptors.jvm/src/org/jetbrains/kotlin/load/kotlin/typeSignatureMapping.kt",
             "index" : -1
           },
           "region" : {
@@ -1151,7 +1151,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/core/descriptors.jvm/src/org/jetbrains/kotlin/load/kotlin/typeSignatureMapping.kt",
+            "uri" : "kotlin-kotlin-project:core/descriptors.jvm/src/org/jetbrains/kotlin/load/kotlin/typeSignatureMapping.kt",
             "index" : -1
           },
           "region" : {
@@ -1175,7 +1175,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/core/descriptors.runtime/src/kotlin/reflect/jvm/internal/components/ReflectKotlinClass.kt",
+            "uri" : "kotlin-kotlin-project:core/descriptors.runtime/src/kotlin/reflect/jvm/internal/components/ReflectKotlinClass.kt",
             "index" : -1
           },
           "region" : {
@@ -1199,7 +1199,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/core/descriptors/src/org/jetbrains/kotlin/types/checker/NewKotlinTypeChecker.kt",
+            "uri" : "kotlin-kotlin-project:core/descriptors/src/org/jetbrains/kotlin/types/checker/NewKotlinTypeChecker.kt",
             "index" : -1
           },
           "region" : {
@@ -1223,7 +1223,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/core/deserialization/src/org/jetbrains/kotlin/serialization/deserialization/AnnotationDeserializer.kt",
+            "uri" : "kotlin-kotlin-project:core/deserialization/src/org/jetbrains/kotlin/serialization/deserialization/AnnotationDeserializer.kt",
             "index" : -1
           },
           "region" : {
@@ -1247,7 +1247,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/core/reflection.jvm/src/kotlin/reflect/jvm/internal/KPropertyImpl.kt",
+            "uri" : "kotlin-kotlin-project:core/reflection.jvm/src/kotlin/reflect/jvm/internal/KPropertyImpl.kt",
             "index" : -1
           },
           "region" : {
@@ -1271,7 +1271,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/core/reflection.jvm/src/kotlin/reflect/jvm/internal/KPropertyImpl.kt",
+            "uri" : "kotlin-kotlin-project:core/reflection.jvm/src/kotlin/reflect/jvm/internal/KPropertyImpl.kt",
             "index" : -1
           },
           "region" : {
@@ -1295,7 +1295,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/core/reflection.jvm/src/kotlin/reflect/jvm/internal/RuntimeTypeMapper.kt",
+            "uri" : "kotlin-kotlin-project:core/reflection.jvm/src/kotlin/reflect/jvm/internal/RuntimeTypeMapper.kt",
             "index" : -1
           },
           "region" : {
@@ -1319,7 +1319,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/eval4j/src/org/jetbrains/eval4j/interpreter.kt",
+            "uri" : "kotlin-kotlin-project:eval4j/src/org/jetbrains/eval4j/interpreter.kt",
             "index" : -1
           },
           "region" : {
@@ -1343,7 +1343,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/eval4j/src/org/jetbrains/eval4j/interpreterLoop.kt",
+            "uri" : "kotlin-kotlin-project:eval4j/src/org/jetbrains/eval4j/interpreterLoop.kt",
             "index" : -1
           },
           "region" : {
@@ -1367,7 +1367,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/eval4j/src/org/jetbrains/eval4j/interpreterLoop.kt",
+            "uri" : "kotlin-kotlin-project:eval4j/src/org/jetbrains/eval4j/interpreterLoop.kt",
             "index" : -1
           },
           "region" : {
@@ -1391,7 +1391,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/formatter/src/org/jetbrains/kotlin/idea/formatter/KotlinCommonBlock.kt",
+            "uri" : "kotlin-kotlin-project:idea/formatter/src/org/jetbrains/kotlin/idea/formatter/KotlinCommonBlock.kt",
             "index" : -1
           },
           "region" : {
@@ -1415,7 +1415,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/formatter/src/org/jetbrains/kotlin/idea/formatter/KotlinCommonBlock.kt",
+            "uri" : "kotlin-kotlin-project:idea/formatter/src/org/jetbrains/kotlin/idea/formatter/KotlinCommonBlock.kt",
             "index" : -1
           },
           "region" : {
@@ -1439,7 +1439,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/formatter/src/org/jetbrains/kotlin/idea/formatter/KotlinCommonBlock.kt",
+            "uri" : "kotlin-kotlin-project:idea/formatter/src/org/jetbrains/kotlin/idea/formatter/KotlinCommonBlock.kt",
             "index" : -1
           },
           "region" : {
@@ -1463,7 +1463,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/formatter/src/org/jetbrains/kotlin/idea/formatter/KotlinCommonBlock.kt",
+            "uri" : "kotlin-kotlin-project:idea/formatter/src/org/jetbrains/kotlin/idea/formatter/KotlinCommonBlock.kt",
             "index" : -1
           },
           "region" : {
@@ -1487,7 +1487,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/ide-common/src/org/jetbrains/kotlin/idea/util/CallType.kt",
+            "uri" : "kotlin-kotlin-project:idea/ide-common/src/org/jetbrains/kotlin/idea/util/CallType.kt",
             "index" : -1
           },
           "region" : {
@@ -1511,7 +1511,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/ide-common/src/org/jetbrains/kotlin/idea/util/CallType.kt",
+            "uri" : "kotlin-kotlin-project:idea/ide-common/src/org/jetbrains/kotlin/idea/util/CallType.kt",
             "index" : -1
           },
           "region" : {
@@ -1535,7 +1535,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/ide-common/src/org/jetbrains/kotlin/resolve/lazy/PartialBodyResolveFilter.kt",
+            "uri" : "kotlin-kotlin-project:idea/ide-common/src/org/jetbrains/kotlin/resolve/lazy/PartialBodyResolveFilter.kt",
             "index" : -1
           },
           "region" : {
@@ -1559,7 +1559,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-analysis/src/org/jetbrains/kotlin/idea/decompiler/common/KotlinMetadataStubBuilder.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-analysis/src/org/jetbrains/kotlin/idea/decompiler/common/KotlinMetadataStubBuilder.kt",
             "index" : -1
           },
           "region" : {
@@ -1583,7 +1583,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-analysis/src/org/jetbrains/kotlin/idea/highlighter/KotlinPsiChecker.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-analysis/src/org/jetbrains/kotlin/idea/highlighter/KotlinPsiChecker.kt",
             "index" : -1
           },
           "region" : {
@@ -1607,7 +1607,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-analysis/src/org/jetbrains/kotlin/idea/highlighter/KotlinPsiChecker.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-analysis/src/org/jetbrains/kotlin/idea/highlighter/KotlinPsiChecker.kt",
             "index" : -1
           },
           "region" : {
@@ -1631,7 +1631,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-analysis/src/org/jetbrains/kotlin/idea/project/ResolveElementCache.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-analysis/src/org/jetbrains/kotlin/idea/project/ResolveElementCache.kt",
             "index" : -1
           },
           "region" : {
@@ -1655,7 +1655,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-analysis/src/org/jetbrains/kotlin/idea/search/usagesSearch/ExpressionsOfTypeProcessor.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-analysis/src/org/jetbrains/kotlin/idea/search/usagesSearch/ExpressionsOfTypeProcessor.kt",
             "index" : -1
           },
           "region" : {
@@ -1679,7 +1679,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-analysis/src/org/jetbrains/kotlin/idea/search/usagesSearch/ExpressionsOfTypeProcessor.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-analysis/src/org/jetbrains/kotlin/idea/search/usagesSearch/ExpressionsOfTypeProcessor.kt",
             "index" : -1
           },
           "region" : {
@@ -1703,7 +1703,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-analysis/src/org/jetbrains/kotlin/idea/search/usagesSearch/operators/OperatorReferenceSearcher.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-analysis/src/org/jetbrains/kotlin/idea/search/usagesSearch/operators/OperatorReferenceSearcher.kt",
             "index" : -1
           },
           "region" : {
@@ -1727,7 +1727,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-analysis/src/org/jetbrains/kotlin/idea/stubindex/IndexUtils.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-analysis/src/org/jetbrains/kotlin/idea/stubindex/IndexUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -1751,7 +1751,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-completion/src/org/jetbrains/kotlin/idea/completion/BasicLookupElementFactory.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-completion/src/org/jetbrains/kotlin/idea/completion/BasicLookupElementFactory.kt",
             "index" : -1
           },
           "region" : {
@@ -1775,7 +1775,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-completion/src/org/jetbrains/kotlin/idea/completion/InsertHandlerProvider.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-completion/src/org/jetbrains/kotlin/idea/completion/InsertHandlerProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -1799,7 +1799,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-completion/src/org/jetbrains/kotlin/idea/completion/InsertHandlerProvider.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-completion/src/org/jetbrains/kotlin/idea/completion/InsertHandlerProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -1823,7 +1823,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-completion/src/org/jetbrains/kotlin/idea/completion/KeywordCompletion.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-completion/src/org/jetbrains/kotlin/idea/completion/KeywordCompletion.kt",
             "index" : -1
           },
           "region" : {
@@ -1847,7 +1847,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-completion/src/org/jetbrains/kotlin/idea/completion/KeywordCompletion.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-completion/src/org/jetbrains/kotlin/idea/completion/KeywordCompletion.kt",
             "index" : -1
           },
           "region" : {
@@ -1871,7 +1871,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-completion/src/org/jetbrains/kotlin/idea/completion/smart/SmartCompletion.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-completion/src/org/jetbrains/kotlin/idea/completion/smart/SmartCompletion.kt",
             "index" : -1
           },
           "region" : {
@@ -1895,7 +1895,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-core/src/org/jetbrains/kotlin/idea/core/KotlinNameSuggester.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-core/src/org/jetbrains/kotlin/idea/core/KotlinNameSuggester.kt",
             "index" : -1
           },
           "region" : {
@@ -1919,7 +1919,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-jvm/src/org/jetbrains/kotlin/idea/debugger/DebuggerClassNameProvider.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-jvm/src/org/jetbrains/kotlin/idea/debugger/DebuggerClassNameProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -1943,7 +1943,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-jvm/src/org/jetbrains/kotlin/idea/debugger/DebuggerClassNameProvider.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-jvm/src/org/jetbrains/kotlin/idea/debugger/DebuggerClassNameProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -1967,7 +1967,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-jvm/src/org/jetbrains/kotlin/idea/debugger/DebuggerClassNameProvider.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-jvm/src/org/jetbrains/kotlin/idea/debugger/DebuggerClassNameProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -1991,7 +1991,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-jvm/src/org/jetbrains/kotlin/idea/debugger/breakpoints/KotlinFieldBreakpoint.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-jvm/src/org/jetbrains/kotlin/idea/debugger/breakpoints/KotlinFieldBreakpoint.kt",
             "index" : -1
           },
           "region" : {
@@ -2015,7 +2015,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-jvm/src/org/jetbrains/kotlin/idea/debugger/evaluate/FrameVisitor.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-jvm/src/org/jetbrains/kotlin/idea/debugger/evaluate/FrameVisitor.kt",
             "index" : -1
           },
           "region" : {
@@ -2039,7 +2039,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-jvm/src/org/jetbrains/kotlin/idea/debugger/evaluate/extractFunctionForDebuggerUtil.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-jvm/src/org/jetbrains/kotlin/idea/debugger/evaluate/extractFunctionForDebuggerUtil.kt",
             "index" : -1
           },
           "region" : {
@@ -2063,7 +2063,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-jvm/src/org/jetbrains/kotlin/idea/internal/KotlinBytecodeToolWindow.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-jvm/src/org/jetbrains/kotlin/idea/internal/KotlinBytecodeToolWindow.kt",
             "index" : -1
           },
           "region" : {
@@ -2087,7 +2087,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-jvm/src/org/jetbrains/kotlin/idea/scratch/compile/KtCompilingExecutor.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-jvm/src/org/jetbrains/kotlin/idea/scratch/compile/KtCompilingExecutor.kt",
             "index" : -1
           },
           "region" : {
@@ -2111,7 +2111,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/idea-repl/src/org/jetbrains/kotlin/console/HistoryKeyListener.kt",
+            "uri" : "kotlin-kotlin-project:idea/idea-repl/src/org/jetbrains/kotlin/console/HistoryKeyListener.kt",
             "index" : -1
           },
           "region" : {
@@ -2135,7 +2135,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/codeInliner/CodeInliner.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/codeInliner/CodeInliner.kt",
             "index" : -1
           },
           "region" : {
@@ -2159,7 +2159,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/codeInliner/UsageReplacementStrategy.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/codeInliner/UsageReplacementStrategy.kt",
             "index" : -1
           },
           "region" : {
@@ -2183,7 +2183,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/codeInsight/KotlinBreadcrumbsInfoProvider.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/codeInsight/KotlinBreadcrumbsInfoProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -2207,7 +2207,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/editor/KotlinLiteralCopyPasteProcessor.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/editor/KotlinLiteralCopyPasteProcessor.kt",
             "index" : -1
           },
           "region" : {
@@ -2231,7 +2231,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/findUsages/KotlinElementDescriptionProvider.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/findUsages/KotlinElementDescriptionProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -2255,7 +2255,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/findUsages/KotlinFindUsagesHandlerFactory.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/findUsages/KotlinFindUsagesHandlerFactory.kt",
             "index" : -1
           },
           "region" : {
@@ -2279,7 +2279,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/formatter/KotlinLanguageCodeStyleSettingsProvider.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/formatter/KotlinLanguageCodeStyleSettingsProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -2303,7 +2303,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/formatter/KotlinLanguageCodeStyleSettingsProvider.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/formatter/KotlinLanguageCodeStyleSettingsProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -2327,7 +2327,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/formatter/KotlinLanguageCodeStyleSettingsProvider.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/formatter/KotlinLanguageCodeStyleSettingsProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -2351,7 +2351,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/formatter/KotlinLanguageCodeStyleSettingsProvider.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/formatter/KotlinLanguageCodeStyleSettingsProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -2375,7 +2375,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/formatter/KotlinLanguageCodeStyleSettingsProvider.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/formatter/KotlinLanguageCodeStyleSettingsProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -2399,7 +2399,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/highlighter/KotlinRainbowVisitor.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/highlighter/KotlinRainbowVisitor.kt",
             "index" : -1
           },
           "region" : {
@@ -2423,7 +2423,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/highlighter/KotlinRecursiveCallLineMarkerProvider.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/highlighter/KotlinRecursiveCallLineMarkerProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -2447,7 +2447,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/inspections/MayBeConstantInspection.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/inspections/MayBeConstantInspection.kt",
             "index" : -1
           },
           "region" : {
@@ -2471,7 +2471,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/inspections/RedundantExplicitTypeInspection.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/inspections/RedundantExplicitTypeInspection.kt",
             "index" : -1
           },
           "region" : {
@@ -2495,7 +2495,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/inspections/UseExpressionBodyInspection.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/inspections/UseExpressionBodyInspection.kt",
             "index" : -1
           },
           "region" : {
@@ -2519,7 +2519,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/inspections/conventionNameCalls/ReplaceCallWithBinaryOperatorInspection.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/inspections/conventionNameCalls/ReplaceCallWithBinaryOperatorInspection.kt",
             "index" : -1
           },
           "region" : {
@@ -2543,7 +2543,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/AddAnnotationUseSiteTargetIntention.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/AddAnnotationUseSiteTargetIntention.kt",
             "index" : -1
           },
           "region" : {
@@ -2567,7 +2567,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/ConvertArrayParameterToVarargIntention.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/ConvertArrayParameterToVarargIntention.kt",
             "index" : -1
           },
           "region" : {
@@ -2591,7 +2591,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/ConvertLambdaToReferenceIntention.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/ConvertLambdaToReferenceIntention.kt",
             "index" : -1
           },
           "region" : {
@@ -2615,7 +2615,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/ConvertLambdaToReferenceIntention.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/ConvertLambdaToReferenceIntention.kt",
             "index" : -1
           },
           "region" : {
@@ -2639,7 +2639,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/ConvertToStringTemplateIntention.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/ConvertToStringTemplateIntention.kt",
             "index" : -1
           },
           "region" : {
@@ -2663,7 +2663,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/MoveMemberToCompanionObjectIntention.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/MoveMemberToCompanionObjectIntention.kt",
             "index" : -1
           },
           "region" : {
@@ -2687,7 +2687,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/SimplifyBooleanWithConstantsIntention.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/SimplifyBooleanWithConstantsIntention.kt",
             "index" : -1
           },
           "region" : {
@@ -2711,7 +2711,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/branchedTransformations/branchedTransformationUtils.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/branchedTransformations/branchedTransformationUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -2735,7 +2735,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/declarations/ConvertMemberToExtensionIntention.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/declarations/ConvertMemberToExtensionIntention.kt",
             "index" : -1
           },
           "region" : {
@@ -2759,7 +2759,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/loopToCallChain/matchAndConvert.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/loopToCallChain/matchAndConvert.kt",
             "index" : -1
           },
           "region" : {
@@ -2783,7 +2783,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/loopToCallChain/matchAndConvert.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/loopToCallChain/matchAndConvert.kt",
             "index" : -1
           },
           "region" : {
@@ -2807,7 +2807,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/loopToCallChain/result/AddToCollectionTransformation.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/loopToCallChain/result/AddToCollectionTransformation.kt",
             "index" : -1
           },
           "region" : {
@@ -2831,7 +2831,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/loopToCallChain/result/AddToCollectionTransformation.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/loopToCallChain/result/AddToCollectionTransformation.kt",
             "index" : -1
           },
           "region" : {
@@ -2855,7 +2855,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/loopToCallChain/result/AddToCollectionTransformation.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/loopToCallChain/result/AddToCollectionTransformation.kt",
             "index" : -1
           },
           "region" : {
@@ -2879,7 +2879,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/intentions/loopToCallChain/result/FindTransformationMatcher.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/intentions/loopToCallChain/result/FindTransformationMatcher.kt",
             "index" : -1
           },
           "region" : {
@@ -2903,7 +2903,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/quickfix/ExclExclCallFixes.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/quickfix/ExclExclCallFixes.kt",
             "index" : -1
           },
           "region" : {
@@ -2927,7 +2927,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/quickfix/ReplaceInfixOrOperatorCallFix.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/quickfix/ReplaceInfixOrOperatorCallFix.kt",
             "index" : -1
           },
           "region" : {
@@ -2951,7 +2951,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/quickfix/createFromUsage/callableBuilder/CallableBuilder.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/quickfix/createFromUsage/callableBuilder/CallableBuilder.kt",
             "index" : -1
           },
           "region" : {
@@ -2975,7 +2975,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/quickfix/createFromUsage/callableBuilder/CallableBuilder.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/quickfix/createFromUsage/callableBuilder/CallableBuilder.kt",
             "index" : -1
           },
           "region" : {
@@ -2999,7 +2999,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/quickfix/createFromUsage/callableBuilder/typeUtils.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/quickfix/createFromUsage/callableBuilder/typeUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -3023,7 +3023,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/quickfix/replaceWith/DeprecatedSymbolUsageFixBase.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/quickfix/replaceWith/DeprecatedSymbolUsageFixBase.kt",
             "index" : -1
           },
           "region" : {
@@ -3047,7 +3047,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/quickfix/replaceWith/DeprecatedSymbolUsageFixBase.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/quickfix/replaceWith/DeprecatedSymbolUsageFixBase.kt",
             "index" : -1
           },
           "region" : {
@@ -3071,7 +3071,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/quickfix/replaceWith/ReplaceWithAnnotationAnalyzer.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/quickfix/replaceWith/ReplaceWithAnnotationAnalyzer.kt",
             "index" : -1
           },
           "region" : {
@@ -3095,7 +3095,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/refactoring/changeSignature/KotlinChangeSignature.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/refactoring/changeSignature/KotlinChangeSignature.kt",
             "index" : -1
           },
           "region" : {
@@ -3119,7 +3119,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/refactoring/changeSignature/KotlinChangeSignatureUsageProcessor.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/refactoring/changeSignature/KotlinChangeSignatureUsageProcessor.kt",
             "index" : -1
           },
           "region" : {
@@ -3143,7 +3143,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/refactoring/changeSignature/KotlinChangeSignatureUsageProcessor.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/refactoring/changeSignature/KotlinChangeSignatureUsageProcessor.kt",
             "index" : -1
           },
           "region" : {
@@ -3167,7 +3167,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/refactoring/introduce/extractionEngine/ExtractionEngine.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/refactoring/introduce/extractionEngine/ExtractionEngine.kt",
             "index" : -1
           },
           "region" : {
@@ -3191,7 +3191,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/refactoring/move/moveDeclarations/MoveKotlinDeclarationsHandler.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/refactoring/move/moveDeclarations/MoveKotlinDeclarationsHandler.kt",
             "index" : -1
           },
           "region" : {
@@ -3215,7 +3215,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/refactoring/move/moveUtils.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/refactoring/move/moveUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -3239,7 +3239,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/refactoring/pullUp/KotlinPullUpHelper.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/refactoring/pullUp/KotlinPullUpHelper.kt",
             "index" : -1
           },
           "region" : {
@@ -3263,7 +3263,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/refactoring/pushDown/JavaToKotlinPushDownDelegate.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/refactoring/pushDown/JavaToKotlinPushDownDelegate.kt",
             "index" : -1
           },
           "region" : {
@@ -3287,7 +3287,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/refactoring/pushDown/pushDownConflictsUtils.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/refactoring/pushDown/pushDownConflictsUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -3311,7 +3311,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/refactoring/safeDelete/KotlinSafeDeleteProcessor.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/refactoring/safeDelete/KotlinSafeDeleteProcessor.kt",
             "index" : -1
           },
           "region" : {
@@ -3335,7 +3335,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/src/org/jetbrains/kotlin/idea/slicer/Slicer.kt",
+            "uri" : "kotlin-kotlin-project:idea/src/org/jetbrains/kotlin/idea/slicer/Slicer.kt",
             "index" : -1
           },
           "region" : {
@@ -3359,7 +3359,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/tests/org/jetbrains/kotlin/idea/codeInsight/AbstractInspectionTest.kt",
+            "uri" : "kotlin-kotlin-project:idea/tests/org/jetbrains/kotlin/idea/codeInsight/AbstractInspectionTest.kt",
             "index" : -1
           },
           "region" : {
@@ -3383,7 +3383,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/idea/tests/org/jetbrains/kotlin/idea/slicer/AbstractSlicerTest.kt",
+            "uri" : "kotlin-kotlin-project:idea/tests/org/jetbrains/kotlin/idea/slicer/AbstractSlicerTest.kt",
             "index" : -1
           },
           "region" : {
@@ -3407,7 +3407,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/Converter.kt",
+            "uri" : "kotlin-kotlin-project:j2k/src/org/jetbrains/kotlin/j2k/Converter.kt",
             "index" : -1
           },
           "region" : {
@@ -3431,7 +3431,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/ExpressionConverter.kt",
+            "uri" : "kotlin-kotlin-project:j2k/src/org/jetbrains/kotlin/j2k/ExpressionConverter.kt",
             "index" : -1
           },
           "region" : {
@@ -3455,7 +3455,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/ExpressionConverter.kt",
+            "uri" : "kotlin-kotlin-project:j2k/src/org/jetbrains/kotlin/j2k/ExpressionConverter.kt",
             "index" : -1
           },
           "region" : {
@@ -3479,7 +3479,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/ExpressionConverter.kt",
+            "uri" : "kotlin-kotlin-project:j2k/src/org/jetbrains/kotlin/j2k/ExpressionConverter.kt",
             "index" : -1
           },
           "region" : {
@@ -3503,7 +3503,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/ExpressionConverter.kt",
+            "uri" : "kotlin-kotlin-project:j2k/src/org/jetbrains/kotlin/j2k/ExpressionConverter.kt",
             "index" : -1
           },
           "region" : {
@@ -3527,7 +3527,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/ExpressionConverter.kt",
+            "uri" : "kotlin-kotlin-project:j2k/src/org/jetbrains/kotlin/j2k/ExpressionConverter.kt",
             "index" : -1
           },
           "region" : {
@@ -3551,7 +3551,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/importConversion.kt",
+            "uri" : "kotlin-kotlin-project:j2k/src/org/jetbrains/kotlin/j2k/importConversion.kt",
             "index" : -1
           },
           "region" : {
@@ -3575,7 +3575,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/js/js.dce/src/org/jetbrains/kotlin/js/dce/Analyzer.kt",
+            "uri" : "kotlin-kotlin-project:js/js.dce/src/org/jetbrains/kotlin/js/dce/Analyzer.kt",
             "index" : -1
           },
           "region" : {
@@ -3599,7 +3599,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/js/js.dce/src/org/jetbrains/kotlin/js/dce/Analyzer.kt",
+            "uri" : "kotlin-kotlin-project:js/js.dce/src/org/jetbrains/kotlin/js/dce/Analyzer.kt",
             "index" : -1
           },
           "region" : {
@@ -3623,7 +3623,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/js/js.dce/src/org/jetbrains/kotlin/js/dce/Analyzer.kt",
+            "uri" : "kotlin-kotlin-project:js/js.dce/src/org/jetbrains/kotlin/js/dce/Analyzer.kt",
             "index" : -1
           },
           "region" : {
@@ -3647,7 +3647,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/js/js.frontend/src/org/jetbrains/kotlin/js/naming/NameSuggestion.kt",
+            "uri" : "kotlin-kotlin-project:js/js.frontend/src/org/jetbrains/kotlin/js/naming/NameSuggestion.kt",
             "index" : -1
           },
           "region" : {
@@ -3671,7 +3671,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/js/js.inliner/src/org/jetbrains/kotlin/js/inline/clean/RedundantStatementElimination.kt",
+            "uri" : "kotlin-kotlin-project:js/js.inliner/src/org/jetbrains/kotlin/js/inline/clean/RedundantStatementElimination.kt",
             "index" : -1
           },
           "region" : {
@@ -3695,7 +3695,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/js/js.inliner/src/org/jetbrains/kotlin/js/inline/clean/RedundantStatementElimination.kt",
+            "uri" : "kotlin-kotlin-project:js/js.inliner/src/org/jetbrains/kotlin/js/inline/clean/RedundantStatementElimination.kt",
             "index" : -1
           },
           "region" : {
@@ -3719,7 +3719,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/js/js.serializer/src/org/jetbrains/kotlin/serialization/js/ast/JsAstDeserializer.kt",
+            "uri" : "kotlin-kotlin-project:js/js.serializer/src/org/jetbrains/kotlin/serialization/js/ast/JsAstDeserializer.kt",
             "index" : -1
           },
           "region" : {
@@ -3743,7 +3743,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/libraries/stdlib/js/src/kotlin/reflect/reflection.kt",
+            "uri" : "kotlin-kotlin-project:libraries/stdlib/js/src/kotlin/reflect/reflection.kt",
             "index" : -1
           },
           "region" : {
@@ -3767,7 +3767,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/libraries/stdlib/js/src/kotlin/stringsCode.kt",
+            "uri" : "kotlin-kotlin-project:libraries/stdlib/js/src/kotlin/stringsCode.kt",
             "index" : -1
           },
           "region" : {
@@ -3791,7 +3791,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/plugins/android-extensions/android-extensions-compiler/src/org/jetbrains/kotlin/android/parcel/serializers/ParcelSerializer.kt",
+            "uri" : "kotlin-kotlin-project:plugins/android-extensions/android-extensions-compiler/src/org/jetbrains/kotlin/android/parcel/serializers/ParcelSerializer.kt",
             "index" : -1
           },
           "region" : {
@@ -3815,7 +3815,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/plugins/android-extensions/android-extensions-compiler/src/org/jetbrains/kotlin/android/parcel/serializers/ParcelSerializer.kt",
+            "uri" : "kotlin-kotlin-project:plugins/android-extensions/android-extensions-compiler/src/org/jetbrains/kotlin/android/parcel/serializers/ParcelSerializer.kt",
             "index" : -1
           },
           "region" : {
@@ -3839,7 +3839,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/plugins/android-extensions/android-extensions-compiler/src/org/jetbrains/kotlin/android/synthetic/codegen/AbstractAndroidExtensionsExpressionCodegenExtension.kt",
+            "uri" : "kotlin-kotlin-project:plugins/android-extensions/android-extensions-compiler/src/org/jetbrains/kotlin/android/synthetic/codegen/AbstractAndroidExtensionsExpressionCodegenExtension.kt",
             "index" : -1
           },
           "region" : {
@@ -3863,7 +3863,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/plugins/scripting/scripting-cli/src/org/jetbrains/kotlin/scripting/compiler/plugin/ScriptiDefinitionsFromClasspathDiscoverySource.kt",
+            "uri" : "kotlin-kotlin-project:plugins/scripting/scripting-cli/src/org/jetbrains/kotlin/scripting/compiler/plugin/ScriptiDefinitionsFromClasspathDiscoverySource.kt",
             "index" : -1
           },
           "region" : {
@@ -3887,7 +3887,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/plugins/scripting/scripting-cli/src/org/jetbrains/kotlin/scripting/compiler/plugin/ScriptiDefinitionsFromClasspathDiscoverySource.kt",
+            "uri" : "kotlin-kotlin-project:plugins/scripting/scripting-cli/src/org/jetbrains/kotlin/scripting/compiler/plugin/ScriptiDefinitionsFromClasspathDiscoverySource.kt",
             "index" : -1
           },
           "region" : {
@@ -3911,7 +3911,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/plugins/scripting/scripting-cli/src/org/jetbrains/kotlin/scripting/compiler/plugin/ScriptingCommandLineProcessor.kt",
+            "uri" : "kotlin-kotlin-project:plugins/scripting/scripting-cli/src/org/jetbrains/kotlin/scripting/compiler/plugin/ScriptingCommandLineProcessor.kt",
             "index" : -1
           },
           "region" : {
@@ -3935,7 +3935,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/plugins/uast-kotlin/src/org/jetbrains/uast/kotlin/KotlinUastLanguagePlugin.kt",
+            "uri" : "kotlin-kotlin-project:plugins/uast-kotlin/src/org/jetbrains/uast/kotlin/KotlinUastLanguagePlugin.kt",
             "index" : -1
           },
           "region" : {
@@ -3959,7 +3959,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/plugins/uast-kotlin/src/org/jetbrains/uast/kotlin/KotlinUastLanguagePlugin.kt",
+            "uri" : "kotlin-kotlin-project:plugins/uast-kotlin/src/org/jetbrains/uast/kotlin/KotlinUastLanguagePlugin.kt",
             "index" : -1
           },
           "region" : {

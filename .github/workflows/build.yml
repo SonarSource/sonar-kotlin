@@ -187,6 +187,14 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
           submodules: true
+      - name: Prepare ruling sources for diff comments
+        run: |
+          set -euo pipefail
+          for corpus in android-architecture-components corda intellij-rust kotlin okio; do
+            cp -al "its/sources/source-projects/kotlin/$corpus" "its/sources/kotlin-$corpus-project"
+          done
+          cp -al its/sources/source-projects/kotlin/kotlin-language-server its/sources/kotlin-kotlin-language-server-project
+          cp -al its/ruling/src/integrationTest/resources/sources/kotlin its/sources/kotlin-test-resources-sources-project
       - name: Update ruling and notify
         uses: SonarSource/core-languages-tooling-public/ruling-update-and-notify@v1
         with:

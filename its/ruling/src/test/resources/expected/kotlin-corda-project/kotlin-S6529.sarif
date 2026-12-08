@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/utilities/AppendOnlyPersistentMap.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/utilities/AppendOnlyPersistentMap.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/irs-demo/cordapp/src/main/kotlin/net/corda/irs/contract/IRS.kt",
+            "uri" : "kotlin-corda-project:samples/irs-demo/cordapp/src/main/kotlin/net/corda/irs/contract/IRS.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/testing/test-utils/src/main/kotlin/net/corda/testing/services/MockAttachmentStorage.kt",
+            "uri" : "kotlin-corda-project:testing/test-utils/src/main/kotlin/net/corda/testing/services/MockAttachmentStorage.kt",
             "index" : -1
           },
           "region" : {

@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/client/jackson/src/main/kotlin/net/corda/client/jackson/StringToMethodCallParser.kt",
+            "uri" : "kotlin-corda-project:client/jackson/src/main/kotlin/net/corda/client/jackson/StringToMethodCallParser.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/client/jfx/src/main/kotlin/net/corda/client/jfx/model/Models.kt",
+            "uri" : "kotlin-corda-project:client/jfx/src/main/kotlin/net/corda/client/jfx/model/Models.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/client/jfx/src/main/kotlin/net/corda/client/jfx/utils/AggregatedList.kt",
+            "uri" : "kotlin-corda-project:client/jfx/src/main/kotlin/net/corda/client/jfx/utils/AggregatedList.kt",
             "index" : -1
           },
           "region" : {
@@ -95,7 +95,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/client/jfx/src/main/kotlin/net/corda/client/jfx/utils/AggregatedList.kt",
+            "uri" : "kotlin-corda-project:client/jfx/src/main/kotlin/net/corda/client/jfx/utils/AggregatedList.kt",
             "index" : -1
           },
           "region" : {
@@ -119,7 +119,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/client/jfx/src/main/kotlin/net/corda/client/jfx/utils/AssociatedList.kt",
+            "uri" : "kotlin-corda-project:client/jfx/src/main/kotlin/net/corda/client/jfx/utils/AssociatedList.kt",
             "index" : -1
           },
           "region" : {
@@ -143,7 +143,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/client/jfx/src/main/kotlin/net/corda/client/jfx/utils/MapValuesList.kt",
+            "uri" : "kotlin-corda-project:client/jfx/src/main/kotlin/net/corda/client/jfx/utils/MapValuesList.kt",
             "index" : -1
           },
           "region" : {
@@ -167,7 +167,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/client/mock/src/main/kotlin/net/corda/client/mock/Generator.kt",
+            "uri" : "kotlin-corda-project:client/mock/src/main/kotlin/net/corda/client/mock/Generator.kt",
             "index" : -1
           },
           "region" : {
@@ -191,7 +191,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/client/rpc/src/main/kotlin/net/corda/client/rpc/internal/RPCClientProxyHandler.kt",
+            "uri" : "kotlin-corda-project:client/rpc/src/main/kotlin/net/corda/client/rpc/internal/RPCClientProxyHandler.kt",
             "index" : -1
           },
           "region" : {
@@ -215,7 +215,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/confidential-identities/src/main/kotlin/net/corda/confidential/IdentitySyncFlow.kt",
+            "uri" : "kotlin-corda-project:confidential-identities/src/main/kotlin/net/corda/confidential/IdentitySyncFlow.kt",
             "index" : -1
           },
           "region" : {
@@ -239,7 +239,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/core/src/main/kotlin/net/corda/core/contracts/ContractsDSL.kt",
+            "uri" : "kotlin-corda-project:core/src/main/kotlin/net/corda/core/contracts/ContractsDSL.kt",
             "index" : -1
           },
           "region" : {
@@ -263,7 +263,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/core/src/main/kotlin/net/corda/core/crypto/CompositeKey.kt",
+            "uri" : "kotlin-corda-project:core/src/main/kotlin/net/corda/core/crypto/CompositeKey.kt",
             "index" : -1
           },
           "region" : {
@@ -287,7 +287,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/core/src/main/kotlin/net/corda/core/crypto/Crypto.kt",
+            "uri" : "kotlin-corda-project:core/src/main/kotlin/net/corda/core/crypto/Crypto.kt",
             "index" : -1
           },
           "region" : {
@@ -311,7 +311,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/core/src/main/kotlin/net/corda/core/crypto/Crypto.kt",
+            "uri" : "kotlin-corda-project:core/src/main/kotlin/net/corda/core/crypto/Crypto.kt",
             "index" : -1
           },
           "region" : {
@@ -335,7 +335,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/core/src/main/kotlin/net/corda/core/crypto/CryptoUtils.kt",
+            "uri" : "kotlin-corda-project:core/src/main/kotlin/net/corda/core/crypto/CryptoUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -359,7 +359,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/core/src/main/kotlin/net/corda/core/internal/InternalUtils.kt",
+            "uri" : "kotlin-corda-project:core/src/main/kotlin/net/corda/core/internal/InternalUtils.kt",
             "index" : -1
           },
           "region" : {
@@ -383,7 +383,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/core/src/main/kotlin/net/corda/core/transactions/ContractUpgradeTransactions.kt",
+            "uri" : "kotlin-corda-project:core/src/main/kotlin/net/corda/core/transactions/ContractUpgradeTransactions.kt",
             "index" : -1
           },
           "region" : {
@@ -407,7 +407,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/core/src/main/kotlin/net/corda/core/transactions/SignedTransaction.kt",
+            "uri" : "kotlin-corda-project:core/src/main/kotlin/net/corda/core/transactions/SignedTransaction.kt",
             "index" : -1
           },
           "region" : {
@@ -431,7 +431,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/core/src/main/kotlin/net/corda/core/transactions/SignedTransaction.kt",
+            "uri" : "kotlin-corda-project:core/src/main/kotlin/net/corda/core/transactions/SignedTransaction.kt",
             "index" : -1
           },
           "region" : {
@@ -455,7 +455,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/experimental/corda-utils/src/main/kotlin/io/cryptoblk/core/StatusTransitions.kt",
+            "uri" : "kotlin-corda-project:experimental/corda-utils/src/main/kotlin/io/cryptoblk/core/StatusTransitions.kt",
             "index" : -1
           },
           "region" : {
@@ -479,7 +479,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/experimental/corda-utils/src/main/kotlin/io/cryptoblk/core/StatusTransitions.kt",
+            "uri" : "kotlin-corda-project:experimental/corda-utils/src/main/kotlin/io/cryptoblk/core/StatusTransitions.kt",
             "index" : -1
           },
           "region" : {
@@ -503,7 +503,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/experimental/kryo-hook/src/main/kotlin/net/corda/kryohook/KryoHook.kt",
+            "uri" : "kotlin-corda-project:experimental/kryo-hook/src/main/kotlin/net/corda/kryohook/KryoHook.kt",
             "index" : -1
           },
           "region" : {
@@ -527,7 +527,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node-api/src/main/kotlin/net/corda/nodeapi/RPCApi.kt",
+            "uri" : "kotlin-corda-project:node-api/src/main/kotlin/net/corda/nodeapi/RPCApi.kt",
             "index" : -1
           },
           "region" : {
@@ -551,7 +551,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node-api/src/main/kotlin/net/corda/nodeapi/internal/protonwrapper/netty/AMQPClient.kt",
+            "uri" : "kotlin-corda-project:node-api/src/main/kotlin/net/corda/nodeapi/internal/protonwrapper/netty/AMQPClient.kt",
             "index" : -1
           },
           "region" : {
@@ -575,7 +575,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node-api/src/main/kotlin/net/corda/nodeapi/internal/protonwrapper/netty/AMQPServer.kt",
+            "uri" : "kotlin-corda-project:node-api/src/main/kotlin/net/corda/nodeapi/internal/protonwrapper/netty/AMQPServer.kt",
             "index" : -1
           },
           "region" : {
@@ -599,7 +599,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/internal/AbstractNode.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/internal/AbstractNode.kt",
             "index" : -1
           },
           "region" : {
@@ -623,7 +623,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/internal/AbstractNode.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/internal/AbstractNode.kt",
             "index" : -1
           },
           "region" : {
@@ -647,7 +647,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/internal/CheckpointVerifier.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/internal/CheckpointVerifier.kt",
             "index" : -1
           },
           "region" : {
@@ -671,7 +671,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/internal/NetworkParametersReader.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/internal/NetworkParametersReader.kt",
             "index" : -1
           },
           "region" : {
@@ -695,7 +695,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/internal/NetworkParametersReader.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/internal/NetworkParametersReader.kt",
             "index" : -1
           },
           "region" : {
@@ -719,7 +719,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/serialization/kryo/CordaClosureSerializer.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/serialization/kryo/CordaClosureSerializer.kt",
             "index" : -1
           },
           "region" : {
@@ -743,7 +743,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/services/messaging/P2PMessagingClient.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/services/messaging/P2PMessagingClient.kt",
             "index" : -1
           },
           "region" : {
@@ -767,7 +767,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/services/messaging/RPCServer.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/services/messaging/RPCServer.kt",
             "index" : -1
           },
           "region" : {
@@ -791,7 +791,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/services/statemachine/ActionExecutorImpl.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/services/statemachine/ActionExecutorImpl.kt",
             "index" : -1
           },
           "region" : {
@@ -815,7 +815,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/services/statemachine/FlowStateMachineImpl.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/services/statemachine/FlowStateMachineImpl.kt",
             "index" : -1
           },
           "region" : {
@@ -839,7 +839,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/services/statemachine/SingleThreadedStateMachineManager.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/services/statemachine/SingleThreadedStateMachineManager.kt",
             "index" : -1
           },
           "region" : {
@@ -863,7 +863,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/services/statemachine/SingleThreadedStateMachineManager.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/services/statemachine/SingleThreadedStateMachineManager.kt",
             "index" : -1
           },
           "region" : {
@@ -887,7 +887,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/main/kotlin/net/corda/node/utilities/AffinityExecutor.kt",
+            "uri" : "kotlin-corda-project:node/src/main/kotlin/net/corda/node/utilities/AffinityExecutor.kt",
             "index" : -1
           },
           "region" : {
@@ -911,7 +911,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/test/kotlin/net/corda/node/services/events/ScheduledFlowTests.kt",
+            "uri" : "kotlin-corda-project:node/src/test/kotlin/net/corda/node/services/events/ScheduledFlowTests.kt",
             "index" : -1
           },
           "region" : {
@@ -935,7 +935,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/node/src/test/kotlin/net/corda/node/services/events/ScheduledFlowTests.kt",
+            "uri" : "kotlin-corda-project:node/src/test/kotlin/net/corda/node/services/events/ScheduledFlowTests.kt",
             "index" : -1
           },
           "region" : {
@@ -959,7 +959,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/irs-demo/src/system-test/kotlin/net/corda/irs/IRSDemoDockerTest.kt",
+            "uri" : "kotlin-corda-project:samples/irs-demo/src/system-test/kotlin/net/corda/irs/IRSDemoDockerTest.kt",
             "index" : -1
           },
           "region" : {
@@ -983,7 +983,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/samples/network-visualiser/src/main/kotlin/net/corda/netmap/simulation/Simulation.kt",
+            "uri" : "kotlin-corda-project:samples/network-visualiser/src/main/kotlin/net/corda/netmap/simulation/Simulation.kt",
             "index" : -1
           },
           "region" : {
@@ -1007,7 +1007,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/serialization/src/main/kotlin/net/corda/serialization/internal/AllButBlacklisted.kt",
+            "uri" : "kotlin-corda-project:serialization/src/main/kotlin/net/corda/serialization/internal/AllButBlacklisted.kt",
             "index" : -1
           },
           "region" : {
@@ -1031,7 +1031,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/serialization/src/main/kotlin/net/corda/serialization/internal/UseCaseAwareness.kt",
+            "uri" : "kotlin-corda-project:serialization/src/main/kotlin/net/corda/serialization/internal/UseCaseAwareness.kt",
             "index" : -1
           },
           "region" : {
@@ -1055,7 +1055,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/serialization/src/main/kotlin/net/corda/serialization/internal/amqp/MapSerializer.kt",
+            "uri" : "kotlin-corda-project:serialization/src/main/kotlin/net/corda/serialization/internal/amqp/MapSerializer.kt",
             "index" : -1
           },
           "region" : {
@@ -1079,7 +1079,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/serialization/src/main/kotlin/net/corda/serialization/internal/amqp/MapSerializer.kt",
+            "uri" : "kotlin-corda-project:serialization/src/main/kotlin/net/corda/serialization/internal/amqp/MapSerializer.kt",
             "index" : -1
           },
           "region" : {
@@ -1103,7 +1103,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/serialization/src/main/kotlin/net/corda/serialization/internal/amqp/MapSerializer.kt",
+            "uri" : "kotlin-corda-project:serialization/src/main/kotlin/net/corda/serialization/internal/amqp/MapSerializer.kt",
             "index" : -1
           },
           "region" : {
@@ -1127,7 +1127,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/testing/node-driver/src/main/kotlin/net/corda/testing/driver/DriverDSL.kt",
+            "uri" : "kotlin-corda-project:testing/node-driver/src/main/kotlin/net/corda/testing/driver/DriverDSL.kt",
             "index" : -1
           },
           "region" : {
@@ -1151,7 +1151,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/testing/node-driver/src/main/kotlin/net/corda/testing/node/internal/DriverDSLImpl.kt",
+            "uri" : "kotlin-corda-project:testing/node-driver/src/main/kotlin/net/corda/testing/node/internal/DriverDSLImpl.kt",
             "index" : -1
           },
           "region" : {
@@ -1175,7 +1175,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/testing/node-driver/src/main/kotlin/net/corda/testing/node/internal/InternalMockNetwork.kt",
+            "uri" : "kotlin-corda-project:testing/node-driver/src/main/kotlin/net/corda/testing/node/internal/InternalMockNetwork.kt",
             "index" : -1
           },
           "region" : {
@@ -1199,7 +1199,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/testing/node-driver/src/main/kotlin/net/corda/testing/node/internal/InternalMockNetwork.kt",
+            "uri" : "kotlin-corda-project:testing/node-driver/src/main/kotlin/net/corda/testing/node/internal/InternalMockNetwork.kt",
             "index" : -1
           },
           "region" : {
@@ -1223,7 +1223,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/testing/node-driver/src/main/kotlin/net/corda/testing/node/internal/NodeBasedTest.kt",
+            "uri" : "kotlin-corda-project:testing/node-driver/src/main/kotlin/net/corda/testing/node/internal/NodeBasedTest.kt",
             "index" : -1
           },
           "region" : {
@@ -1247,7 +1247,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/testing/test-utils/src/main/kotlin/net/corda/testing/dsl/TestDSL.kt",
+            "uri" : "kotlin-corda-project:testing/test-utils/src/main/kotlin/net/corda/testing/dsl/TestDSL.kt",
             "index" : -1
           },
           "region" : {
@@ -1271,7 +1271,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/tools/loadtest/src/main/kotlin/net/corda/loadtest/Main.kt",
+            "uri" : "kotlin-corda-project:tools/loadtest/src/main/kotlin/net/corda/loadtest/Main.kt",
             "index" : -1
           },
           "region" : {

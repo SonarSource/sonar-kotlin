@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-intellij-rust-project:sources/source-projects/kotlin/intellij-rust/src/main/kotlin/org/rust/ide/typing/RsQuoteHandler.kt",
+            "uri" : "kotlin-intellij-rust-project:src/main/kotlin/org/rust/ide/typing/RsQuoteHandler.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-intellij-rust-project:sources/source-projects/kotlin/intellij-rust/src/main/kotlin/org/rust/lang/core/completion/RsMacroDefinitionCompletionProvider.kt",
+            "uri" : "kotlin-intellij-rust-project:src/main/kotlin/org/rust/lang/core/completion/RsMacroDefinitionCompletionProvider.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-intellij-rust-project:sources/source-projects/kotlin/intellij-rust/src/main/kotlin/org/rust/lang/core/lexer/RustEscapesLexer.kt",
+            "uri" : "kotlin-intellij-rust-project:src/main/kotlin/org/rust/lang/core/lexer/RustEscapesLexer.kt",
             "index" : -1
           },
           "region" : {
@@ -95,7 +95,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-intellij-rust-project:sources/source-projects/kotlin/intellij-rust/src/main/kotlin/org/rust/lang/core/types/infer/Fold.kt",
+            "uri" : "kotlin-intellij-rust-project:src/main/kotlin/org/rust/lang/core/types/infer/Fold.kt",
             "index" : -1
           },
           "region" : {

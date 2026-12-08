@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/EspressoTestUtil.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/EspressoTestUtil.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ui/PostsAdapter.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ui/PostsAdapter.kt",
             "index" : -1
           },
           "region" : {

@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-intellij-rust-project:sources/source-projects/kotlin/intellij-rust/src/main/kotlin/org/rust/cargo/project/model/CargoProjectService.kt",
+            "uri" : "kotlin-intellij-rust-project:src/main/kotlin/org/rust/cargo/project/model/CargoProjectService.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-intellij-rust-project:sources/source-projects/kotlin/intellij-rust/src/main/kotlin/org/rust/cargo/project/settings/RustProjectSettingsService.kt",
+            "uri" : "kotlin-intellij-rust-project:src/main/kotlin/org/rust/cargo/project/settings/RustProjectSettingsService.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-intellij-rust-project:sources/source-projects/kotlin/intellij-rust/src/main/kotlin/org/rust/ide/inspections/import/ui.kt",
+            "uri" : "kotlin-intellij-rust-project:src/main/kotlin/org/rust/ide/inspections/import/ui.kt",
             "index" : -1
           },
           "region" : {
@@ -95,7 +95,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-intellij-rust-project:sources/source-projects/kotlin/intellij-rust/src/main/kotlin/org/rust/lang/core/types/infer/Snapshot.kt",
+            "uri" : "kotlin-intellij-rust-project:src/main/kotlin/org/rust/lang/core/types/infer/Snapshot.kt",
             "index" : -1
           },
           "region" : {
@@ -119,7 +119,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-intellij-rust-project:sources/source-projects/kotlin/intellij-rust/src/main/kotlin/org/rust/lang/refactoring/extractFunction/ui.kt",
+            "uri" : "kotlin-intellij-rust-project:src/main/kotlin/org/rust/lang/refactoring/extractFunction/ui.kt",
             "index" : -1
           },
           "region" : {
@@ -143,7 +143,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-intellij-rust-project:sources/source-projects/kotlin/intellij-rust/src/test/kotlin/org/rust/lang/RsTestCase.kt",
+            "uri" : "kotlin-intellij-rust-project:src/test/kotlin/org/rust/lang/RsTestCase.kt",
             "index" : -1
           },
           "region" : {

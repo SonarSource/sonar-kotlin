@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/BasicRxJavaSampleKotlin/app/src/androidTest/java/com/example/android/observability/persistence/UserDaoTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:BasicRxJavaSampleKotlin/app/src/androidTest/java/com/example/android/observability/persistence/UserDaoTest.kt",
             "index" : -1
           }
         }
@@ -41,7 +41,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/Injection.kt",
+            "uri" : "kotlin-android-architecture-components-project:BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/Injection.kt",
             "index" : -1
           }
         }
@@ -59,7 +59,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/persistence/User.kt",
+            "uri" : "kotlin-android-architecture-components-project:BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/persistence/User.kt",
             "index" : -1
           }
         }
@@ -77,7 +77,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/persistence/UserDao.kt",
+            "uri" : "kotlin-android-architecture-components-project:BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/persistence/UserDao.kt",
             "index" : -1
           }
         }
@@ -95,7 +95,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/persistence/UsersDatabase.kt",
+            "uri" : "kotlin-android-architecture-components-project:BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/persistence/UsersDatabase.kt",
             "index" : -1
           }
         }
@@ -113,7 +113,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/ui/UserActivity.kt",
+            "uri" : "kotlin-android-architecture-components-project:BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/ui/UserActivity.kt",
             "index" : -1
           }
         }
@@ -131,7 +131,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/ui/UserViewModel.kt",
+            "uri" : "kotlin-android-architecture-components-project:BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/ui/UserViewModel.kt",
             "index" : -1
           }
         }
@@ -149,7 +149,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/ui/ViewModelFactory.kt",
+            "uri" : "kotlin-android-architecture-components-project:BasicRxJavaSampleKotlin/app/src/main/java/com/example/android/observability/ui/ViewModelFactory.kt",
             "index" : -1
           }
         }
@@ -167,7 +167,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/BasicRxJavaSampleKotlin/app/src/test/java/com/example/android/observability/MockitoKotlinHelpers.kt",
+            "uri" : "kotlin-android-architecture-components-project:BasicRxJavaSampleKotlin/app/src/test/java/com/example/android/observability/MockitoKotlinHelpers.kt",
             "index" : -1
           }
         }
@@ -185,7 +185,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/BasicRxJavaSampleKotlin/app/src/test/java/com/example/android/observability/UserViewModelTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:BasicRxJavaSampleKotlin/app/src/test/java/com/example/android/observability/UserViewModelTest.kt",
             "index" : -1
           }
         }
@@ -203,7 +203,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/TestApp.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/TestApp.kt",
             "index" : -1
           }
         }
@@ -221,7 +221,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/db/DbTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/db/DbTest.kt",
             "index" : -1
           }
         }
@@ -239,7 +239,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/db/RepoDaoTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/db/RepoDaoTest.kt",
             "index" : -1
           }
         }
@@ -257,7 +257,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/db/UserDaoTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/db/UserDaoTest.kt",
             "index" : -1
           }
         }
@@ -275,7 +275,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/ui/repo/RepoFragmentTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/ui/repo/RepoFragmentTest.kt",
             "index" : -1
           }
         }
@@ -293,7 +293,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/ui/search/SearchFragmentTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/ui/search/SearchFragmentTest.kt",
             "index" : -1
           }
         }
@@ -311,7 +311,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/ui/user/UserFragmentTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/ui/user/UserFragmentTest.kt",
             "index" : -1
           }
         }
@@ -329,7 +329,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/AutoClearedValueTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/AutoClearedValueTest.kt",
             "index" : -1
           }
         }
@@ -347,7 +347,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/CountingAppExecutorsRule.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/CountingAppExecutorsRule.kt",
             "index" : -1
           }
         }
@@ -365,7 +365,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/EspressoTestUtil.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/EspressoTestUtil.kt",
             "index" : -1
           }
         }
@@ -383,7 +383,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/GithubTestRunner.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/GithubTestRunner.kt",
             "index" : -1
           }
         }
@@ -401,7 +401,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/NavDirectionsMatcher.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/NavDirectionsMatcher.kt",
             "index" : -1
           }
         }
@@ -419,7 +419,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/RecyclerViewMatcher.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/RecyclerViewMatcher.kt",
             "index" : -1
           }
         }
@@ -437,7 +437,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/TaskExecutorWithIdlingResourceRule.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/TaskExecutorWithIdlingResourceRule.kt",
             "index" : -1
           }
         }
@@ -455,7 +455,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/ViewModelUtil.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/androidTest/java/com/android/example/github/util/ViewModelUtil.kt",
             "index" : -1
           }
         }
@@ -473,7 +473,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/debug/java/com/android/example/github/testing/OpenForTesting.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/debug/java/com/android/example/github/testing/OpenForTesting.kt",
             "index" : -1
           }
         }
@@ -491,7 +491,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/debug/java/com/android/example/github/testing/SingleFragmentActivity.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/debug/java/com/android/example/github/testing/SingleFragmentActivity.kt",
             "index" : -1
           }
         }
@@ -509,7 +509,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/AppExecutors.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/AppExecutors.kt",
             "index" : -1
           }
         }
@@ -527,7 +527,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/GithubApp.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/GithubApp.kt",
             "index" : -1
           }
         }
@@ -545,7 +545,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/MainActivity.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/MainActivity.kt",
             "index" : -1
           }
         }
@@ -563,7 +563,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/api/ApiResponse.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/api/ApiResponse.kt",
             "index" : -1
           }
         }
@@ -581,7 +581,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/api/GithubService.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/api/GithubService.kt",
             "index" : -1
           }
         }
@@ -599,7 +599,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/api/RepoSearchResponse.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/api/RepoSearchResponse.kt",
             "index" : -1
           }
         }
@@ -617,7 +617,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/binding/BindingAdapters.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/binding/BindingAdapters.kt",
             "index" : -1
           }
         }
@@ -635,7 +635,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/binding/FragmentBindingAdapters.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/binding/FragmentBindingAdapters.kt",
             "index" : -1
           }
         }
@@ -653,7 +653,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/binding/FragmentDataBindingComponent.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/binding/FragmentDataBindingComponent.kt",
             "index" : -1
           }
         }
@@ -671,7 +671,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/db/GithubDb.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/db/GithubDb.kt",
             "index" : -1
           }
         }
@@ -689,7 +689,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/db/GithubTypeConverters.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/db/GithubTypeConverters.kt",
             "index" : -1
           }
         }
@@ -707,7 +707,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/db/RepoDao.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/db/RepoDao.kt",
             "index" : -1
           }
         }
@@ -725,7 +725,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/db/UserDao.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/db/UserDao.kt",
             "index" : -1
           }
         }
@@ -743,7 +743,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppComponent.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppComponent.kt",
             "index" : -1
           }
         }
@@ -761,7 +761,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppInjector.kt",
             "index" : -1
           }
         }
@@ -779,7 +779,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppModule.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/AppModule.kt",
             "index" : -1
           }
         }
@@ -797,7 +797,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/FragmentBuildersModule.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/FragmentBuildersModule.kt",
             "index" : -1
           }
         }
@@ -815,7 +815,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/Injectable.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/Injectable.kt",
             "index" : -1
           }
         }
@@ -833,7 +833,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/MainActivityModule.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/MainActivityModule.kt",
             "index" : -1
           }
         }
@@ -851,7 +851,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/ViewModelKey.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/ViewModelKey.kt",
             "index" : -1
           }
         }
@@ -869,7 +869,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/ViewModelModule.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/ViewModelModule.kt",
             "index" : -1
           }
         }
@@ -887,7 +887,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/repository/FetchNextSearchPageTask.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/repository/FetchNextSearchPageTask.kt",
             "index" : -1
           }
         }
@@ -905,7 +905,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/repository/NetworkBoundResource.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/repository/NetworkBoundResource.kt",
             "index" : -1
           }
         }
@@ -923,7 +923,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/repository/RepoRepository.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/repository/RepoRepository.kt",
             "index" : -1
           }
         }
@@ -941,7 +941,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/repository/UserRepository.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/repository/UserRepository.kt",
             "index" : -1
           }
         }
@@ -959,7 +959,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/ui/common/DataBoundListAdapter.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/ui/common/DataBoundListAdapter.kt",
             "index" : -1
           }
         }
@@ -977,7 +977,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/ui/common/DataBoundViewHolder.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/ui/common/DataBoundViewHolder.kt",
             "index" : -1
           }
         }
@@ -995,7 +995,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/ui/common/RepoListAdapter.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/ui/common/RepoListAdapter.kt",
             "index" : -1
           }
         }
@@ -1013,7 +1013,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/ui/common/RetryCallback.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/ui/common/RetryCallback.kt",
             "index" : -1
           }
         }
@@ -1031,7 +1031,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/ui/repo/ContributorAdapter.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/ui/repo/ContributorAdapter.kt",
             "index" : -1
           }
         }
@@ -1049,7 +1049,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/ui/repo/RepoFragment.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/ui/repo/RepoFragment.kt",
             "index" : -1
           }
         }
@@ -1067,7 +1067,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/ui/repo/RepoViewModel.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/ui/repo/RepoViewModel.kt",
             "index" : -1
           }
         }
@@ -1085,7 +1085,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/ui/search/SearchFragment.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/ui/search/SearchFragment.kt",
             "index" : -1
           }
         }
@@ -1103,7 +1103,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/ui/search/SearchViewModel.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/ui/search/SearchViewModel.kt",
             "index" : -1
           }
         }
@@ -1121,7 +1121,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/ui/user/UserFragment.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/ui/user/UserFragment.kt",
             "index" : -1
           }
         }
@@ -1139,7 +1139,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/ui/user/UserViewModel.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/ui/user/UserViewModel.kt",
             "index" : -1
           }
         }
@@ -1157,7 +1157,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/util/AbsentLiveData.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/util/AbsentLiveData.kt",
             "index" : -1
           }
         }
@@ -1175,7 +1175,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/util/AutoClearedValue.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/util/AutoClearedValue.kt",
             "index" : -1
           }
         }
@@ -1193,7 +1193,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/util/LiveDataCallAdapter.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/util/LiveDataCallAdapter.kt",
             "index" : -1
           }
         }
@@ -1211,7 +1211,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/util/LiveDataCallAdapterFactory.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/util/LiveDataCallAdapterFactory.kt",
             "index" : -1
           }
         }
@@ -1229,7 +1229,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/util/RateLimiter.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/util/RateLimiter.kt",
             "index" : -1
           }
         }
@@ -1247,7 +1247,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/viewmodel/GithubViewModelFactory.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/viewmodel/GithubViewModelFactory.kt",
             "index" : -1
           }
         }
@@ -1265,7 +1265,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/vo/Contributor.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/vo/Contributor.kt",
             "index" : -1
           }
         }
@@ -1283,7 +1283,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/vo/Repo.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/vo/Repo.kt",
             "index" : -1
           }
         }
@@ -1301,7 +1301,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/vo/RepoSearchResult.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/vo/RepoSearchResult.kt",
             "index" : -1
           }
         }
@@ -1319,7 +1319,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/vo/Resource.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/vo/Resource.kt",
             "index" : -1
           }
         }
@@ -1337,7 +1337,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/vo/Status.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/vo/Status.kt",
             "index" : -1
           }
         }
@@ -1355,7 +1355,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/vo/User.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/vo/User.kt",
             "index" : -1
           }
         }
@@ -1373,7 +1373,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/release/java/com/android/example/github/testing/OpenForTesting.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/release/java/com/android/example/github/testing/OpenForTesting.kt",
             "index" : -1
           }
         }
@@ -1391,7 +1391,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test-common/java/com/android/example/github/util/CountingAppExecutors.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test-common/java/com/android/example/github/util/CountingAppExecutors.kt",
             "index" : -1
           }
         }
@@ -1409,7 +1409,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test-common/java/com/android/example/github/util/LiveDataTestUtil.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test-common/java/com/android/example/github/util/LiveDataTestUtil.kt",
             "index" : -1
           }
         }
@@ -1427,7 +1427,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test-common/java/com/android/example/github/util/MockitoExt.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test-common/java/com/android/example/github/util/MockitoExt.kt",
             "index" : -1
           }
         }
@@ -1445,7 +1445,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test-common/java/com/android/example/github/util/TestUtil.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test-common/java/com/android/example/github/util/TestUtil.kt",
             "index" : -1
           }
         }
@@ -1463,7 +1463,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test/java/com/android/example/github/api/ApiResponseTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test/java/com/android/example/github/api/ApiResponseTest.kt",
             "index" : -1
           }
         }
@@ -1481,7 +1481,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test/java/com/android/example/github/api/GithubServiceTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test/java/com/android/example/github/api/GithubServiceTest.kt",
             "index" : -1
           }
         }
@@ -1499,7 +1499,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test/java/com/android/example/github/repository/FetchNextSearchPageTaskTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test/java/com/android/example/github/repository/FetchNextSearchPageTaskTest.kt",
             "index" : -1
           }
         }
@@ -1517,7 +1517,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test/java/com/android/example/github/repository/NetworkBoundResourceTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test/java/com/android/example/github/repository/NetworkBoundResourceTest.kt",
             "index" : -1
           }
         }
@@ -1535,7 +1535,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test/java/com/android/example/github/repository/RepoRepositoryTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test/java/com/android/example/github/repository/RepoRepositoryTest.kt",
             "index" : -1
           }
         }
@@ -1553,7 +1553,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test/java/com/android/example/github/repository/UserRepositoryTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test/java/com/android/example/github/repository/UserRepositoryTest.kt",
             "index" : -1
           }
         }
@@ -1571,7 +1571,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test/java/com/android/example/github/ui/repo/RepoViewModelTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test/java/com/android/example/github/ui/repo/RepoViewModelTest.kt",
             "index" : -1
           }
         }
@@ -1589,7 +1589,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test/java/com/android/example/github/ui/search/NextPageHandlerTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test/java/com/android/example/github/ui/search/NextPageHandlerTest.kt",
             "index" : -1
           }
         }
@@ -1607,7 +1607,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test/java/com/android/example/github/ui/search/SearchViewModelTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test/java/com/android/example/github/ui/search/SearchViewModelTest.kt",
             "index" : -1
           }
         }
@@ -1625,7 +1625,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test/java/com/android/example/github/ui/user/UserViewModelTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test/java/com/android/example/github/ui/user/UserViewModelTest.kt",
             "index" : -1
           }
         }
@@ -1643,7 +1643,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test/java/com/android/example/github/util/ApiUtil.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test/java/com/android/example/github/util/ApiUtil.kt",
             "index" : -1
           }
         }
@@ -1661,7 +1661,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/test/java/com/android/example/github/util/InstantAppExecutors.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/test/java/com/android/example/github/util/InstantAppExecutors.kt",
             "index" : -1
           }
         }
@@ -1679,7 +1679,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/GameOver.kt",
+            "uri" : "kotlin-android-architecture-components-project:NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/GameOver.kt",
             "index" : -1
           }
         }
@@ -1697,7 +1697,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/InGame.kt",
+            "uri" : "kotlin-android-architecture-components-project:NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/InGame.kt",
             "index" : -1
           }
         }
@@ -1715,7 +1715,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/Leaderboard.kt",
+            "uri" : "kotlin-android-architecture-components-project:NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/Leaderboard.kt",
             "index" : -1
           }
         }
@@ -1733,7 +1733,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/MainActivity.kt",
+            "uri" : "kotlin-android-architecture-components-project:NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/MainActivity.kt",
             "index" : -1
           }
         }
@@ -1751,7 +1751,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/Match.kt",
+            "uri" : "kotlin-android-architecture-components-project:NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/Match.kt",
             "index" : -1
           }
         }
@@ -1769,7 +1769,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/Register.kt",
+            "uri" : "kotlin-android-architecture-components-project:NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/Register.kt",
             "index" : -1
           }
         }
@@ -1787,7 +1787,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/ResultsWinner.kt",
+            "uri" : "kotlin-android-architecture-components-project:NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/ResultsWinner.kt",
             "index" : -1
           }
         }
@@ -1805,7 +1805,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/TitleScreen.kt",
+            "uri" : "kotlin-android-architecture-components-project:NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/TitleScreen.kt",
             "index" : -1
           }
         }
@@ -1823,7 +1823,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/UserProfile.kt",
+            "uri" : "kotlin-android-architecture-components-project:NavigationBasicSample/app/src/main/java/com/example/android/navigationsample/UserProfile.kt",
             "index" : -1
           }
         }
@@ -1841,7 +1841,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingSample/app/src/main/java/paging/android/example/com/pagingsample/Cheese.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingSample/app/src/main/java/paging/android/example/com/pagingsample/Cheese.kt",
             "index" : -1
           }
         }
@@ -1859,7 +1859,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingSample/app/src/main/java/paging/android/example/com/pagingsample/CheeseAdapter.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingSample/app/src/main/java/paging/android/example/com/pagingsample/CheeseAdapter.kt",
             "index" : -1
           }
         }
@@ -1877,7 +1877,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingSample/app/src/main/java/paging/android/example/com/pagingsample/CheeseDao.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingSample/app/src/main/java/paging/android/example/com/pagingsample/CheeseDao.kt",
             "index" : -1
           }
         }
@@ -1895,7 +1895,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingSample/app/src/main/java/paging/android/example/com/pagingsample/CheeseDb.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingSample/app/src/main/java/paging/android/example/com/pagingsample/CheeseDb.kt",
             "index" : -1
           }
         }
@@ -1913,7 +1913,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingSample/app/src/main/java/paging/android/example/com/pagingsample/CheeseViewHolder.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingSample/app/src/main/java/paging/android/example/com/pagingsample/CheeseViewHolder.kt",
             "index" : -1
           }
         }
@@ -1931,7 +1931,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingSample/app/src/main/java/paging/android/example/com/pagingsample/CheeseViewModel.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingSample/app/src/main/java/paging/android/example/com/pagingsample/CheeseViewModel.kt",
             "index" : -1
           }
         }
@@ -1949,7 +1949,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingSample/app/src/main/java/paging/android/example/com/pagingsample/Executors.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingSample/app/src/main/java/paging/android/example/com/pagingsample/Executors.kt",
             "index" : -1
           }
         }
@@ -1967,7 +1967,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingSample/app/src/main/java/paging/android/example/com/pagingsample/MainActivity.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingSample/app/src/main/java/paging/android/example/com/pagingsample/MainActivity.kt",
             "index" : -1
           }
         }
@@ -1985,7 +1985,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/androidTest/java/com/android/example/paging/pagingwithnetwork/reddit/ui/RedditActivityTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/androidTest/java/com/android/example/paging/pagingwithnetwork/reddit/ui/RedditActivityTest.kt",
             "index" : -1
           }
         }
@@ -2003,7 +2003,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/MainActivity.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/MainActivity.kt",
             "index" : -1
           }
         }
@@ -2021,7 +2021,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/RedditAppGlideModule.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/RedditAppGlideModule.kt",
             "index" : -1
           }
         }
@@ -2039,7 +2039,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ServiceLocator.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ServiceLocator.kt",
             "index" : -1
           }
         }
@@ -2057,7 +2057,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/api/RedditApi.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/api/RedditApi.kt",
             "index" : -1
           }
         }
@@ -2075,7 +2075,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/db/RedditDb.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/db/RedditDb.kt",
             "index" : -1
           }
         }
@@ -2093,7 +2093,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/db/RedditPostDao.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/db/RedditPostDao.kt",
             "index" : -1
           }
         }
@@ -2111,7 +2111,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/Listing.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/Listing.kt",
             "index" : -1
           }
         }
@@ -2129,7 +2129,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/NetworkState.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/NetworkState.kt",
             "index" : -1
           }
         }
@@ -2147,7 +2147,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/RedditPostRepository.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/RedditPostRepository.kt",
             "index" : -1
           }
         }
@@ -2165,7 +2165,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inDb/DbRedditPostRepository.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inDb/DbRedditPostRepository.kt",
             "index" : -1
           }
         }
@@ -2183,7 +2183,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inDb/SubredditBoundaryCallback.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inDb/SubredditBoundaryCallback.kt",
             "index" : -1
           }
         }
@@ -2201,7 +2201,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/byItem/InMemoryByItemRepository.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/byItem/InMemoryByItemRepository.kt",
             "index" : -1
           }
         }
@@ -2219,7 +2219,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/byItem/ItemKeyedSubredditDataSource.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/byItem/ItemKeyedSubredditDataSource.kt",
             "index" : -1
           }
         }
@@ -2237,7 +2237,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/byItem/SubRedditDataSourceFactory.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/byItem/SubRedditDataSourceFactory.kt",
             "index" : -1
           }
         }
@@ -2255,7 +2255,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/byPage/InMemoryByPageKeyRepository.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/byPage/InMemoryByPageKeyRepository.kt",
             "index" : -1
           }
         }
@@ -2273,7 +2273,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/byPage/PageKeyedSubredditDataSource.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/byPage/PageKeyedSubredditDataSource.kt",
             "index" : -1
           }
         }
@@ -2291,7 +2291,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/byPage/SubRedditDataSourceFactory.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/byPage/SubRedditDataSourceFactory.kt",
             "index" : -1
           }
         }
@@ -2309,7 +2309,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ui/NetworkStateItemViewHolder.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ui/NetworkStateItemViewHolder.kt",
             "index" : -1
           }
         }
@@ -2327,7 +2327,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ui/PostsAdapter.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ui/PostsAdapter.kt",
             "index" : -1
           }
         }
@@ -2345,7 +2345,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ui/RedditActivity.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ui/RedditActivity.kt",
             "index" : -1
           }
         }
@@ -2363,7 +2363,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ui/RedditPostViewHolder.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ui/RedditPostViewHolder.kt",
             "index" : -1
           }
         }
@@ -2381,7 +2381,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ui/SubRedditViewModel.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/ui/SubRedditViewModel.kt",
             "index" : -1
           }
         }
@@ -2399,7 +2399,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/util/PagingRequestHelperExt.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/util/PagingRequestHelperExt.kt",
             "index" : -1
           }
         }
@@ -2417,7 +2417,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/vo/RedditPost.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/main/java/com/android/example/paging/pagingwithnetwork/reddit/vo/RedditPost.kt",
             "index" : -1
           }
         }
@@ -2435,7 +2435,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/test-common/java/com/android/example/paging/pagingwithnetwork/repository/FakeRedditApi.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/test-common/java/com/android/example/paging/pagingwithnetwork/repository/FakeRedditApi.kt",
             "index" : -1
           }
         }
@@ -2453,7 +2453,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/test-common/java/com/android/example/paging/pagingwithnetwork/repository/PostFactory.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/test-common/java/com/android/example/paging/pagingwithnetwork/repository/PostFactory.kt",
             "index" : -1
           }
         }
@@ -2471,7 +2471,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/PagingWithNetworkSample/app/src/test/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/InMemoryRepositoryTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:PagingWithNetworkSample/app/src/test/java/com/android/example/paging/pagingwithnetwork/reddit/repository/inMemory/InMemoryRepositoryTest.kt",
             "index" : -1
           }
         }
@@ -2489,7 +2489,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/WorkManagerSample/app/src/androidTest/java/com/example/background/ImageOperationsTest.kt",
+            "uri" : "kotlin-android-architecture-components-project:WorkManagerSample/app/src/androidTest/java/com/example/background/ImageOperationsTest.kt",
             "index" : -1
           }
         }
@@ -2507,7 +2507,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/WorkManagerSample/app/src/androidTest/java/com/example/background/TestLifeCycleOwner.kt",
+            "uri" : "kotlin-android-architecture-components-project:WorkManagerSample/app/src/androidTest/java/com/example/background/TestLifeCycleOwner.kt",
             "index" : -1
           }
         }

@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/repository/FetchNextSearchPageTask.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/repository/FetchNextSearchPageTask.kt",
             "index" : -1
           },
           "region" : {

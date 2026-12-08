@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-corda-project:sources/source-projects/kotlin/corda/experimental/behave/src/main/kotlin/net/corda/behave/node/configuration/Configuration.kt",
+            "uri" : "kotlin-corda-project:experimental/behave/src/main/kotlin/net/corda/behave/node/configuration/Configuration.kt",
             "index" : -1
           },
           "region" : {

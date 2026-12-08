@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/libraries/stdlib/test/collections/ArraysTest.kt",
+            "uri" : "kotlin-kotlin-project:libraries/stdlib/test/collections/ArraysTest.kt",
             "index" : -1
           },
           "region" : {

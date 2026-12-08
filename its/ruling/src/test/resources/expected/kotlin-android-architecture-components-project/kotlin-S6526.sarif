@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/FragmentBuildersModule.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/FragmentBuildersModule.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/MainActivityModule.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/MainActivityModule.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-android-architecture-components-project:sources/source-projects/kotlin/android-architecture-components/GithubBrowserSample/app/src/main/java/com/android/example/github/di/ViewModelModule.kt",
+            "uri" : "kotlin-android-architecture-components-project:GithubBrowserSample/app/src/main/java/com/android/example/github/di/ViewModelModule.kt",
             "index" : -1
           },
           "region" : {

@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/build-common/src/org/jetbrains/kotlin/incremental/storage/values.kt",
+            "uri" : "kotlin-kotlin-project:build-common/src/org/jetbrains/kotlin/incremental/storage/values.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/compiler/util/src/org/jetbrains/kotlin/load/kotlin/incremental/components/IncrementalCache.kt",
+            "uri" : "kotlin-kotlin-project:compiler/util/src/org/jetbrains/kotlin/load/kotlin/incremental/components/IncrementalCache.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:sources/source-projects/kotlin/kotlin/core/util.runtime/src/org/jetbrains/kotlin/utils/Jsr305State.kt",
+            "uri" : "kotlin-kotlin-project:core/util.runtime/src/org/jetbrains/kotlin/utils/Jsr305State.kt",
             "index" : -1
           },
           "region" : {

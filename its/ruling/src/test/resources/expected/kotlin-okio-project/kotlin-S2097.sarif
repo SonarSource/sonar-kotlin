@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/js/src/main/kotlin/okio/ByteString.kt",
+            "uri" : "kotlin-okio-project:okio/js/src/main/kotlin/okio/ByteString.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/jvm/src/main/java/okio/ByteString.kt",
+            "uri" : "kotlin-okio-project:okio/jvm/src/main/java/okio/ByteString.kt",
             "index" : -1
           },
           "region" : {

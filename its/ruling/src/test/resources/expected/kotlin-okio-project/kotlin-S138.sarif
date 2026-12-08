@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/jvm/src/test/java/okio/OptionsTest.kt",
+            "uri" : "kotlin-okio-project:okio/jvm/src/test/java/okio/OptionsTest.kt",
             "index" : -1
           },
           "region" : {

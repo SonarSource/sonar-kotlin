@@ -23,7 +23,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/js/src/main/kotlin/okio/ByteString.kt",
+            "uri" : "kotlin-okio-project:okio/js/src/main/kotlin/okio/ByteString.kt",
             "index" : -1
           },
           "region" : {
@@ -47,7 +47,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/js/src/main/kotlin/okio/ByteString.kt",
+            "uri" : "kotlin-okio-project:okio/js/src/main/kotlin/okio/ByteString.kt",
             "index" : -1
           },
           "region" : {
@@ -71,7 +71,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/js/src/main/kotlin/okio/ByteString.kt",
+            "uri" : "kotlin-okio-project:okio/js/src/main/kotlin/okio/ByteString.kt",
             "index" : -1
           },
           "region" : {
@@ -95,7 +95,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/js/src/main/kotlin/okio/ByteString.kt",
+            "uri" : "kotlin-okio-project:okio/js/src/main/kotlin/okio/ByteString.kt",
             "index" : -1
           },
           "region" : {
@@ -119,7 +119,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/js/src/main/kotlin/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/js/src/main/kotlin/okio/platform.kt",
             "index" : -1
           },
           "region" : {
@@ -143,7 +143,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/js/src/main/kotlin/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/js/src/main/kotlin/okio/platform.kt",
             "index" : -1
           },
           "region" : {
@@ -167,7 +167,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/js/src/main/kotlin/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/js/src/main/kotlin/okio/platform.kt",
             "index" : -1
           },
           "region" : {
@@ -191,7 +191,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/jvm/src/main/java/okio/Buffer.kt",
+            "uri" : "kotlin-okio-project:okio/jvm/src/main/java/okio/Buffer.kt",
             "index" : -1
           },
           "region" : {
@@ -215,7 +215,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/jvm/src/main/java/okio/ByteString.kt",
+            "uri" : "kotlin-okio-project:okio/jvm/src/main/java/okio/ByteString.kt",
             "index" : -1
           },
           "region" : {
@@ -239,7 +239,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/jvm/src/main/java/okio/ByteString.kt",
+            "uri" : "kotlin-okio-project:okio/jvm/src/main/java/okio/ByteString.kt",
             "index" : -1
           },
           "region" : {
@@ -263,7 +263,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/jvm/src/main/java/okio/ByteString.kt",
+            "uri" : "kotlin-okio-project:okio/jvm/src/main/java/okio/ByteString.kt",
             "index" : -1
           },
           "region" : {
@@ -287,7 +287,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/jvm/src/main/java/okio/ByteString.kt",
+            "uri" : "kotlin-okio-project:okio/jvm/src/main/java/okio/ByteString.kt",
             "index" : -1
           },
           "region" : {
@@ -311,7 +311,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/jvm/src/main/java/okio/ForwardingSink.kt",
+            "uri" : "kotlin-okio-project:okio/jvm/src/main/java/okio/ForwardingSink.kt",
             "index" : -1
           },
           "region" : {
@@ -335,7 +335,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/jvm/src/main/java/okio/ForwardingSource.kt",
+            "uri" : "kotlin-okio-project:okio/jvm/src/main/java/okio/ForwardingSource.kt",
             "index" : -1
           },
           "region" : {
@@ -359,7 +359,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/jvm/src/main/java/okio/InflaterSource.kt",
+            "uri" : "kotlin-okio-project:okio/jvm/src/main/java/okio/InflaterSource.kt",
             "index" : -1
           },
           "region" : {
@@ -383,7 +383,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/jvm/src/main/java/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/jvm/src/main/java/okio/platform.kt",
             "index" : -1
           },
           "region" : {
@@ -407,7 +407,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/src/main/kotlin/okio/SegmentPool.kt",
+            "uri" : "kotlin-okio-project:okio/src/main/kotlin/okio/SegmentPool.kt",
             "index" : -1
           },
           "region" : {
@@ -431,7 +431,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/src/main/kotlin/okio/common/ByteString.kt",
+            "uri" : "kotlin-okio-project:okio/src/main/kotlin/okio/common/ByteString.kt",
             "index" : -1
           },
           "region" : {
@@ -455,7 +455,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/src/main/kotlin/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/src/main/kotlin/okio/platform.kt",
             "index" : -1
           },
           "region" : {
@@ -479,7 +479,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/src/main/kotlin/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/src/main/kotlin/okio/platform.kt",
             "index" : -1
           },
           "region" : {
@@ -503,7 +503,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/src/main/kotlin/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/src/main/kotlin/okio/platform.kt",
             "index" : -1
           },
           "region" : {
@@ -527,7 +527,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/src/main/kotlin/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/src/main/kotlin/okio/platform.kt",
             "index" : -1
           },
           "region" : {
@@ -551,7 +551,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/src/main/kotlin/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/src/main/kotlin/okio/platform.kt",
             "index" : -1
           },
           "region" : {
@@ -575,7 +575,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/src/main/kotlin/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/src/main/kotlin/okio/platform.kt",
             "index" : -1
           },
           "region" : {
@@ -599,7 +599,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/src/main/kotlin/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/src/main/kotlin/okio/platform.kt",
             "index" : -1
           },
           "region" : {
@@ -623,7 +623,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/src/main/kotlin/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/src/main/kotlin/okio/platform.kt",
             "index" : -1
           },
           "region" : {
@@ -647,7 +647,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/src/main/kotlin/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/src/main/kotlin/okio/platform.kt",
             "index" : -1
           },
           "region" : {
@@ -671,7 +671,7 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-okio-project:sources/source-projects/kotlin/okio/okio/src/main/kotlin/okio/platform.kt",
+            "uri" : "kotlin-okio-project:okio/src/main/kotlin/okio/platform.kt",
             "index" : -1
           },
           "region" : {
