@@ -25,7 +25,7 @@ import org.sonarsource.kotlin.api.checks.AbstractCheck
 import org.sonarsource.kotlin.api.reporting.KotlinTextRanges.textPointerAtOffset
 import org.sonarsource.kotlin.api.frontend.KotlinFileContext
 
-val todoPattern = Regex("(?i)(^|[[^\\p{L}]&&\\D])(todo)($|[[^\\p{L}]&&\\D])")
+val todoPattern = Regex("(?i)todo")
 
 @Rule(key = "S1135")
 class TodoCommentCheck : AbstractCheck() {
@@ -38,15 +38,15 @@ class TodoCommentCheck : AbstractCheck() {
                 if (element !is PsiComment) {
                     return
                 }
-                todoPattern.find(element.text)?.let { matchResult ->
-                    val todoOffset = element.textOffset + matchResult.groups[2]!!.range.first
+                for (matchResult in todoPattern.findAll(element.text)) {
+                    val todoOffset = element.textOffset + matchResult.range.first
                     val document = kotlinFileContext.ktFile.viewProvider.document!!
                     val inputFile = kotlinFileContext.inputFileContext.inputFile
                     val todoRange = inputFile.newRange(
                         inputFile.textPointerAtOffset(document, todoOffset),
                         inputFile.textPointerAtOffset(document, todoOffset + 4)
                     )
-                    kotlinFileContext.reportIssue(todoRange, "Complete the task associated to this TODO comment.")
+                    kotlinFileContext.reportIssue(todoRange, "Complete this TODO marker in the comment.")
                 }
             }
         })

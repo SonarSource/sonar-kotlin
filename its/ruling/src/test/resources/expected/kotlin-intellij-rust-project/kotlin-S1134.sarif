@@ -17,7 +17,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -41,7 +41,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -65,7 +65,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -89,7 +89,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -113,7 +113,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -137,7 +137,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -161,7 +161,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -185,7 +185,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -209,7 +209,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -233,7 +233,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -257,7 +257,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -281,7 +281,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -305,7 +305,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -329,7 +329,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -353,7 +353,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -377,7 +377,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -401,7 +401,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
@@ -425,7 +425,7 @@
       "kind" : "fail",
       "level" : "warning",
       "message" : {
-        "text" : "Take the required action to fix the issue indicated by this \"FIXME\" comment."
+        "text" : "Complete this FIXME marker in the comment."
       },
       "locations" : [ {
         "id" : -1,
