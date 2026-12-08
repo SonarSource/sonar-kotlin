@@ -5,7 +5,6 @@ Covers: `its/plugin/`, `its/ruling/`, `its/sq-integration/`, `its/sources/`.
 
 First initialize `git submodule update --init its/sources/source-projects`. The ruling suites scan the physical source files there. SARIF issue paths are relative to each ruling project. The ruling update CI job prepares project-named source directories for diff comments from the same source files.
 
-For manual work on a Kotlin corpus, use `its/sources/source-projects/kotlin/<corpus>` (for example, `its/sources/source-projects/kotlin/kotlin-language-server`).
 
 | Suite | Command | Assertions |
 | --- | --- | --- |
