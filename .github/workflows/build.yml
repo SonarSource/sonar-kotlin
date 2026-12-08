@@ -408,7 +408,7 @@ jobs:
     runs-on: github-ubuntu-latest-s
     timeout-minutes: 10
     steps:
-      - uses: SonarSource/release-github-actions/notify-slack@v1
+      - uses: SonarSource/release-github-actions/notify-slack@1.9.18
         with:
           project-name: "SonarKotlin"
           slack-channel: "squad-security-cloud-notifs"
@@ -430,7 +430,7 @@ jobs:
     runs-on: github-ubuntu-latest-s
     timeout-minutes: 10
     steps:
-      - uses: SonarSource/release-github-actions/notify-slack@v1
+      - uses: SonarSource/release-github-actions/notify-slack@1.9.18
         with:
           project-name: "SonarKotlin"
           slack-channel: "squad-security-cloud-notifs"
