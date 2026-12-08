@@ -46,7 +46,7 @@ import static org.assertj.core.api.Assertions.assertThat;
  * LITS runs in the scanner and compares issues against the golden files under {@code src/test/resources/expected}.
  * <p>
  * {@code test_kotlin_language_server} is not ported here: it needs a real Gradle build to supply the Java
- * classpath and its golden files are project-dir-relative. It stays on the orchestrator in {@code :its:sq-integration}.
+ * classpath. It stays on the orchestrator in {@code :its:sq-integration}.
  */
 class KotlinRulingTest {
 
