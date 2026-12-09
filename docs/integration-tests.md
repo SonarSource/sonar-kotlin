@@ -3,11 +3,12 @@
 Scanner integration and ruling corpora check packaged behavior beyond individual rule samples.
 Covers: `its/plugin/`, `its/ruling/`, `its/sq-integration/`, `its/sources/`.
 
-First initialize `git submodule update --init its/sources`.
+First initialize `git submodule update --init its/sources/source-projects`. The ruling suites scan the physical source files there. SARIF issue paths are relative to each ruling project. The ruling update CI job prepares project-named source directories for diff comments from the same source files.
+
 
 | Suite | Command | Assertions |
 | --- | --- | --- |
-| Ruling (SIT) | `./gradlew :its:ruling:integrationTest --info --console=plain --no-daemon` | Scanner issues compared to per-project golden JSON; no server required. |
+| Ruling (SIT) | `./gradlew :its:ruling:integrationTest --info --console=plain --no-daemon` | LITS compares scanner issues to per-project golden SARIF; no server required. |
 | Plugin (SIT) | `./gradlew :its:plugin:integrationTest --info --console=plain --no-daemon` | Scanner/plugin behavior. |
 | SQ integration | `./gradlew :its:sq-integration:integrationTest` | Server-backed and language-server corpus behavior. |
 
@@ -17,27 +18,31 @@ In CI, the `config-gradle` and `config-maven` actions route all dependency resol
 
 ## Updating ruling expectations
 
-After changing a rule, inspect its actual JSON (written even when a test fails) and update each corpus it affects. For a standard corpus, copy the relevant rule file after reviewing the changed issues:
+After changing a rule, inspect its actual SARIF (written even when a test fails) and update each corpus it affects. For a standard corpus, copy the relevant rule file after reviewing the changed issues:
 
 ```shell
-cp its/ruling/build/actual/<projectKey>/kotlin-S<NNNN>.json \
-  its/ruling/src/test/resources/expected/<projectKey>/kotlin-S<NNNN>.json
+cp its/ruling/build/actual/<projectKey>/kotlin-S<NNNN>.sarif \
+  its/ruling/src/test/resources/expected/<projectKey>/kotlin-S<NNNN>.sarif
 ```
 
 When the `qa_ruling` CI job fails on a same-repository pull request, the actual results are uploaded
-and a PR updating the golden files is opened automatically against the tested branch (see the
-`ruling_update_notify` job in `.github/workflows/build.yml`). A comment summarizing the ruling
-changes and linking to that PR is also posted. The update job runs only on same-repository pull
-requests: it is skipped on push, scheduled and manual runs, and on pull requests from forks, which
-only get a read-only token.
+and `ruling_update_notify` commits the SARIF expectations to the tested branch.
 
-The Kotlin compiler corpus (`test_kotlin_compiler`) is skipped by default. Run it with `KOTLIN_COMPILER_IT_ENABLED=true ./gradlew :its:ruling:integrationTest --info --console=plain --no-daemon`; its actual and expected rule JSON use the same ruling paths above (project key `kotlin-kotlin-project`).
+The Kotlin compiler corpus (`test_kotlin_compiler`) is skipped by default. Run it with `KOTLIN_COMPILER_IT_ENABLED=true ./gradlew :its:ruling:integrationTest --info --console=plain --no-daemon`; its actual and expected rule SARIF use the same ruling paths above (project key `kotlin-kotlin-project`).
 
-The language-server corpus (`test_kotlin_language_server`) runs with `:its:sq-integration:integrationTest`. Review its actual file and update its separate expectation:
+The language-server corpus (`test_kotlin_language_server`) runs with `:its:sq-integration:integrationTest`.
+It reads SARIF expectations from the ruling expectation tree. Review the actual file before
+updating an expectation:
 
 ```shell
-cp its/sq-integration/build/tmp/actual/kotlin/kotlin-language-server/kotlin-S<NNNN>.json \
-  its/sq-integration/src/integrationTest/resources/expected/kotlin/kotlin-language-server/kotlin-S<NNNN>.json
+cp its/sq-integration/build/tmp/actual/kotlin-kotlin-language-server-project/kotlin-S<NNNN>.sarif \
+  its/ruling/src/test/resources/expected/kotlin-kotlin-language-server-project/kotlin-S<NNNN>.sarif
 ```
+
+When `qa_sq_integration` fails on a same-repository pull request, its SARIF results are uploaded
+and `ruling_update_notify` commits them to the ruling expectation tree on the tested branch.
+If both ruling suites fail, that job commits their SARIF results together.
+It posts a diff comment when SARIF expectations change.
+It does not run on push, scheduled or manual runs, or on pull requests from forks.
 
 Use `-DreportAll=true` to inspect all actual issues. See [README.md](../README.md) for additional server settings. Do not update expected files without inspecting the changed issues.

@@ -16,35 +16,23 @@
  */
 package org.sonarsource.kotlin.its;
 
-import com.google.gson.Gson;
-import com.google.gson.GsonBuilder;
-import com.google.gson.JsonParser;
 import com.sonar.orchestrator.locator.FileLocation;
+import com.sonar.orchestrator.locator.MavenLocation;
 import com.sonarsource.scanner.integrationtester.dsl.EngineVersion;
 import com.sonarsource.scanner.integrationtester.dsl.Log;
 import com.sonarsource.scanner.integrationtester.dsl.ScannerInput;
 import com.sonarsource.scanner.integrationtester.dsl.SonarProjectContext;
 import com.sonarsource.scanner.integrationtester.dsl.SonarServerContext;
-import com.sonarsource.scanner.integrationtester.dsl.issue.FileLevelIssue;
-import com.sonarsource.scanner.integrationtester.dsl.issue.Issue;
-import com.sonarsource.scanner.integrationtester.dsl.issue.TextRangeIssue;
 import com.sonarsource.scanner.integrationtester.runner.ScannerRunner;
 import com.sonarsource.scanner.integrationtester.runner.ScannerRunnerConfig;
 import java.io.File;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.ArrayList;
-import java.util.Collections;
 import java.util.HashMap;
-import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import java.util.Set;
-import java.util.SortedMap;
-import java.util.TreeMap;
-import java.util.TreeSet;
-import java.util.stream.Collectors;
+import java.util.stream.Stream;
 import org.junit.jupiter.api.AfterAll;
 import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.Test;
@@ -55,11 +43,10 @@ import static org.assertj.core.api.Assertions.assertThat;
 /**
  * Ruling test running the analyzer through the sonar-scanner-integration-tester (SIT) instead of the orchestrator:
  * the scanner engine runs in-process against a mock server, so no SonarQube server and no license are needed.
- * Issues are read directly off the in-process scanner report and diffed here in Java against the golden files
- * under {@code src/test/resources/expected}, rather than routing through the sonar-lits-plugin.
+ * LITS runs in the scanner and compares issues against the golden files under {@code src/test/resources/expected}.
  * <p>
  * {@code test_kotlin_language_server} is not ported here: it needs a real Gradle build to supply the Java
- * classpath and its golden files are project-dir-relative. It stays on the orchestrator in {@code :its:sq-integration}.
+ * classpath. It stays on the orchestrator in {@code :its:sq-integration}.
  */
 class KotlinRulingTest {
 
@@ -67,14 +54,13 @@ class KotlinRulingTest {
 
   private static final String REPO_KEY = "kotlin";
 
-  /** Analyses run against {@code its/}: golden component keys are {@code <projectKey>:sources/kotlin/<corpus>/...}. */
-  private static final Path BASE_DIRECTORY = new File("..").toPath().toAbsolutePath().normalize();
+  private static final Path SOURCES_DIRECTORY = new File("../sources/source-projects/kotlin").toPath().toAbsolutePath().normalize();
+
+  private static final Path TEST_SOURCES_DIRECTORY = new File("src/integrationTest/resources/sources/kotlin").toPath().toAbsolutePath().normalize();
 
   private static final Path EXPECTED_ROOT = new File("src/test/resources/expected").toPath();
 
   private static final Path ACTUAL_ROOT = new File("build/actual").toPath();
-
-  private static final Gson GSON = new GsonBuilder().disableHtmlEscaping().create();
 
   private static final boolean REPORT_ALL = "true".equals(System.getProperty("reportAll"));
 
@@ -101,6 +87,7 @@ class KotlinRulingTest {
       // does not make the engine index .kt/.kts files by itself.
       .withLanguage(LANGUAGE_KEY, "Kotlin", ".kt,.kts")
       .withPlugin(KOTLIN_PLUGIN_LOCATION)
+      .withPlugin(MavenLocation.of("org.sonarsource.sonar-lits-plugin", "sonar-lits-plugin", "0.13.0.16223"))
       .withProjectContext(SonarProjectContext.builder().withActiveRules(activeRules).build())
       .build();
   }
@@ -115,58 +102,58 @@ class KotlinRulingTest {
   void test_kotlin_compiler() throws IOException {
     List<String> exclusions = List.of(
       "**/testData/**/*",
-      "sources/kotlin/kotlin/compiler/daemon/src/org/jetbrains/kotlin/daemon/CompileServiceImpl.kt",
-      "sources/kotlin/kotlin/compiler/psi/src/org/jetbrains/kotlin/psi/psiUtil/ktPsiUtil.kt",
-      "sources/kotlin/kotlin/compiler/psi/src/org/jetbrains/kotlin/psi/psiUtil/psiUtils.kt",
-      "sources/kotlin/kotlin/j2k/src/org/jetbrains/kotlin/j2k/ast/Statements.kt",
-      "sources/kotlin/kotlin/libraries/stdlib/js/src/org.w3c/org.w3c.dom.kt",
-      "sources/kotlin/kotlin/libraries/stdlib/js/src/org.w3c/org.khronos.webgl.kt"
+      "compiler/daemon/src/org/jetbrains/kotlin/daemon/CompileServiceImpl.kt",
+      "compiler/psi/src/org/jetbrains/kotlin/psi/psiUtil/ktPsiUtil.kt",
+      "compiler/psi/src/org/jetbrains/kotlin/psi/psiUtil/psiUtils.kt",
+      "j2k/src/org/jetbrains/kotlin/j2k/ast/Statements.kt",
+      "libraries/stdlib/js/src/org.w3c/org.w3c.dom.kt",
+      "libraries/stdlib/js/src/org.w3c/org.khronos.webgl.kt"
     );
-    analyzeAndAssertDifferences("kotlin", Map.of(
-      "sonar.inclusions", "sources/kotlin/kotlin/**/*.kt",
+    analyzeAndAssertDifferences("kotlin", SOURCES_DIRECTORY.resolve("kotlin"), Map.of(
+      "sonar.inclusions", "**/*.kt",
       "sonar.exclusions", String.join(",", exclusions)));
   }
 
   @Test
   void test_resources_sources() throws IOException {
-    analyzeAndAssertDifferences("test-resources-sources", Map.of(
-      "sonar.inclusions", "ruling/src/integrationTest/resources/sources/kotlin/**/*.kt",
+    analyzeAndAssertDifferences("test-resources-sources", TEST_SOURCES_DIRECTORY, Map.of(
+      "sonar.inclusions", "**/*.kt",
       "sonar.java.libraries", System.getProperty("gradle.main.compile.classpath").replace(File.pathSeparatorChar, ',')
     ));
   }
 
   @Test
   void test_kotlin_android() throws IOException {
-    analyzeAndAssertDifferences("android-architecture-components", Map.of(
-      "sonar.inclusions", "sources/kotlin/android-architecture-components/**/*.kt",
+    analyzeAndAssertDifferences("android-architecture-components", SOURCES_DIRECTORY.resolve("android-architecture-components"), Map.of(
+      "sonar.inclusions", "**/*.kt",
       "sonar.exclusions", "**/testData/**/*"
     ));
   }
 
   @Test
   void test_kotlin_corda() throws IOException {
-    analyzeAndAssertDifferences("corda", Map.of(
-      "sonar.inclusions", "sources/kotlin/corda/**/*.kt",
+    analyzeAndAssertDifferences("corda", SOURCES_DIRECTORY.resolve("corda"), Map.of(
+      "sonar.inclusions", "**/*.kt",
       "sonar.exclusions", "**/testData/**/*"
     ));
   }
 
   @Test
   void test_kotlin_intellij_rust() throws IOException {
-    analyzeAndAssertDifferences("intellij-rust", Map.of(
-      "sonar.inclusions", "sources/kotlin/intellij-rust/**/*.kt",
+    analyzeAndAssertDifferences("intellij-rust", SOURCES_DIRECTORY.resolve("intellij-rust"), Map.of(
+      "sonar.inclusions", "**/*.kt",
       "sonar.exclusions", "**/testData/**/*"
     ));
   }
 
   @Test
   void test_kotlin_okio() throws IOException {
-    analyzeAndAssertDifferences("okio", Map.of(
-      "sonar.inclusions", "sources/kotlin/okio/**/*.kt",
+    analyzeAndAssertDifferences("okio", SOURCES_DIRECTORY.resolve("okio"), Map.of(
+      "sonar.inclusions", "**/*.kt",
       "sonar.exclusions", "**/testData/**/*"));
   }
 
-  private void analyzeAndAssertDifferences(String projectName, Map<String, String> additionalProperties) throws IOException {
+  private void analyzeAndAssertDifferences(String projectName, Path sourceDirectory, Map<String, String> additionalProperties) throws IOException {
     String projectKey = REPO_KEY + "-" + projectName + "-project";
 
     Map<String, String> properties = new HashMap<>(additionalProperties);
@@ -180,7 +167,19 @@ class KotlinRulingTest {
     properties.put("sonar.kotlin.performance.measure.json",
       performanceMeasuresDirectory.resolve("sonar.kotlin.performance.measure.json").toString());
 
-    var input = ScannerInput.create(projectKey, BASE_DIRECTORY)
+    Path expectedDir = EXPECTED_ROOT.resolve(projectKey).toAbsolutePath().normalize();
+    if (REPORT_ALL) {
+      expectedDir = Path.of("build", "empty", projectKey).toAbsolutePath().normalize();
+      Files.createDirectories(expectedDir);
+    }
+    Path actualDir = ACTUAL_ROOT.resolve(projectKey).toAbsolutePath().normalize();
+    Files.createDirectories(actualDir);
+    Path differencesFile = Path.of("build", projectKey + "-differences").toAbsolutePath().normalize();
+    properties.put("sonar.lits.dump.old", expectedDir.toString());
+    properties.put("sonar.lits.dump.new", actualDir.toString());
+    properties.put("sonar.lits.differences", differencesFile.toString());
+
+    var input = ScannerInput.create(projectKey, sourceDirectory)
       .withSourceDirs(".")
       .withSourceEncoding("utf-8")
       .withScmDisabled()
@@ -196,134 +195,31 @@ class KotlinRulingTest {
       .reduce("", (a, b) -> a + "\n" + b);
     assertThat(result.exitCode()).describedAs("Scanner should succeed. Errors:%s", errorLogs).isZero();
 
-    var actualIssuesByRule = groupActualIssues(projectKey, result.scannerOutputReader().getProject().getAllIssues());
-    var expectedIssuesByRule = REPORT_ALL ? Map.<String, SortedMap<String, List<Integer>>>of() : loadExpectedIssuesByRule(projectKey);
-
-    var ruleKeys = new TreeSet<>(actualIssuesByRule.keySet());
-    ruleKeys.addAll(expectedIssuesByRule.keySet());
-
-    // Dump every rule that has a golden file, not just the ones that still fire: a rule that used to report
-    // issues but now reports zero must still overwrite its golden file with an empty one when copied over,
-    // otherwise the stale golden file keeps reporting "missing" forever.
-    dumpActualIssues(projectKey, ruleKeys, actualIssuesByRule);
-
-    var differences = new ArrayList<String>();
-    for (var ruleKey : ruleKeys) {
-      differences.addAll(diffIssues(ruleKey,
-        expectedIssuesByRule.getOrDefault(ruleKey, Collections.emptySortedMap()),
-        actualIssuesByRule.getOrDefault(ruleKey, Collections.emptySortedMap())));
+    String differences = Files.readString(differencesFile);
+    if (!differences.isEmpty()) {
+      writeEmptyReportsForMissingRules(EXPECTED_ROOT.resolve(projectKey), actualDir);
     }
     assertThat(differences).isEmpty();
   }
 
-  private static Map<String, SortedMap<String, List<Integer>>> groupActualIssues(String projectKey, List<Issue> issues) {
-    Map<String, SortedMap<String, List<Integer>>> byRule = new TreeMap<>();
-    for (Issue issue : issues) {
-      String componentKey;
-      int line;
-      if (issue instanceof TextRangeIssue tri) {
-        componentKey = projectKey + ":" + tri.componentPath();
-        line = tri.line();
-      } else if (issue instanceof FileLevelIssue fli) {
-        componentKey = projectKey + ":" + fli.componentPath();
-        line = 0;
-      } else {
-        // ProjectIssue: no componentPath(), key it by the project itself.
-        componentKey = projectKey;
-        line = 0;
-      }
-      byRule.computeIfAbsent(issue.ruleKey(), k -> new TreeMap<>())
-        .computeIfAbsent(componentKey, k -> new ArrayList<>())
-        .add(line);
-    }
-    byRule.values().forEach(byComponent -> byComponent.values().forEach(Collections::sort));
-    return byRule;
-  }
-
-  private static Map<String, SortedMap<String, List<Integer>>> loadExpectedIssuesByRule(String projectKey) throws IOException {
-    Map<String, SortedMap<String, List<Integer>>> byRule = new TreeMap<>();
-    Path expectedDir = EXPECTED_ROOT.resolve(projectKey);
-    try (var files = Files.list(expectedDir)) {
-      for (var file : files.filter(f -> f.toString().endsWith(".json")).sorted().toList()) {
-        byRule.put(ruleKeyFromFileName(file.getFileName().toString()), readIssuesFile(file));
-      }
-    }
-    return byRule;
-  }
-
-  private static SortedMap<String, List<Integer>> readIssuesFile(Path file) throws IOException {
-    var json = JsonParser.parseString(Files.readString(file)).getAsJsonObject();
-    SortedMap<String, List<Integer>> byComponent = new TreeMap<>();
-    for (var entry : json.entrySet()) {
-      List<Integer> lines = new ArrayList<>();
-      entry.getValue().getAsJsonArray().forEach(line -> lines.add(line.getAsInt()));
-      Collections.sort(lines);
-      byComponent.put(entry.getKey(), lines);
-    }
-    return byComponent;
-  }
-
-  private static void dumpActualIssues(String projectKey, Set<String> ruleKeys, Map<String, SortedMap<String, List<Integer>>> actualIssuesByRule) throws IOException {
-    Path actualDir = ACTUAL_ROOT.resolve(projectKey);
-    Files.createDirectories(actualDir);
-    for (var ruleKey : ruleKeys) {
-      var byComponent = actualIssuesByRule.getOrDefault(ruleKey, Collections.emptySortedMap());
-      Files.writeString(actualDir.resolve(fileNameFromRuleKey(ruleKey)), toGoldenJson(byComponent));
-    }
-  }
-
-  /**
-   * Serializes issues in the same layout as the golden files (one value per line, no indentation, trailing
-   * newline), so that copying actual results over the expected ones only shows real issue changes in the diff.
-   */
-  private static String toGoldenJson(SortedMap<String, List<Integer>> byComponent) {
-    if (byComponent.isEmpty()) {
-      return "{}\n";
-    }
-    var components = byComponent.entrySet().stream()
-      .map(entry -> GSON.toJson(entry.getKey()) + ": [\n"
-        + entry.getValue().stream().map(String::valueOf).collect(Collectors.joining(",\n"))
-        + "\n]")
-      .collect(Collectors.joining(",\n"));
-    return "{\n" + components + "\n}\n";
-  }
-
-  /**
-   * Golden files are named {@code <language>-<ruleId>.json} (e.g. {@code kotlin-S100.json}), stored under
-   * {@code src/test/resources/expected/<project-key>/}.
-   */
-  private static String ruleKeyFromFileName(String fileName) {
-    var ruleId = fileName.substring(0, fileName.length() - ".json".length());
-    return ruleId.replace('-', ':');
-  }
-
-  private static String fileNameFromRuleKey(String ruleKey) {
-    return ruleKey.replace(':', '-') + ".json";
-  }
-
-  /**
-   * A multiset diff per rule, then per component: line lists are compared rather than sets, because the same
-   * rule can validly report twice on the same line for two different reasons, and a naive set diff would
-   * silently swallow a duplicate that should show up as a difference.
-   */
-  private static List<String> diffIssues(String ruleKey, SortedMap<String, List<Integer>> expected, SortedMap<String, List<Integer>> actual) {
-    Set<String> componentKeys = new TreeSet<>(expected.keySet());
-    componentKeys.addAll(actual.keySet());
-    List<String> differences = new ArrayList<>();
-    for (String componentKey : componentKeys) {
-      List<Integer> missing = new ArrayList<>(expected.getOrDefault(componentKey, List.of()));
-      List<Integer> unexpected = new ArrayList<>(actual.getOrDefault(componentKey, List.of()));
-      for (Iterator<Integer> it = unexpected.iterator(); it.hasNext(); ) {
-        // line must stay boxed: missing.remove(line) must resolve to remove(Object), not remove(int index).
-        Integer line = it.next();
-        if (missing.remove(line)) {
-          it.remove();
+  private static void writeEmptyReportsForMissingRules(Path expectedDir, Path actualDir) throws IOException {
+    try (Stream<Path> expectedFiles = Files.list(expectedDir)) {
+      for (Path expectedFile : expectedFiles.filter(Files::isRegularFile).toList()) {
+        String name = expectedFile.getFileName().toString();
+        if (!name.endsWith(".sarif")) {
+          continue;
+        }
+        Path actualFile = actualDir.resolve(name);
+        if (!Files.exists(actualFile)) {
+          Files.writeString(actualFile, """
+            {
+              "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+              "version": "2.1.0",
+              "runs": [{"tool": {"driver": {"name": "LITS"}}, "results": []}]
+            }
+            """);
         }
       }
-      var path = componentKey.contains(":") ? componentKey.substring(componentKey.indexOf(':') + 1) : componentKey;
-      missing.forEach(line -> differences.add("[" + ruleKey + "] " + (line == 0 ? path : path + ":" + line) + " missing"));
-      unexpected.forEach(line -> differences.add("[" + ruleKey + "] " + (line == 0 ? path : path + ":" + line) + " unexpected"));
     }
-    return differences;
   }
 }

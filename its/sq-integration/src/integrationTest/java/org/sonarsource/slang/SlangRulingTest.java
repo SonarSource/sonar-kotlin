@@ -70,7 +70,7 @@ class SlangRulingTest {
       .activateLicense()
       .useDefaultAdminCredentialsForBuilds(true)
       .setSonarVersion(System.getProperty(SQ_VERSION_PROPERTY, DEFAULT_SQ_VERSION))
-      .addPlugin(MavenLocation.of("org.sonarsource.sonar-lits-plugin", "sonar-lits-plugin", "0.11.0.2659"))
+      .addPlugin(MavenLocation.of("org.sonarsource.sonar-lits-plugin", "sonar-lits-plugin", "0.13.0.16223"))
       .setServerProperty("sonar.telemetry.enable", "false");
 
     var plugin = "sonar-kotlin-plugin";
@@ -122,9 +122,9 @@ class SlangRulingTest {
       expectedDirectory = moduleDirectory.resolve(Path.of("build", "tmp", "empty"));
       Files.createDirectories(expectedDirectory);
     } else {
-      expectedDirectory = moduleDirectory.resolve(Path.of("src", "integrationTest", "resources", "expected")).resolve(projectRelativePath(project));
+      expectedDirectory = moduleDirectory.getParent().resolve(Path.of("ruling", "src", "test", "resources", "expected")).resolve(projectKey);
     }
-    Path actualDirectory = moduleDirectory.resolve(Path.of("build", "tmp", "actual", project));
+    Path actualDirectory = moduleDirectory.resolve(Path.of("build", "tmp", "actual", projectKey));
     Files.createDirectories(actualDirectory);
 
     properties.put("sonar.lits.dump.old", expectedDirectory.toString());
@@ -142,7 +142,7 @@ class SlangRulingTest {
   }
 
   private static Path projectDirectory(String project) throws IOException {
-    Path directory = Path.of("..", "sources").resolve(projectRelativePath(project));
+    Path directory = Path.of("..", "sources", "source-projects").resolve(projectRelativePath(project));
     if (!Files.exists(directory)) {
       throw new IOException("Project directory not found: " + directory);
     }
@@ -183,17 +183,41 @@ class SlangRulingTest {
       properties.put("org.gradle.debug.port", debugPort);
     }
     executeBuildAndAssertDifferences(project, gradleBuild(project, properties)
-      .setTasks("build").addArguments("sonar", "-x", "test"));
+      .setTasks("build").addArguments("sonar", "-x", "test"), properties);
   }
 
-  private void executeBuildAndAssertDifferences(String project, Build<?> build) throws IOException {
+  private void executeBuildAndAssertDifferences(String project, Build<?> build, Map<String, String> properties) throws IOException {
     build.setProperty("sonar.scanner.skipJreProvisioning", "true");
     String projectKey = projectKey(project);
     orchestrator.getServer().provisionProject(projectKey, projectKey);
     orchestrator.getServer().associateProjectToQualityProfile(projectKey, "kotlin", "rules");
     orchestrator.executeBuild(build);
     String litsDifference = new String(Files.readAllBytes(litsDifferencesFilePath(project)));
+    if (!litsDifference.isEmpty()) {
+      writeEmptyReportsForMissingRules(Path.of(properties.get("sonar.lits.dump.old")), Path.of(properties.get("sonar.lits.dump.new")));
+    }
     assertThat(litsDifference).isEmpty();
+  }
+
+  private static void writeEmptyReportsForMissingRules(Path expectedDir, Path actualDir) throws IOException {
+    try (var expectedFiles = Files.list(expectedDir)) {
+      for (Path expectedFile : expectedFiles.filter(Files::isRegularFile).toList()) {
+        String name = expectedFile.getFileName().toString();
+        if (!name.endsWith(".sarif")) {
+          continue;
+        }
+        Path actualFile = actualDir.resolve(name);
+        if (!Files.exists(actualFile)) {
+          Files.writeString(actualFile, """
+            {
+              "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+              "version": "2.1.0",
+              "runs": [{"tool": {"driver": {"name": "LITS"}}, "results": []}]
+            }
+            """);
+        }
+      }
+    }
   }
 
   @AfterAll

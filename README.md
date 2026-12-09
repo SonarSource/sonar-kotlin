@@ -68,7 +68,7 @@ For more information see [README.md](https://github.com/SonarSource/cloud-native
 Integration and ruling tests require the source projects submodule:
 
 ```shell
-git submodule update --init its/sources
+git submodule update --init its/sources/source-projects
 ```
 
 Run ruling tests (uses SIT — no SonarQube server needed):
@@ -91,7 +91,7 @@ To run a single ruling test method, e.g.:
 
 ### Updating ruling golden files
 
-See [docs/integration-tests.md](docs/integration-tests.md) for the golden-file procedure, including the `test_kotlin_compiler` and `test_kotlin_language_server` corpora and `-DreportAll=true`.
+See [docs/integration-tests.md](docs/integration-tests.md) for the SARIF golden-file procedure, including the `test_kotlin_compiler` and `test_kotlin_language_server` corpora and `-DreportAll=true`.
 
 ### Additional sq-integration parameters
 
