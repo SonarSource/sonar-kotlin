@@ -187,6 +187,10 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha }}
           fetch-depth: 0
           submodules: true
+      # The ruling diff action reads snippets from its/sources/<project-key>, while
+      # the corpora live under kotlin/<corpus> in the archived source submodule or
+      # in test resources. Keep the submodule below its/sources so project-key
+      # copies can live beside it. Ruling tests scan the original sources.
       - name: Prepare ruling sources for diff comments
         run: |
           set -euo pipefail
