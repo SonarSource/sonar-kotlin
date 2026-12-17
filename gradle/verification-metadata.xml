@@ -558,6 +558,11 @@
             <sha256 value="2cbd119bf1961c28788310963dc80ba65f58cdeec1dd139c8bdb1240faa2c36f" origin="Verified"/>
          </artifact>
       </component>
+      <component group="com.google.code.gson" name="gson" version="2.15.0">
+         <artifact name="gson-2.15.0.jar">
+            <sha256 value="96d3dd843dc2911de01cdabcd50064cb9e860353102a0a78c96fd833d396fc7d" origin="Verified"/>
+         </artifact>
+      </component>
       <component group="com.google.code.gson" name="gson" version="2.8.9">
          <artifact name="gson-2.8.9.jar">
             <sha256 value="d3999291855de495c94c743761b8ab5176cfeabe281a5ab0d8e8d45326fd703e" origin="Verified"/>
@@ -3713,6 +3718,11 @@
             <sha256 value="b960f79217dd01c863031b678f07df4730bbf1eac650c74ad6b0c61faad78379" origin="Verified"/>
          </artifact>
       </component>
+      <component group="org.junit.jupiter" name="junit-jupiter" version="6.1.3">
+         <artifact name="junit-jupiter-6.1.3.jar">
+            <sha256 value="6b0a14075c74221de53047e363860b7d19fce802bebc152df2c35c4089c6c379" origin="Verified"/>
+         </artifact>
+      </component>
       <component group="org.junit.jupiter" name="junit-jupiter-api" version="5.10.1">
          <artifact name="junit-jupiter-api-5.10.1.jar">
             <sha256 value="60d5c398c32dc7039b99282514ad6064061d8417cf959a1f6bd2038cc907c913" origin="Verified"/>
@@ -3726,6 +3736,11 @@
       <component group="org.junit.jupiter" name="junit-jupiter-api" version="5.6.0">
          <artifact name="junit-jupiter-api-5.6.0.jar">
             <sha256 value="128a9828798f978fadfcda255ba365f908e58f6c37275c9e5f671cbd660a9a33" origin="Verified"/>
+         </artifact>
+      </component>
+      <component group="org.junit.jupiter" name="junit-jupiter-api" version="6.1.3">
+         <artifact name="junit-jupiter-api-6.1.3.jar">
+            <sha256 value="555d6cf20fa1710884dd01b86cc5785397ba73e21ada2d4b784f5f1a14dcafc4" origin="Verified"/>
          </artifact>
       </component>
       <component group="org.junit.jupiter" name="junit-jupiter-engine" version="5.10.1">
@@ -3743,6 +3758,11 @@
             <sha256 value="670c95d2e60099ce747e2ffefd716dbed5afedd0b995949a3592d7c88e796d2d" origin="Verified"/>
          </artifact>
       </component>
+      <component group="org.junit.jupiter" name="junit-jupiter-engine" version="6.1.3">
+         <artifact name="junit-jupiter-engine-6.1.3.jar">
+            <sha256 value="414559e78bbfa3bdb2eab009ac3ab1e22369ac31117c270a0bd666da115c5c6c" origin="Verified"/>
+         </artifact>
+      </component>
       <component group="org.junit.jupiter" name="junit-jupiter-params" version="5.10.1">
          <artifact name="junit-jupiter-params-5.10.1.jar">
             <sha256 value="c8cf62debcbb354deefe1ffd0671eff785514907567d22a615ff8a8de4522b21" origin="Verified"/>
@@ -3751,6 +3771,11 @@
       <component group="org.junit.jupiter" name="junit-jupiter-params" version="5.13.4">
          <artifact name="junit-jupiter-params-5.13.4.jar">
             <sha256 value="3a8c6365716dbb698c0d49a05456c1e1ad05c406613c550f9dd50037872efc41" origin="Verified"/>
+         </artifact>
+      </component>
+      <component group="org.junit.jupiter" name="junit-jupiter-params" version="6.1.3">
+         <artifact name="junit-jupiter-params-6.1.3.jar">
+            <sha256 value="05c51cedba2c06a9770707391e006cee825876937dea580b94a265ce145d4939" origin="Verified"/>
          </artifact>
       </component>
       <component group="org.junit.platform" name="junit-platform-commons" version="1.10.1">
@@ -3768,6 +3793,11 @@
             <sha256 value="18accffaf3f1fe66daf9f13daa7d59b2ac6d06396f816a73b4d733d82d28ace6" origin="Verified"/>
          </artifact>
       </component>
+      <component group="org.junit.platform" name="junit-platform-commons" version="6.1.3">
+         <artifact name="junit-platform-commons-6.1.3.jar">
+            <sha256 value="a4774ae923c109544034aeae7c762cf017fbcdd1342403ba90e0921984b608c3" origin="Verified"/>
+         </artifact>
+      </component>
       <component group="org.junit.platform" name="junit-platform-engine" version="1.10.1">
          <artifact name="junit-platform-engine-1.10.1.jar">
             <sha256 value="baa48e470d6dee7369a0a8820c51da89c1463279eda6e13a304d11f45922c760" origin="Verified"/>
@@ -3783,6 +3813,11 @@
             <sha256 value="7aed5424cb31a8255daecb1fcb0c173b0b64b1262e1eb2eaf87bbc7aec5e6d76" origin="Verified"/>
          </artifact>
       </component>
+      <component group="org.junit.platform" name="junit-platform-engine" version="6.1.3">
+         <artifact name="junit-platform-engine-6.1.3.jar">
+            <sha256 value="21ad7ad3a35beda16387979317be1833a72a71d812f9a66ee4b9a7bafb56334c" origin="Verified"/>
+         </artifact>
+      </component>
       <component group="org.junit.platform" name="junit-platform-launcher" version="1.10.1">
          <artifact name="junit-platform-launcher-1.10.1.jar">
             <sha256 value="ded414c504e88d02270331071969084e1b2fd9bcf8443f35d44da2c6e3301bc2" origin="Verified"/>
@@ -3791,6 +3826,11 @@
       <component group="org.junit.platform" name="junit-platform-launcher" version="1.13.4">
          <artifact name="junit-platform-launcher-1.13.4.jar">
             <sha256 value="0b0beaeb6880a31149641d2d848b863712885469670c12099586d7f798522564" origin="Verified"/>
+         </artifact>
+      </component>
+      <component group="org.junit.platform" name="junit-platform-launcher" version="6.1.3">
+         <artifact name="junit-platform-launcher-6.1.3.jar">
+            <sha256 value="1dec64b1fc0b7c47a11302aa5b4d37d8160c041b396e27067709ce775601a7b6" origin="Verified"/>
          </artifact>
       </component>
       <component group="org.mockito" name="mockito-core" version="5.24.0">
@@ -4044,6 +4084,11 @@
             <sha256 value="d34a6cc80d2c1d67c213eeacfd9ac824c8b599ac5d47b2031ba338a5cae7e294" origin="Verified"/>
          </artifact>
       </component>
+      <component group="org.sonarsource.analyzer-commons" name="sonar-analyzer-commons" version="2.39.0.15870">
+         <artifact name="sonar-analyzer-commons-2.39.0.15870.jar">
+            <sha256 value="776ea8af05df78b1447222f54a2c5253e4aec12c83f54f0d7383416cead1bbaf" origin="Verified"/>
+         </artifact>
+      </component>
       <component group="org.sonarsource.analyzer-commons" name="sonar-analyzer-commons-parent" version="2.18.0.3393">
          <artifact name="sonar-analyzer-commons-parent-2.18.0.3393.pom">
             <sha256 value="a8b2fccf838d2f82614bd7f672e8d4cf942912cbf30875a9f302749e1495bfc7" origin="Verified"/>
@@ -4087,6 +4132,11 @@
             <sha256 value="17756f679aac2b0b95f287ecd8b7fb02b05a2bba334cba6c1da96e50471f97e3" origin="Verified"/>
          </artifact>
       </component>
+      <component group="org.sonarsource.analyzer-commons" name="sonar-analyzer-recognizers" version="2.39.0.15870">
+         <artifact name="sonar-analyzer-recognizers-2.39.0.15870.jar">
+            <sha256 value="99f622667201e6f86df496f3d0a78a277c6869e0a31e4744be90e6310b20b60d" origin="Verified"/>
+         </artifact>
+      </component>
       <component group="org.sonarsource.analyzer-commons" name="sonar-analyzer-test-commons" version="2.18.0.3393">
          <artifact name="sonar-analyzer-test-commons-2.18.0.3393.jar">
             <sha256 value="dea2456797d0d30ce266a2f1e448b87ae2abc567a6f1c73e274531dd5080fbbe" origin="Verified"/>
@@ -4120,6 +4170,11 @@
       <component group="org.sonarsource.analyzer-commons" name="sonar-analyzer-test-commons" version="2.35.0.15509">
          <artifact name="sonar-analyzer-test-commons-2.35.0.15509.jar">
             <sha256 value="f90b552aca74aa57014741794657611b95622be60f195fec07e3ec4b23e0533a" origin="Verified"/>
+         </artifact>
+      </component>
+      <component group="org.sonarsource.analyzer-commons" name="sonar-analyzer-test-commons" version="2.39.0.15870">
+         <artifact name="sonar-analyzer-test-commons-2.39.0.15870.jar">
+            <sha256 value="69885b2dbdd46f8a0d200f43f473fbcccd5f8adb17bf34753dddf7445f39b9c4" origin="Verified"/>
          </artifact>
       </component>
       <component group="org.sonarsource.analyzer-commons" name="sonar-performance-measure" version="2.18.0.3393">
@@ -4160,6 +4215,11 @@
             <sha256 value="2054841914fd1cb7f40caff038b66130997eab4a57dbc6cea42da40270d4446a" origin="Verified"/>
          </artifact>
       </component>
+      <component group="org.sonarsource.analyzer-commons" name="sonar-performance-measure" version="2.39.0.15870">
+         <artifact name="sonar-performance-measure-2.39.0.15870.jar">
+            <sha256 value="658fdc92076e95207e499b818db0d69a000f39e56f8c54d437c1bfeb9d24cbc0" origin="Verified"/>
+         </artifact>
+      </component>
       <component group="org.sonarsource.analyzer-commons" name="sonar-regex-parsing" version="2.18.0.3393">
          <artifact name="sonar-regex-parsing-2.18.0.3393.jar">
             <sha256 value="0c3ea5153be8a0766373b1992a18c91702a48b37647ca400a5cd077b2d78e9ba" origin="Verified"/>
@@ -4198,6 +4258,11 @@
             <sha256 value="43748f901f0b7cb65c5fb8ba1e51471d8cd1a6a0495f6a032c40fd22052c4db2" origin="Verified"/>
          </artifact>
       </component>
+      <component group="org.sonarsource.analyzer-commons" name="sonar-regex-parsing" version="2.39.0.15870">
+         <artifact name="sonar-regex-parsing-2.39.0.15870.jar">
+            <sha256 value="a8d84f30ce17ca591c3f5a445b7a7f0eb01affd955e9711a5001207b72bd8a6c" origin="Verified"/>
+         </artifact>
+      </component>
       <component group="org.sonarsource.analyzer-commons" name="sonar-xml-parsing" version="2.18.0.3393">
          <artifact name="sonar-xml-parsing-2.18.0.3393.jar">
             <sha256 value="b383b5147a2b186d91f3efcca0cfa9be9e87371e79c0e61f38332b24f152286f" origin="Verified"/>
@@ -4234,6 +4299,11 @@
       <component group="org.sonarsource.analyzer-commons" name="sonar-xml-parsing" version="2.35.0.15509">
          <artifact name="sonar-xml-parsing-2.35.0.15509.jar">
             <sha256 value="5d7d3b1d0548e7c478b1d6bc50bc6a57a05634e23ae2d52fe7fcf5910b69ae0e" origin="Verified"/>
+         </artifact>
+      </component>
+      <component group="org.sonarsource.analyzer-commons" name="sonar-xml-parsing" version="2.39.0.15870">
+         <artifact name="sonar-xml-parsing-2.39.0.15870.jar">
+            <sha256 value="3330262cca76e5f264bfa1945746c3ca2acbf9412011521fd08ba155e913776a" origin="Verified"/>
          </artifact>
       </component>
       <component group="org.sonarsource.api.plugin" name="sonar-plugin-api" version="10.3.0.1951">
