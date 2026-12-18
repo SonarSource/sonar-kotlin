@@ -9,7 +9,7 @@ on:
 
 permissions:
   id-token: write
-  contents: write
+  contents: read
 
 env:
   SONAR_PROJECT_KEY: "SonarSource_sonar-kotlin"
@@ -23,7 +23,7 @@ jobs:
   # SHADOW SCAN JOBS - SonarQube analysis on all SonarCloud instances
   # ============================================================================
   shadow_scan_sqc:
-    runs-on: github-ubuntu-latest-s
+    runs-on: sonar-xs
     name: Build and Shadow Scan
     timeout-minutes: 60
     if: github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'shadow_scan')
