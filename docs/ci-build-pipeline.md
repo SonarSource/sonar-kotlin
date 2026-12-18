@@ -3,7 +3,7 @@
 The [Build workflow](../.github/workflows/build.yml) builds, tests, analyzes and publishes the plugin, runs the QA suites and promotes the build.
 Performance validation runs in the private [sonar-kotlin-pvf](https://github.com/SonarSource/sonar-kotlin-pvf) repository, because a public repository cannot call the private PVF reusable workflows.
 It is triggered from here on pushes to the default branch, and on demand on a PR.
-Covers: `.github/workflows/build.yml`, `.github/workflows/pvf-comment.yml`.
+Covers: `.github/workflows/build.yml`, `.github/workflows/pvf-comment.yml`, `.github/workflows/shadow_scans.yml`.
 
 ## Entry points and controls
 
@@ -31,6 +31,13 @@ There, each commit gets its own concurrency group, so runs neither cancel nor wa
 | `notify_pvf_failure` | Reports PVF trigger failures separately, so baseline resolution does not delay build and QA alerts. |
 
 Neither `prepare_pvf` nor the performance validation trigger is a dependency of `promote` or `notify_slack`.
+
+## Shadow scans
+
+[Shadow Scans](../.github/workflows/shadow_scans.yml) runs independently of Build at 05:00 UTC daily, on manual dispatch and on PRs with the `shadow_scan` label.
+Adding the label alone does not trigger a scan. Push a commit to the labeled PR to scan its head.
+After a successful scan, IRIS syncs the Kotlin project from Next to SQC-EU and SQC-US.
+Failures on nightly and manual runs trigger Slack alerts.
 
 ## Performance validation
 

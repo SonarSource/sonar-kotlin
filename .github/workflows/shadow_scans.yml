@@ -1,0 +1,90 @@
+name: Shadow Scans
+
+on:
+  schedule:
+    # Run nightly at 05:00 UTC on master branch
+    - cron: '0 5 * * *'
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+env:
+  SONAR_PROJECT_KEY: "SonarSource_sonar-kotlin"
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # ============================================================================
+  # SHADOW SCAN JOBS - SonarQube analysis on all SonarCloud instances
+  # ============================================================================
+  shadow_scan_sqc:
+    runs-on: sonar-xs
+    name: Build and Shadow Scan
+    timeout-minutes: 60
+    if: github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'shadow_scan')
+    steps:
+      # https://github.com/actions/runner/issues/324#issuecomment-3324382354
+      # for Develocity
+      - run: echo "GITHUB_JOB_ID=${{ job.check_run_id }}" >> "$GITHUB_ENV"
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
+      - name: Checkout build logic
+        uses: ./.github/actions/checkout-submodules
+        with:
+          gh-token: ${{ github.token }}
+      - name: Install Java
+        uses: SonarSource/mise-action-wrapper@058f4c006a2dd0dc3152f37d019bae6c65093b59 # 2.2.0
+        with:
+          version: 2026.10.17
+          persist_github_token: false
+      - name: Run Shadow Scan
+        uses: SonarSource/ci-github-actions/build-gradle@v2
+        with:
+          deploy: false
+          deploy-pull-request: false
+          run-shadow-scans: true
+          sonar-project-key: ${{ env.SONAR_PROJECT_KEY }}
+          artifactory-reader-role: private-reader
+          use-develocity: true
+          develocity-url: https://develocity-public.sonar.build/
+          develocity-injection: false
+          disable-caching: true
+
+  iris_sync:
+    name: IRIS Sync
+    runs-on: sonar-xs
+    timeout-minutes: 10
+    needs: [shadow_scan_sqc]
+    steps:
+      - uses: SonarSource/unified-dogfooding-actions/run-iris@v1
+        with:
+          primary_project_key: ${{ env.SONAR_PROJECT_KEY }}
+          primary_platform: Next
+          shadow1_project_key: ${{ env.SONAR_PROJECT_KEY }}
+          shadow1_platform: SQC-EU
+          shadow2_project_key: ${{ env.SONAR_PROJECT_KEY }}
+          shadow2_platform: SQC-US
+
+  notify_slack:
+    name: Notify Slack on Failure
+    needs: [shadow_scan_sqc, iris_sync]
+    if: >-
+      failure() && !cancelled() && github.event_name != 'pull_request'
+    permissions:
+      id-token: write
+      statuses: read
+    runs-on: github-ubuntu-latest-s
+    timeout-minutes: 10
+    steps:
+      - uses: SonarSource/release-github-actions/notify-slack@v1
+        with:
+          project-name: "SonarKotlin"
+          slack-channel: "squad-security-cloud-notifs"
+          icon: ':kotlin:'
+          jobs: ${{ toJSON(needs) }}
