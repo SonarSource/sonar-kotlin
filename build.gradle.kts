@@ -6,7 +6,7 @@ import org.sonarsource.kotlin.buildsrc.tasks.CreateKotlinRuleStubsTask
 plugins {
     java
     id("jacoco")
-    id("com.jfrog.artifactory") version "6.0.5"
+    id("com.jfrog.artifactory") version "6.0.6"
     id("org.sonarqube") version "7.6.0.18749"
     id("org.jetbrains.kotlin.jvm") apply false
     id("com.diffplug.spotless") version "8.12.0"
