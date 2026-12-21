@@ -26,6 +26,9 @@ jobs:
     runs-on: sonar-xs
     name: Build and Shadow Scan
     timeout-minutes: 60
+    permissions:
+      id-token: write  # Required for Vault OIDC authentication
+      contents: write  # Required by config-gradle to claim refs/build-number/*
     if: github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'shadow_scan')
     steps:
       # https://github.com/actions/runner/issues/324#issuecomment-3324382354
