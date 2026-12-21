@@ -39,7 +39,7 @@ jobs:
         with:
           gh-token: ${{ github.token }}
       - name: Install Java
-        uses: SonarSource/mise-action-wrapper@058f4c006a2dd0dc3152f37d019bae6c65093b59 # 2.2.0
+        uses: SonarSource/mise-action-wrapper@e956145fd7f0f6b8963b36f0c0946f2cbe066f5f # 2.3.0
         with:
           version: 2026.10.17
           persist_github_token: false
@@ -82,7 +82,7 @@ jobs:
     runs-on: github-ubuntu-latest-s
     timeout-minutes: 10
     steps:
-      - uses: SonarSource/release-github-actions/notify-slack@v1
+      - uses: SonarSource/release-github-actions/notify-slack@1.9.19
         with:
           project-name: "SonarKotlin"
           slack-channel: "squad-security-cloud-notifs"
