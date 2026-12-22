@@ -54,7 +54,7 @@ jobs:
           run-shadow-scans: true
           sonar-project-key: ${{ env.SONAR_PROJECT_KEY }}
           artifactory-reader-role: private-reader
-          use-develocity: true
+          use-develocity: false
           develocity-url: https://develocity-public.sonar.build/
           develocity-injection: false
           disable-caching: true
