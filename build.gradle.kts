@@ -264,6 +264,7 @@ sonarqube {
     properties {
         property("sonar.projectName", "SonarKotlin")
         property("sonar.projectKey", "SonarSource_sonar-kotlin")
+        property("sonar.organization", "sonarsource")
         property("sonar.links.ci", "https://cirrus-ci.com/github/SonarSource/sonar-kotlin")
         property("sonar.projectName", projectTitle)
         property("sonar.links.scm", "https://github.com/SonarSource/sonar-kotlin")
