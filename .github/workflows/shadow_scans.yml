@@ -23,7 +23,7 @@ jobs:
   # SHADOW SCAN JOBS - SonarQube analysis on all SonarCloud instances
   # ============================================================================
   shadow_scan_sqc:
-    runs-on: sonar-xs
+    runs-on: github-ubuntu-latest-s
     name: Build and Shadow Scan
     timeout-minutes: 60
     permissions:
@@ -54,7 +54,7 @@ jobs:
           run-shadow-scans: true
           sonar-project-key: ${{ env.SONAR_PROJECT_KEY }}
           artifactory-reader-role: private-reader
-          use-develocity: false
+          use-develocity: true
           develocity-url: https://develocity-public.sonar.build/
           develocity-injection: false
           disable-caching: true
