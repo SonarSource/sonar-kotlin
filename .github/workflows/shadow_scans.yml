@@ -23,9 +23,12 @@ jobs:
   # SHADOW SCAN JOBS - SonarQube analysis on all SonarCloud instances
   # ============================================================================
   shadow_scan_sqc:
-    runs-on: sonar-xs
+    runs-on: sonar-s
     name: Build and Shadow Scan
     timeout-minutes: 60
+    permissions:
+      id-token: write  # Required for Vault OIDC authentication
+      contents: write  # Required by config-gradle to claim refs/build-number/*
     if: github.event_name != 'pull_request' || contains(github.event.pull_request.labels.*.name, 'shadow_scan')
     steps:
       # https://github.com/actions/runner/issues/324#issuecomment-3324382354
@@ -51,10 +54,11 @@ jobs:
           run-shadow-scans: true
           sonar-project-key: ${{ env.SONAR_PROJECT_KEY }}
           artifactory-reader-role: private-reader
-          use-develocity: true
+          use-develocity: false
           develocity-url: https://develocity-public.sonar.build/
           develocity-injection: false
           disable-caching: true
+          gradle-args: --no-build-cache --no-scan
 
   iris_sync:
     name: IRIS Sync
