@@ -58,6 +58,7 @@ jobs:
           develocity-url: https://develocity-public.sonar.build/
           develocity-injection: false
           disable-caching: true
+          gradle-args: --no-build-cache --no-scan
 
   iris_sync:
     name: IRIS Sync
