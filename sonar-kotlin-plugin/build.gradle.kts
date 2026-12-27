@@ -78,6 +78,12 @@ dependencies {
     kotlinCompilerDependencies.forEach {
         kotlinCompilerEmbedded("${it.fqName}:${it.version}")
     }
+
+    constraints {
+        implementation("com.google.guava:guava:33.7.2-android") {
+            because("CVE-2026-102554: Guava before 33.7.2 allows DoS via unbounded allocation during deserialization")
+        }
+    }
 }
 
 val test: Test by tasks
