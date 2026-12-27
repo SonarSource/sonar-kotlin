@@ -42,6 +42,7 @@ dependencyResolutionManagement {
             val staxmate = version("staxmate", "2.4.1")
 
             library("gson", "com.google.code.gson", "gson").versionRef(gson)
+            library("guava", "com.google.guava", "guava").version("33.7.2-android")
             library("jsr305", "com.google.code.findbugs", "jsr305").version("3.0.2")
             library("kotlin-compiler", "org.jetbrains.kotlin", "kotlin-compiler").version(kotlinVersion)
             library("sonar-analyzer-commons", "org.sonarsource.analyzer-commons", "sonar-analyzer-commons").versionRef(analyzerCommons)

@@ -665,6 +665,14 @@
             <sha256 value="1e301f0c52ac248b0b14fdc3d12283c77252d4d6f48521d572e7d8c4c2cc4ac7" origin="Verified"/>
          </artifact>
       </component>
+      <component group="com.google.guava" name="guava" version="33.7.2-android">
+         <artifact name="guava-33.7.2-android.jar">
+            <sha256 value="b949fe975a32421c1a2633c07a4f1578b462f2f467668aa0a4023c5ff7c4a808" origin="Verified"/>
+         </artifact>
+         <artifact name="guava-33.7.2-jre.jar">
+            <sha256 value="b530942257fb935f8b2cfaa5f8eb5bd59c555fd8e8d01b8ce98912e077ea606c" origin="Verified"/>
+         </artifact>
+      </component>
       <component group="com.google.guava" name="guava" version="33.7.2-jre">
          <artifact name="guava-33.7.2-jre.jar">
             <sha256 value="b530942257fb935f8b2cfaa5f8eb5bd59c555fd8e8d01b8ce98912e077ea606c" origin="Verified"/>

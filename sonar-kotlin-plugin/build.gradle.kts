@@ -80,7 +80,7 @@ dependencies {
     }
 
     constraints {
-        implementation("com.google.guava:guava:33.7.2-android") {
+        implementation(libs.guava) {
             because("CVE-2026-102554: Guava before 33.7.2 allows DoS via unbounded allocation during deserialization")
         }
     }
