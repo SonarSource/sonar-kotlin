@@ -115,7 +115,7 @@ jobs:
     runs-on: github-ubuntu-latest-s
     timeout-minutes: 5
     steps:
-      - uses: SonarSource/core-languages-tooling-public/prepare-pvf@v1
+      - uses: SonarSource/analysis-platform-tooling-public/prepare-pvf@v1
         with:
           build-version: ${{ needs.build.outputs.project-version }}
 
@@ -193,7 +193,7 @@ jobs:
       # Upload the actual results written to its/ruling/build/actual for ruling_update_notify.
       - name: Prepare ruling artifact
         if: ${{ always() && steps.ruling.outcome == 'failure' }}
-        uses: SonarSource/core-languages-tooling-public/prepare-ruling-artifact@v1
+        uses: SonarSource/analysis-platform-tooling-public/prepare-ruling-artifact@v1
   ruling_update_notify:
     name: Ruling Update and Notify
     needs: [qa_ruling, qa_sq_integration, prepare_sq_ruling_artifact]
@@ -229,7 +229,7 @@ jobs:
           cp -al its/sources/source-projects/kotlin/kotlin-language-server its/sources/kotlin-kotlin-language-server-project
           cp -al its/ruling/src/integrationTest/resources/sources/kotlin its/sources/kotlin-test-resources-sources-project
       - name: Update ruling and notify
-        uses: SonarSource/core-languages-tooling-public/ruling-update-and-notify@v1
+        uses: SonarSource/analysis-platform-tooling-public/ruling-update-and-notify@v1
         with:
           ruling-failed: 'true'
   qa_sq_integration:
@@ -295,7 +295,7 @@ jobs:
           name: sq_ruling_results
           path: ${{ runner.temp }}/sq-ruling-results
       - name: Prepare SARIF artifact
-        uses: SonarSource/core-languages-tooling-public/prepare-ruling-artifact@v1
+        uses: SonarSource/analysis-platform-tooling-public/prepare-ruling-artifact@v1
         with:
           artifact-name: actual_sq_integration
           actual-path: ${{ runner.temp }}/sq-ruling-results
@@ -344,7 +344,7 @@ jobs:
       # Resolved here rather than in sonar-kotlin-pvf, which cannot read this repository's artifacts.
       - name: Resolve the previous master build's plugin version
         id: baseline
-        uses: SonarSource/core-languages-tooling-public/pvf-resolve-baseline@v1
+        uses: SonarSource/analysis-platform-tooling-public/pvf-resolve-baseline@v1
         with:
           previous-sha: ${{ github.event.before }}
           # The job that records the plugin version.
@@ -403,7 +403,7 @@ jobs:
             -f target_url="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
       - name: Notify the merger that the baseline could not be resolved
         if: failure() && steps.baseline.outcome == 'failure'
-        uses: SonarSource/core-languages-tooling-public/pvf-notify-merger@v1
+        uses: SonarSource/analysis-platform-tooling-public/pvf-notify-merger@v1
         with:
           merged-sha: ${{ github.sha }}
           previous-sha: ${{ github.event.before }}
