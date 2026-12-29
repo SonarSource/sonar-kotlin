@@ -109,25 +109,25 @@ private fun PsiElement.enclosingCallElement(): KtResolvableCall? = when (this) {
 
 @OptIn(KaExperimentalApi::class)
 private fun KaSession.hasDistinguishingErrorType(
-    best: KaSingleCall<*, *>,
-    alternative: KaSingleCall<*, *>,
+    selectedCall: KaSingleCall<*, *>,
+    alternativeCall: KaSingleCall<*, *>,
 ): Boolean {
-    if (best.dispatchReceiver?.type?.containsErrorType() == true &&
-        best.signature.symbol.containingDeclaration != alternative.signature.symbol.containingDeclaration
+    if (selectedCall.dispatchReceiver?.type?.containsErrorType() == true &&
+        selectedCall.signature.symbol.containingDeclaration != alternativeCall.signature.symbol.containingDeclaration
     ) {
         return true
     }
-    if (best.extensionReceiver?.type?.containsErrorType() == true &&
-        !nullableTypesEqual(best.signature.receiverType, alternative.signature.receiverType)
+    if (selectedCall.extensionReceiver?.type?.containsErrorType() == true &&
+        !nullableTypesEqual(selectedCall.signature.receiverType, alternativeCall.signature.receiverType)
     ) {
         return true
     }
-    val bestFn = best as? KaFunctionCall<*> ?: return false
-    val altFn = alternative as? KaFunctionCall<*> ?: return false
-    return bestFn.combinedArgumentMapping.any { (argExpr, bestParam) ->
-        if (argExpr.expressionType?.containsErrorType() != true) return@any false
-        val altParam = altFn.combinedArgumentMapping[argExpr] ?: return@any true
-        !bestParam.returnType.semanticallyEquals(altParam.returnType)
+    val selectedFunctionCall = selectedCall as? KaFunctionCall<*> ?: return false
+    val alternativeFunctionCall = alternativeCall as? KaFunctionCall<*> ?: return false
+    return selectedFunctionCall.combinedArgumentMapping.any { (argument, selectedParameter) ->
+        if (argument.expressionType?.containsErrorType() != true) return@any false
+        val alternativeParameter = alternativeFunctionCall.combinedArgumentMapping[argument] ?: return@any true
+        !selectedParameter.returnType.semanticallyEquals(alternativeParameter.returnType)
     }
 }
 
