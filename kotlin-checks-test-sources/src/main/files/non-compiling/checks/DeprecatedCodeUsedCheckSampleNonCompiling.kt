@@ -53,6 +53,18 @@ fun genericOverload(box: Box<BaseContext>) {}
 @Deprecated("Deprecated narrow generic overload")
 fun genericOverload(box: Box<NarrowContext>) {}
 
+fun multiParamOverload(first: Any, second: BaseContext) {}
+
+@Deprecated("Deprecated narrow second parameter")
+fun multiParamOverload(first: Any, second: NarrowContext) {}
+
+interface DeprecatedRefHolder {
+    @Deprecated("Deprecated method referenced via ::")
+    fun deprecatedRefMethod(): Unit
+}
+
+fun consumeRef(ref: Any) {}
+
 class SubWithUnresolvedArg(arg: UnresolvedType) : OverloadedConstructor(arg) // Compliant
 
 class SubWithNarrowArg(arg: NarrowContext) : OverloadedConstructor(arg) // Noncompliant
@@ -104,4 +116,13 @@ fun testUnresolvedArguments(
     val s1 = scope + unresolvedArg // Compliant
     val s2 = scope + NarrowContext() // Noncompliant
 //                 ^
+
+    // Unrelated error-typed argument must not suppress a deprecation chosen by another resolved argument
+    multiParamOverload(unresolvedArg, NarrowContext()) // Noncompliant
+//  ^^^^^^^^^^^^^^^^^^
+    multiParamOverload(unresolvedArg, BaseContext()) // Compliant
+
+    // Callable reference to a deprecated method (regression for ClassCastException in resolveToCallCandidates)
+    consumeRef(DeprecatedRefHolder::deprecatedRefMethod) // Noncompliant
+//                                  ^^^^^^^^^^^^^^^^^^^
 }

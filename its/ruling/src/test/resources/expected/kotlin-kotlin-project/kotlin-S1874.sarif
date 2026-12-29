@@ -2231,30 +2231,6 @@
         "id" : -1,
         "physicalLocation" : {
           "artifactLocation" : {
-            "uri" : "kotlin-kotlin-project:compiler/ir/ir.tree/src/org/jetbrains/kotlin/ir/expressions/impl/IrCallImpl.kt",
-            "index" : -1
-          },
-          "region" : {
-            "startLine" : 145,
-            "startColumn" : 13,
-            "endLine" : 145,
-            "endColumn" : 17
-          }
-        }
-      } ],
-      "rank" : -1.0
-    }, {
-      "ruleId" : "kotlin:S1874",
-      "ruleIndex" : -1,
-      "kind" : "fail",
-      "level" : "warning",
-      "message" : {
-        "text" : "Deprecated code should not be used."
-      },
-      "locations" : [ {
-        "id" : -1,
-        "physicalLocation" : {
-          "artifactLocation" : {
             "uri" : "kotlin-kotlin-project:compiler/ir/ir.tree/src/org/jetbrains/kotlin/ir/util/DeepCopyIrTree.kt",
             "index" : -1
           },

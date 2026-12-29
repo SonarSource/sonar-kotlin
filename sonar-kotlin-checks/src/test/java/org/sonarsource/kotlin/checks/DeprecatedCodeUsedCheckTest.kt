@@ -16,5 +16,5 @@
  */
 package org.sonarsource.kotlin.checks
 
-class DeprecatedCodeUsedCheckTest : CheckTest(DeprecatedCodeUsedCheck()),
+class DeprecatedCodeUsedCheckTest : CheckTestWithNoSemantics(DeprecatedCodeUsedCheck(), shouldReport = true),
     CheckTestNonCompiling by DefaultCheckTestNonCompiling(DeprecatedCodeUsedCheck(), shouldReport = true)
