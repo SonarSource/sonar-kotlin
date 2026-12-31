@@ -16,5 +16,17 @@
  */
 package org.sonarsource.kotlin.checks
 
+import org.junit.jupiter.api.Test
+import org.sonarsource.kotlin.testapi.KotlinVerifier
+
 class DeprecatedCodeUsedCheckTest : CheckTestWithNoSemantics(DeprecatedCodeUsedCheck(), shouldReport = true),
-    CheckTestNonCompiling by DefaultCheckTestNonCompiling(DeprecatedCodeUsedCheck(), shouldReport = true)
+    CheckTestNonCompiling by DefaultCheckTestNonCompiling(DeprecatedCodeUsedCheck(), shouldReport = true) {
+
+    @Test
+    fun `partial semantics with stdlib and jdk`() {
+        KotlinVerifier(check) {
+            this.fileName = "DeprecatedCodeUsedCheckSamplePartialSemantics.kt"
+            this.baseDir = NON_COMPILING_BASE_DIR
+        }.verify()
+    }
+}
