@@ -38,7 +38,12 @@ import org.jetbrains.kotlin.analysis.api.symbols.KaSymbol
 import org.jetbrains.kotlin.analysis.api.symbols.KaValueParameterSymbol
 import org.jetbrains.kotlin.analysis.api.symbols.KaVariableSymbol
 import org.jetbrains.kotlin.analysis.api.symbols.name
+import org.jetbrains.kotlin.analysis.api.types.KaCapturedType
 import org.jetbrains.kotlin.analysis.api.types.KaClassType
+import org.jetbrains.kotlin.analysis.api.types.KaDefinitelyNotNullType
+import org.jetbrains.kotlin.analysis.api.types.KaErrorType
+import org.jetbrains.kotlin.analysis.api.types.KaFlexibleType
+import org.jetbrains.kotlin.analysis.api.types.KaIntersectionType
 import org.jetbrains.kotlin.analysis.api.types.KaType
 import org.jetbrains.kotlin.analysis.api.types.symbol
 import org.jetbrains.kotlin.idea.references.mainReference
@@ -567,4 +572,14 @@ fun SensorContext.hasCacheEnabled(): Boolean {
 @OptIn(KaIdeApi::class)
 fun KtWhenExpression.isExhaustive(): Boolean = withKaSession {
     return entries.any { it.isElse } || computeMissingCases().isEmpty()
+}
+
+fun KaType.containsErrorType(): Boolean = when (this) {
+    is KaErrorType -> true
+    is KaClassType -> typeArguments.any { it.type?.containsErrorType() == true }
+    is KaFlexibleType -> lowerBound.containsErrorType() || upperBound.containsErrorType()
+    is KaDefinitelyNotNullType -> original.containsErrorType()
+    is KaCapturedType -> projection.type?.containsErrorType() == true
+    is KaIntersectionType -> conjuncts.any { it.containsErrorType() }
+    else -> false
 }

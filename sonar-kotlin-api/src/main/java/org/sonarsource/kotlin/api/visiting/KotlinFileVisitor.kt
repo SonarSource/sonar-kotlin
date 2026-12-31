@@ -24,16 +24,20 @@ import org.jetbrains.kotlin.analysis.api.components.KaCompilationOptions
 import org.jetbrains.kotlin.analysis.api.components.KaCompilationResult
 import org.jetbrains.kotlin.analysis.api.components.KaDiagnosticCheckerFilter
 import org.jetbrains.kotlin.analysis.api.diagnostics.KaDiagnosticWithPsi
+import org.jetbrains.kotlin.analysis.api.resolution.KaCallCandidate
 import org.jetbrains.kotlin.analysis.api.resolution.KaCallInfo
+import org.jetbrains.kotlin.analysis.api.resolution.KaCallResolutionAttempt
 import org.jetbrains.kotlin.analysis.api.symbols.KaSymbol
 import org.jetbrains.kotlin.analysis.api.types.KaType
 import org.jetbrains.kotlin.idea.references.KtReference
 import org.jetbrains.kotlin.name.ClassId
 import org.jetbrains.kotlin.psi.KtDeclarationWithReturnType
 import org.jetbrains.kotlin.psi.KtElement
+import org.jetbrains.kotlin.psi.KtExperimentalApi
 import org.jetbrains.kotlin.psi.KtExpression
 import org.jetbrains.kotlin.psi.KtFile
 import org.jetbrains.kotlin.psi.KtTypeReference
+import org.jetbrains.kotlin.resolution.KtResolvableCall
 import org.jetbrains.kotlin.utils.exceptions.KotlinIllegalArgumentExceptionWithAttachments
 import org.slf4j.LoggerFactory
 import org.sonarsource.kotlin.api.checks.InputFileContext
@@ -76,6 +80,20 @@ internal class SonarKaSession(
      */
     override fun KtElement.resolveToCall(): KaCallInfo? =
         recoverFromResolveError({ null }) { this@resolveToCall.resolveToCall() }
+
+    /**
+     * Returns `null` on resolve error, as if [this] did not correspond to a call.
+     */
+    @OptIn(KaExperimentalApi::class, KtExperimentalApi::class)
+    override fun KtResolvableCall.tryResolveCall(): KaCallResolutionAttempt? =
+        recoverFromResolveError({ null }) { this@tryResolveCall.tryResolveCall() }
+
+    /**
+     * Returns no candidates on resolve error, as if [this] did not correspond to a call.
+     */
+    @OptIn(KaExperimentalApi::class, KtExperimentalApi::class)
+    override fun KtResolvableCall.collectCallCandidates(): List<KaCallCandidate> =
+        recoverFromResolveError({ emptyList() }) { this@collectCallCandidates.collectCallCandidates() }
 
     /**
      * Returns `null` on resolve error, as if [this] were unresolved.

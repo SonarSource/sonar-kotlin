@@ -16,16 +16,14 @@
  */
 package org.sonarsource.kotlin.checks
 
-import org.jetbrains.kotlin.fir.analysis.diagnostics.FirErrors
 import org.jetbrains.kotlin.analysis.api.symbols.KaVariableSymbol
-import org.jetbrains.kotlin.analysis.api.types.KaClassType
-import org.jetbrains.kotlin.analysis.api.types.KaErrorType
-import org.jetbrains.kotlin.analysis.api.types.KaType
+import org.jetbrains.kotlin.fir.analysis.diagnostics.FirErrors
 import org.jetbrains.kotlin.psi.KtFile
 import org.jetbrains.kotlin.psi.KtNamedDeclaration
 import org.jetbrains.kotlin.psi.KtVariableDeclaration
 import org.sonar.check.Rule
 import org.sonarsource.kotlin.api.checks.AbstractCheck
+import org.sonarsource.kotlin.api.checks.containsErrorType
 import org.sonarsource.kotlin.api.frontend.KotlinFileContext
 import org.sonarsource.kotlin.api.visiting.withKaSession
 
@@ -52,6 +50,3 @@ private fun KtNamedDeclaration.hasUnresolvedType(): Boolean = withKaSession {
         ?.returnType
         ?.containsErrorType() == true
 }
-
-private fun KaType.containsErrorType(): Boolean =
-    this is KaErrorType || (this is KaClassType && typeArguments.any { it.type?.containsErrorType() == true })

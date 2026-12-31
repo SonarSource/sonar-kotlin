@@ -39,6 +39,7 @@ import org.jetbrains.kotlin.analysis.api.components.KaDiagnosticCheckerFilter
 import org.jetbrains.kotlin.analysis.api.types.KaErrorType
 import org.jetbrains.kotlin.analysis.api.types.KaType
 import org.jetbrains.kotlin.psi.KtCallExpression
+import org.jetbrains.kotlin.psi.KtExperimentalApi
 import org.jetbrains.kotlin.psi.KtProperty
 import org.jetbrains.kotlin.psi.KtTypeReference
 import org.jetbrains.kotlin.psi.psiUtil.collectDescendantsOfType
@@ -112,6 +113,18 @@ fun <K> example(list: ObservableList<K>) {
     @Test
     fun `resolveToCall should return null instead of raising exception on resolve error`() {
         assertRecoversFromResolveError({ it.isVarCall().resolveToCall() }) { assertNull(it) }
+    }
+
+    @OptIn(KaExperimentalApi::class, KtExperimentalApi::class)
+    @Test
+    fun `tryResolveCall should return null instead of raising exception on resolve error`() {
+        assertRecoversFromResolveError({ it.isVarCall().tryResolveCall() }) { assertNull(it) }
+    }
+
+    @OptIn(KaExperimentalApi::class, KtExperimentalApi::class)
+    @Test
+    fun `collectCallCandidates should return empty list instead of raising exception on resolve error`() {
+        assertRecoversFromResolveError({ it.isVarCall().collectCallCandidates() }) { assertTrue(it.isEmpty()) }
     }
 
     @Test
